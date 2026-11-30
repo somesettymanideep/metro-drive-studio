@@ -491,6 +491,8 @@ import brio15_7248_SideRight from "@/assets/brio15-7248-side-right.jpg";
 import brio15_7248_SideLeft from "@/assets/brio15-7248-side-left.jpg";
 import brio15_7248_Rear from "@/assets/brio15-7248-rear.jpg";
 import brio15_7248_Dash from "@/assets/brio15-7248-dash.jpg";
+import brio15_7248_Interior from "@/assets/brio15-7248-interior.jpg";
+import brio15_7248_RearSeats from "@/assets/brio15-7248-rear-seats.jpg";
 
 export type Car = {
   slug: string;
@@ -547,6 +549,8 @@ export const cars: Car[] = [
       brio15_7248_SideLeft,
       brio15_7248_Rear,
       brio15_7248_Dash,
+      brio15_7248_Interior,
+      brio15_7248_RearSeats,
     ],
   },
   {
