@@ -486,6 +486,11 @@ import city19_2223_Rear from "@/assets/city19-2223-rear.jpg";
 import city19_2223_Dash from "@/assets/city19-2223-dash.jpg";
 import city19_2223_Interior from "@/assets/city19-2223-interior.jpg";
 import city19_2223_RearSeats from "@/assets/city19-2223-rear-seats.jpg";
+import brio15_7248_Main from "@/assets/brio15-7248-main.jpg";
+import brio15_7248_SideRight from "@/assets/brio15-7248-side-right.jpg";
+import brio15_7248_SideLeft from "@/assets/brio15-7248-side-left.jpg";
+import brio15_7248_Rear from "@/assets/brio15-7248-rear.jpg";
+import brio15_7248_Dash from "@/assets/brio15-7248-dash.jpg";
 
 export type Car = {
   slug: string;
@@ -517,6 +522,33 @@ export type Car = {
 };
 
 export const cars: Car[] = [
+  {
+    slug: "honda-brio-vx-petrol-manual-2015-7248",
+    serialNumber: "MC161",
+    img: brio15_7248_Main,
+    name: "Honda Brio VX",
+    year: 2015,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "47,849 km",
+    price: "₹3.80 L",
+    cat: "Hatchback",
+    brand: "Honda",
+    model: "Brio",
+    variant: "VX 1.2 i-VTEC MT",
+    color: "Taffeta White",
+    registration: "7248",
+    bodyType: "Hatchback",
+    description:
+      "Honda Brio VX 1.2 i-VTEC (2015) petrol manual in elegant Taffeta White finish (Car No: 7248). Driven only 47,849 kms. Top-of-the-line VX variant powered by Honda's responsive and peppy 1.2L 4-cylinder i-VTEC petrol engine mated to a smooth 5-speed manual transmission. Features include stylish factory alloy wheels, front fog lamps, sporty rear spoiler with integrated high-mount stop lamp, iconic all-glass rear tailgate, rear wiper with defogger, and body-colored door mirrors with turn indicators. The comfortable cabin is equipped with an upgraded touchscreen infotainment system, steering-mounted audio controls, custom dual-tone beige and black seat covers, all-door power windows, electrically adjustable ORVMs, powerful air conditioning, dual front SRS airbags, and ABS with EBD.",
+    gallery: [
+      brio15_7248_Main,
+      brio15_7248_SideRight,
+      brio15_7248_SideLeft,
+      brio15_7248_Rear,
+      brio15_7248_Dash,
+    ],
+  },
   {
     slug: "honda-city-zx-petrol-manual-2019-2223",
     serialNumber: "MC160",
