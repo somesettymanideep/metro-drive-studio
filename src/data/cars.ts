@@ -484,6 +484,8 @@ import city19_2223_SideRight from "@/assets/city19-2223-side-right.jpg";
 import city19_2223_SideLeft from "@/assets/city19-2223-side-left.jpg";
 import city19_2223_Rear from "@/assets/city19-2223-rear.jpg";
 import city19_2223_Dash from "@/assets/city19-2223-dash.jpg";
+import city19_2223_Interior from "@/assets/city19-2223-interior.jpg";
+import city19_2223_RearSeats from "@/assets/city19-2223-rear-seats.jpg";
 
 export type Car = {
   slug: string;
@@ -540,6 +542,8 @@ export const cars: Car[] = [
       city19_2223_SideLeft,
       city19_2223_Rear,
       city19_2223_Dash,
+      city19_2223_Interior,
+      city19_2223_RearSeats,
     ],
   },
   {
