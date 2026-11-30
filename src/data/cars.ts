@@ -479,6 +479,11 @@ import nano15_8155_Rear from "@/assets/nano15-8155-rear.jpg";
 import nano15_8155_Dash from "@/assets/nano15-8155-dash.jpg";
 import nano15_8155_FrontSeats from "@/assets/nano15-8155-front-seats.jpg";
 import nano15_8155_RearSeats from "@/assets/nano15-8155-rear-seats.jpg";
+import city19_2223_Main from "@/assets/city19-2223-main.jpg";
+import city19_2223_SideRight from "@/assets/city19-2223-side-right.jpg";
+import city19_2223_SideLeft from "@/assets/city19-2223-side-left.jpg";
+import city19_2223_Rear from "@/assets/city19-2223-rear.jpg";
+import city19_2223_Dash from "@/assets/city19-2223-dash.jpg";
 
 export type Car = {
   slug: string;
@@ -510,6 +515,33 @@ export type Car = {
 };
 
 export const cars: Car[] = [
+  {
+    slug: "honda-city-zx-petrol-manual-2019-2223",
+    serialNumber: "MC160",
+    img: city19_2223_Main,
+    name: "Honda City ZX",
+    year: 2019,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "1,24,341 km",
+    price: "₹7.50 L",
+    cat: "Sedan",
+    brand: "Honda",
+    model: "City",
+    variant: "ZX 1.5 i-VTEC MT",
+    color: "Golden Brown Metallic",
+    registration: "2223",
+    bodyType: "Sedan",
+    description:
+      "Honda City ZX 1.5 i-VTEC (2019) petrol manual in sophisticated Golden Brown Metallic finish (Car No: 2223). Driven 1,24,341 kms. Flagship ZX top-end variant equipped with full inline LED headlamps, LED DRLs, LED front fog lamps, 16-inch diamond-cut multi-spoke alloy wheels, one-touch electric sunroof, integrated trunk lid spoiler with LED stop lamp, chrome door handles, and power-folding ORVMs with turn indicators. The premium cabin features beige perforated leather upholstery, leather-wrapped steering wheel with cruise control, automatic touch-panel climate control, 7-inch touchscreen infotainment display, push-button start with smart keyless entry, rear air conditioning vents, 6 airbags, ABS with EBD, and multi-angle rear parking camera with guidelines.",
+    gallery: [
+      city19_2223_Main,
+      city19_2223_SideRight,
+      city19_2223_SideLeft,
+      city19_2223_Rear,
+      city19_2223_Dash,
+    ],
+  },
   {
     slug: "tata-nano-twist-xt-petrol-manual-2015-8155",
     serialNumber: "MC159",
