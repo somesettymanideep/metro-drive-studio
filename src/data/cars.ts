@@ -493,6 +493,11 @@ import brio15_7248_Rear from "@/assets/brio15-7248-rear.jpg";
 import brio15_7248_Dash from "@/assets/brio15-7248-dash.jpg";
 import brio15_7248_Interior from "@/assets/brio15-7248-interior.jpg";
 import brio15_7248_RearSeats from "@/assets/brio15-7248-rear-seats.jpg";
+import vento18_4977_Main from "@/assets/vento18-4977-main.jpg";
+import vento18_4977_SideRight from "@/assets/vento18-4977-side-right.jpg";
+import vento18_4977_SideLeft from "@/assets/vento18-4977-side-left.jpg";
+import vento18_4977_Rear from "@/assets/vento18-4977-rear.jpg";
+import vento18_4977_Dash from "@/assets/vento18-4977-dash.jpg";
 
 export type Car = {
   slug: string;
@@ -524,6 +529,33 @@ export type Car = {
 };
 
 export const cars: Car[] = [
+  {
+    slug: "volkswagen-vento-highline-plus-diesel-automatic-2018-4977",
+    serialNumber: "MC162",
+    img: vento18_4977_Main,
+    name: "Volkswagen Vento Highline Plus",
+    year: 2018,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "22,992 km",
+    price: "₹5.80 L",
+    cat: "Sedan",
+    brand: "Volkswagen",
+    model: "Vento",
+    variant: "Highline Plus 1.5 TDI DSG",
+    color: "Titanium Beige",
+    registration: "4977",
+    bodyType: "Sedan",
+    description:
+      "Volkswagen Vento Highline Plus 1.5 TDI DSG (2018) diesel automatic in classy Titanium Beige finish (Car No: 4977). Exceptionally low genuine mileage with only 22,992 kms driven. Top-spec German-engineered sedan powered by Volkswagen's refined and punchy 1.5L TDI turbo-diesel engine paired with a lightning-fast 7-speed DSG dual-clutch automatic transmission. Stylishly enhanced with sporty gloss black alloy wheels, blacked-out roof and ORVMs, black boot lip spoiler, side body decals, triple-slat chrome grille, front fog lamps, smoked tail lamps, chrome tailgate & bumper accents, and rear parking sensors. Inside, the premium dual-tone cabin offers perforated beige leatherette seats, flat-bottom leather-wrapped multi-function steering wheel, touchscreen infotainment system, Climatronic automatic climate control, front center armrest, brushed sport pedals, ambient footwell lighting, dual front airbags, ABS, and Electronic Stability Control (ESC).",
+    gallery: [
+      vento18_4977_Main,
+      vento18_4977_SideRight,
+      vento18_4977_SideLeft,
+      vento18_4977_Rear,
+      vento18_4977_Dash,
+    ],
+  },
   {
     slug: "honda-brio-vx-petrol-manual-2015-7248",
     serialNumber: "MC161",
