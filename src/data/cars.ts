@@ -498,6 +498,50 @@ import vento18_4977_SideRight from "@/assets/vento18-4977-side-right.jpg";
 import vento18_4977_SideLeft from "@/assets/vento18-4977-side-left.jpg";
 import vento18_4977_Rear from "@/assets/vento18-4977-rear.jpg";
 import vento18_4977_Dash from "@/assets/vento18-4977-dash.jpg";
+import vento18_4977_Interior from "@/assets/vento18-4977-interior.jpg";
+import vento18_4977_RearSeats from "@/assets/vento18-4977-rear-seats.jpg";
+import audiq3_18_0369_Main from "@/assets/audiq3-18-0369-main.jpg";
+import audiq3_18_0369_SideRight from "@/assets/audiq3-18-0369-side-right.jpg";
+import audiq3_18_0369_SideLeft from "@/assets/audiq3-18-0369-side-left.jpg";
+import audiq3_18_0369_Rear from "@/assets/audiq3-18-0369-rear.jpg";
+import audiq3_18_0369_Dash from "@/assets/audiq3-18-0369-dash.jpg";
+import audiq3_18_0369_Interior from "@/assets/audiq3-18-0369-interior.jpg";
+import audiq3_18_0369_RearSeats from "@/assets/audiq3-18-0369-rear-seats.jpg";
+import xuv700_24_4568_Main from "@/assets/xuv700-24-4568-main.jpg";
+import xuv700_24_4568_SideRight from "@/assets/xuv700-24-4568-side-right.jpg";
+import xuv700_24_4568_SideLeft from "@/assets/xuv700-24-4568-side-left.jpg";
+import xuv700_24_4568_Rear from "@/assets/xuv700-24-4568-rear.jpg";
+import xuv700_24_4568_Dash from "@/assets/xuv700-24-4568-dash.jpg";
+import xuv700_24_4568_Interior from "@/assets/xuv700-24-4568-interior.jpg";
+import xuv700_24_4568_RearSeats from "@/assets/xuv700-24-4568-rear-seats.jpg";
+import celerio22_1956_Main from "@/assets/celerio22-1956-main.jpg";
+import celerio22_1956_SideRight from "@/assets/celerio22-1956-side-right.jpg";
+import celerio22_1956_SideLeft from "@/assets/celerio22-1956-side-left.jpg";
+import celerio22_1956_Rear from "@/assets/celerio22-1956-rear.jpg";
+import celerio22_1956_Dash from "@/assets/celerio22-1956-dash.jpg";
+import celerio22_1956_Interior from "@/assets/celerio22-1956-interior.jpg";
+import celerio22_1956_RearSeats from "@/assets/celerio22-1956-rear-seats.jpg";
+import hectorPlus23_7722_Main from "@/assets/hectorplus23-7722-main.jpg";
+import hectorPlus23_7722_SideRight from "@/assets/hectorplus23-7722-side-right.jpg";
+import hectorPlus23_7722_SideLeft from "@/assets/hectorplus23-7722-side-left.jpg";
+import hectorPlus23_7722_Rear from "@/assets/hectorplus23-7722-rear.jpg";
+import hectorPlus23_7722_Dash from "@/assets/hectorplus23-7722-dash.jpg";
+import hectorPlus23_7722_Interior from "@/assets/hectorplus23-7722-interior.jpg";
+import hectorPlus23_7722_RearSeats from "@/assets/hectorplus23-7722-rear-seats.jpg";
+import duster12_0123_Main from "@/assets/duster12-0123-main.jpg";
+import duster12_0123_SideRight from "@/assets/duster12-0123-side-right.jpg";
+import duster12_0123_SideLeft from "@/assets/duster12-0123-side-left.jpg";
+import duster12_0123_Rear from "@/assets/duster12-0123-rear.jpg";
+import duster12_0123_Dash from "@/assets/duster12-0123-dash.jpg";
+import duster12_0123_Interior from "@/assets/duster12-0123-interior.jpg";
+import duster12_0123_RearSeats from "@/assets/duster12-0123-rear-seats.jpg";
+import amaze21_4478_Main from "@/assets/amaze21-4478-main.jpg";
+import amaze21_4478_SideRight from "@/assets/amaze21-4478-side-right.jpg";
+import amaze21_4478_SideLeft from "@/assets/amaze21-4478-side-left.jpg";
+import amaze21_4478_Rear from "@/assets/amaze21-4478-rear.jpg";
+import amaze21_4478_Dash from "@/assets/amaze21-4478-dash.jpg";
+import amaze21_4478_Interior from "@/assets/amaze21-4478-interior.jpg";
+import amaze21_4478_RearSeats from "@/assets/amaze21-4478-rear-seats.jpg";
 
 export type Car = {
   slug: string;
@@ -530,6 +574,180 @@ export type Car = {
 
 export const cars: Car[] = [
   {
+    slug: "honda-amaze-vx-cvt-petrol-automatic-2021-4478",
+    serialNumber: "MC168",
+    img: amaze21_4478_Main,
+    name: "Honda Amaze VX CVT",
+    year: 2021,
+    fuel: "Petrol",
+    trans: "Automatic",
+    km: "40,244 km",
+    price: "₹6.80 L",
+    cat: "Sedan",
+    brand: "Honda",
+    model: "Amaze",
+    variant: "VX 1.2 i-VTEC CVT",
+    color: "Modern Steel Metallic",
+    registration: "4478",
+    bodyType: "Sedan",
+    description:
+      "Honda Amaze VX CVT (2021) petrol automatic in sophisticated Modern Steel Metallic finish (Car No: 4478). Low genuine mileage with only 40,244 kms driven. Top-spec VX variant of Honda's refined compact sedan powered by the smooth 1.2L 4-cylinder i-VTEC petrol engine paired with an effortless CVT automatic transmission featuring steering-mounted paddle shifters. Equipped with LED projector headlamps with LED DRLs, chrome wing front grille, front fog lamps with chrome garnish, 15-inch dual-tone diamond-cut alloy wheels, chrome door handles, shark-fin antenna, C-shaped LED tail lamps, lower rear bumper chrome trim, and multi-angle reverse parking camera with sensors. Inside, the spacious dual-tone beige & black cabin offers touchscreen infotainment system with smartphone connectivity, automatic climate control, push-button start/stop with smart keyless entry, cruise control, dual front airbags, and ABS with EBD.",
+    gallery: [
+      amaze21_4478_Main,
+      amaze21_4478_SideRight,
+      amaze21_4478_SideLeft,
+      amaze21_4478_Rear,
+      amaze21_4478_Dash,
+      amaze21_4478_Interior,
+      amaze21_4478_RearSeats,
+    ],
+  },
+  {
+    slug: "renault-duster-rxl-diesel-manual-2012-0123",
+    serialNumber: "MC167",
+    img: duster12_0123_Main,
+    name: "Renault Duster RxL",
+    year: 2012,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "1,78,764 km",
+    price: "₹3.20 L",
+    cat: "SUV",
+    brand: "Renault",
+    model: "Duster",
+    variant: "RxL 1.5 dCi MT",
+    color: "Pearl Supreme White",
+    registration: "0123",
+    bodyType: "SUV",
+    description:
+      "Renault Duster RxL 1.5 dCi (2012) diesel manual in Pearl Supreme White finish (Car No: 0123). Driven 1,78,764 kms. Iconic and rugged compact SUV renowned for its tough ride quality and legendary highway durability, powered by Renault's proven 1.5L K9K dCi turbo-diesel engine paired with a 5-speed manual transmission. Equipped with triple-slat chrome front grille, front fog lamps, black roof rails, wheel arch and side sill protective body cladding, styled steel wheels, chrome DUSTER tailgate garnish with reverse parking camera, rear wiper & defogger, and rear parking sensors. Inside, the spacious dual-tone cabin offers comfortable beige leatherette seat covers, upgraded touchscreen infotainment display, manual air conditioning, all-door power windows, electrically adjustable ORVMs, power steering, and spacious boot capacity.",
+    gallery: [
+      duster12_0123_Main,
+      duster12_0123_SideRight,
+      duster12_0123_SideLeft,
+      duster12_0123_Rear,
+      duster12_0123_Dash,
+      duster12_0123_Interior,
+      duster12_0123_RearSeats,
+    ],
+  },
+  {
+    slug: "mg-hector-plus-sharp-diesel-manual-2023-7722",
+    serialNumber: "MC166",
+    img: hectorPlus23_7722_Main,
+    name: "MG Hector Plus Sharp",
+    year: 2023,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "1,12,688 km",
+    price: "₹14.00 L",
+    cat: "SUV",
+    brand: "MG",
+    model: "Hector Plus",
+    variant: "Sharp 2.0 Turbo Diesel MT",
+    color: "Starry Black",
+    registration: "7722",
+    bodyType: "SUV",
+    description:
+      "MG Hector Plus Sharp 2.0 Turbo Diesel (2023) manual in commanding Starry Black finish (Car No: 7722). Driven 1,12,688 kms. Feature-rich 3-row family SUV powered by the refined 2.0L Multijet turbo-diesel engine paired with a 6-speed manual transmission. Flagship Sharp trim equipped with signature MORRIS GARAGES front lettering, star-mesh black grille with front camera, split LED DRLs & LED headlamps, 18-inch dual-tone machined alloy wheels, integrated side footsteps, silver roof rails, rain visors, connected chrome tailgate strip, LED tail lamps, rear wiper, and Morris Garages rear bumper guard. Inside, the luxurious smoked sepia tan leatherette cabin offers a 10.4-inch vertical HD touchscreen infotainment display with i-SMART connectivity, Infinity premium audio system, digital instrument cluster, multi-function steering wheel with cruise control, automatic climate control, panoramic sunroof, 360-degree camera, 6 airbags, ESP, and ABS with EBD.",
+    gallery: [
+      hectorPlus23_7722_Main,
+      hectorPlus23_7722_SideRight,
+      hectorPlus23_7722_SideLeft,
+      hectorPlus23_7722_Rear,
+      hectorPlus23_7722_Dash,
+      hectorPlus23_7722_Interior,
+      hectorPlus23_7722_RearSeats,
+    ],
+  },
+  {
+    slug: "maruti-suzuki-celerio-vxi-cng-manual-2022-1956",
+    serialNumber: "MC165",
+    img: celerio22_1956_Main,
+    name: "Maruti Suzuki Celerio VXi",
+    year: 2022,
+    fuel: "Petrol + CNG",
+    trans: "Manual",
+    km: "85,641 km",
+    price: "₹4.80 L",
+    cat: "Hatchback",
+    brand: "Maruti Suzuki",
+    model: "Celerio",
+    variant: "VXi S-CNG 1.0 MT",
+    color: "Glistening Grey",
+    registration: "1956",
+    bodyType: "Hatchback",
+    description:
+      "Maruti Suzuki Celerio VXi S-CNG (2022) Petrol + CNG manual in sleek Glistening Grey finish (Car No: 1956). Driven 85,641 kms. New-generation ultra-frugal city hatchback powered by Maruti's DualJet Dual VVT 1.0L K-Series bi-fuel Petrol + factory-fitted S-CNG engine paired with a smooth 5-speed manual transmission. Well-equipped with front fog lamps, chrome-accented front grille, full wheel covers, door visors, chrome window beltline trim, reverse parking camera & sensors, and a stainless steel rear bumper guard. Inside, the spacious black cabin features an aftermarket Sony touchscreen infotainment display, custom dual-tone tan and black leatherette seat covers, manual air conditioning, power windows, power steering, dual front airbags, and ABS with EBD.",
+    gallery: [
+      celerio22_1956_Main,
+      celerio22_1956_SideRight,
+      celerio22_1956_SideLeft,
+      celerio22_1956_Rear,
+      celerio22_1956_Dash,
+      celerio22_1956_Interior,
+      celerio22_1956_RearSeats,
+    ],
+  },
+  {
+    slug: "mahindra-xuv700-ax5-diesel-automatic-2024-4568",
+    serialNumber: "MC164",
+    img: xuv700_24_4568_Main,
+    name: "Mahindra XUV700 AX5",
+    year: 2024,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "69,745 km",
+    price: "₹19.00 L",
+    cat: "SUV",
+    brand: "Mahindra",
+    model: "XUV700",
+    variant: "AX5 2.2 mHawk Diesel AT",
+    color: "Midnight Black",
+    registration: "4568",
+    bodyType: "SUV",
+    description:
+      "Mahindra XUV700 AX5 2.2 mHawk (2024) diesel automatic in commanding Midnight Black finish (Car No: 4568). Driven 69,745 kms. Flagship modern Indian SUV powered by Mahindra's potent 2.2L mHawk turbo-diesel engine paired with a smooth 6-speed torque-converter automatic transmission. The AX5 trim features signature full-LED headlamps with C-shaped LED DRLs, sequential turn indicators, 17-inch diamond-cut alloy wheels, flush-fitting smart door handles, skyroof panoramic sunroof, roof rails, rain visors, rear wiper & defogger, arrow-head LED tail lamps, and a stainless steel rear bumper protector guard. Inside, the sophisticated dual-tone cabin boasts integrated dual 10.25-inch HD screens (AdrenoX infotainment & digital instrument cluster) with wireless Android Auto & Apple CarPlay, plush ivory perforated leatherette seat covers, steering-mounted audio & cruise controls, front center armrest, dual front & curtain airbags, ESP, and ABS with EBD.",
+    gallery: [
+      xuv700_24_4568_Main,
+      xuv700_24_4568_SideRight,
+      xuv700_24_4568_SideLeft,
+      xuv700_24_4568_Rear,
+      xuv700_24_4568_Dash,
+      xuv700_24_4568_Interior,
+      xuv700_24_4568_RearSeats,
+    ],
+  },
+  {
+    slug: "audi-q3-30-tdi-diesel-automatic-2018-0369",
+    serialNumber: "MC163",
+    img: audiq3_18_0369_Main,
+    name: "Audi Q3",
+    year: 2018,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "78,645 km",
+    price: "₹19.50 L",
+    cat: "Luxury",
+    brand: "Audi",
+    model: "Q3",
+    variant: "30 TDI S tronic",
+    color: "Tango Red",
+    registration: "0369",
+    bodyType: "Luxury SUV",
+    description:
+      "Audi Q3 30 TDI (2018) diesel automatic in striking Tango Red finish (Car No: 0369). Driven 78,645 kms. Compact German luxury SUV powered by Audi's refined 2.0L TDI turbo-diesel engine paired with a smooth S tronic automatic transmission. Features include Audi's signature Singleframe hexagonal grille, LED headlamps with daytime running lights, LED tail lamps, 5-spoke silver alloy wheels, silver roof rails, chrome window surrounds, rear wiper with spoiler, twin exhaust tips, and front & rear parking sensors with rugged lower body cladding and silver skid plates. Inside, the premium all-black leather cabin is accented with rich walnut woodgrain trim on the dashboard, doors, and center console, electrically adjustable front seats with lumbar support, a 4-spoke leather-wrapped multi-function steering wheel, Audi Multimedia infotainment system, dual-zone automatic climate control with rear AC vents, electronic parking brake, front center armrest, multiple airbags, ESP, and ABS with EBD.",
+    gallery: [
+      audiq3_18_0369_Main,
+      audiq3_18_0369_SideRight,
+      audiq3_18_0369_SideLeft,
+      audiq3_18_0369_Rear,
+      audiq3_18_0369_Dash,
+      audiq3_18_0369_Interior,
+      audiq3_18_0369_RearSeats,
+    ],
+  },
+  {
     slug: "volkswagen-vento-highline-plus-diesel-automatic-2018-4977",
     serialNumber: "MC162",
     img: vento18_4977_Main,
@@ -554,6 +772,8 @@ export const cars: Car[] = [
       vento18_4977_SideLeft,
       vento18_4977_Rear,
       vento18_4977_Dash,
+      vento18_4977_Interior,
+      vento18_4977_RearSeats,
     ],
   },
   {
