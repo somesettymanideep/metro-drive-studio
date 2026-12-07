@@ -542,6 +542,34 @@ import amaze21_4478_Rear from "@/assets/amaze21-4478-rear.jpg";
 import amaze21_4478_Dash from "@/assets/amaze21-4478-dash.jpg";
 import amaze21_4478_Interior from "@/assets/amaze21-4478-interior.jpg";
 import amaze21_4478_RearSeats from "@/assets/amaze21-4478-rear-seats.jpg";
+import baleno21_6888_Main from "@/assets/baleno21-6888-main.jpg";
+import baleno21_6888_SideRight from "@/assets/baleno21-6888-side-right.jpg";
+import baleno21_6888_SideLeft from "@/assets/baleno21-6888-side-left.jpg";
+import baleno21_6888_Rear from "@/assets/baleno21-6888-rear.jpg";
+import baleno21_6888_Dash from "@/assets/baleno21-6888-dash.jpg";
+import baleno21_6888_Interior from "@/assets/baleno21-6888-interior.jpg";
+import baleno21_6888_RearSeats from "@/assets/baleno21-6888-rear-seats.jpg";
+import amaze19_8173_Main from "@/assets/amaze19-8173-main.jpg";
+import amaze19_8173_SideRight from "@/assets/amaze19-8173-side-right.jpg";
+import amaze19_8173_SideLeft from "@/assets/amaze19-8173-side-left.jpg";
+import amaze19_8173_Rear from "@/assets/amaze19-8173-rear.jpg";
+import amaze19_8173_Dash from "@/assets/amaze19-8173-dash.jpg";
+import amaze19_8173_Interior from "@/assets/amaze19-8173-interior.jpg";
+import amaze19_8173_RearSeats from "@/assets/amaze19-8173-rear-seats.jpg";
+import xuv500_14_6262_Main from "@/assets/xuv500-14-6262-main.jpg";
+import xuv500_14_6262_SideRight from "@/assets/xuv500-14-6262-side-right.jpg";
+import xuv500_14_6262_SideLeft from "@/assets/xuv500-14-6262-side-left.jpg";
+import xuv500_14_6262_Rear from "@/assets/xuv500-14-6262-rear.jpg";
+import xuv500_14_6262_Dash from "@/assets/xuv500-14-6262-dash.jpg";
+import xuv500_14_6262_Interior from "@/assets/xuv500-14-6262-interior.jpg";
+import xuv500_14_6262_RearSeats from "@/assets/xuv500-14-6262-rear-seats.jpg";
+import magnite21_4040_Main from "@/assets/magnite21-4040-main.jpg";
+import magnite21_4040_SideRight from "@/assets/magnite21-4040-side-right.jpg";
+import magnite21_4040_SideLeft from "@/assets/magnite21-4040-side-left.jpg";
+import magnite21_4040_Rear from "@/assets/magnite21-4040-rear.jpg";
+import magnite21_4040_Dash from "@/assets/magnite21-4040-dash.jpg";
+import magnite21_4040_Interior from "@/assets/magnite21-4040-interior.jpg";
+import magnite21_4040_RearSeats from "@/assets/magnite21-4040-rear-seats.jpg";
 
 export type Car = {
   slug: string;
@@ -573,6 +601,122 @@ export type Car = {
 };
 
 export const cars: Car[] = [
+  {
+    slug: "nissan-magnite-xv-executive-petrol-manual-2021-4040",
+    serialNumber: "MC172",
+    img: magnite21_4040_Main,
+    name: "Nissan Magnite XV Executive",
+    year: 2021,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "89,140 km",
+    price: "₹5.50 L",
+    cat: "SUV",
+    brand: "Nissan",
+    model: "Magnite",
+    variant: "XV Executive 1.0L Petrol MT",
+    color: "Onyx Black",
+    registration: "4040",
+    bodyType: "SUV",
+    description:
+      "Nissan Magnite XV Executive (2021) petrol manual in bold Onyx Black finish (Car No: 4040). Driven 89,140 kms. Stylish and practical compact SUV powered by Nissan's fuel-efficient 1.0L Dual VVT petrol engine paired with a 5-speed manual transmission and commanding 205 mm ground clearance. XV Executive trim equipped with chrome-surround octagonal front grille, front & rear silver skid plates, 16-inch dual-tone diamond-cut alloy wheels, silver roof rails, wheel arch & lower door cladding with silver trim, door visors, rear wiper & defogger, shark-fin antenna, stainless steel rear bumper guard, and reverse parking sensors. Inside, the modern dual-tone black & white cabin offers an integrated 2-DIN Bluetooth audio system, digital LCD instrument cluster, steering-mounted controls, custom black & white leatherette seat covers, manual air conditioning, all four power windows, dual front airbags, and ABS with EBD.",
+    gallery: [
+      magnite21_4040_Main,
+      magnite21_4040_SideRight,
+      magnite21_4040_SideLeft,
+      magnite21_4040_Rear,
+      magnite21_4040_Dash,
+      magnite21_4040_Interior,
+      magnite21_4040_RearSeats,
+    ],
+  },
+  {
+    slug: "mahindra-xuv500-w6-diesel-manual-2014-6262",
+    serialNumber: "MC171",
+    img: xuv500_14_6262_Main,
+    name: "Mahindra XUV500 W6",
+    year: 2014,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "90,128 km",
+    price: "₹5.50 L",
+    cat: "SUV",
+    brand: "Mahindra",
+    model: "XUV500",
+    variant: "W6 2.2 mHawk Diesel MT",
+    color: "Dolphin Grey",
+    registration: "6262",
+    bodyType: "SUV",
+    description:
+      "Mahindra XUV500 W6 2.2 mHawk (2014) diesel manual in Dolphin Grey finish (Car No: 6262). Driven 90,128 kms. Spacious and powerful 7-seater SUV built on a monocoque chassis and powered by Mahindra's proven 2.2L mHawk turbo-diesel engine paired with a 6-speed manual transmission. Well-appointed W6 trim featuring cheetah-inspired front grille with chrome slats, projector headlamps, chrome ORVMs with turn indicators, stylish dual-tone aftermarket machined alloy wheels, black roof rails, rear wiper & defogger, twin exhausts, and rear parking sensors. Inside, the dual-tone cabin offers monochrome infotainment display, automatic climate control, multi-function steering wheel with cruise & audio controls, comfortable dual-tone fabric seats, front center armrest, dual airbags, and ABS with EBD.",
+    gallery: [
+      xuv500_14_6262_Main,
+      xuv500_14_6262_SideRight,
+      xuv500_14_6262_SideLeft,
+      xuv500_14_6262_Rear,
+      xuv500_14_6262_Dash,
+      xuv500_14_6262_Interior,
+      xuv500_14_6262_RearSeats,
+    ],
+  },
+  {
+    slug: "honda-amaze-vx-petrol-manual-2019-8173",
+    serialNumber: "MC170",
+    img: amaze19_8173_Main,
+    name: "Honda Amaze VX",
+    year: 2019,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "98,762 km",
+    price: "₹6.50 L",
+    cat: "Sedan",
+    brand: "Honda",
+    model: "Amaze",
+    variant: "VX 1.2 i-VTEC MT",
+    color: "Platinum White Pearl",
+    registration: "8173",
+    bodyType: "Sedan",
+    description:
+      "Honda Amaze VX 1.2 i-VTEC (2019) petrol manual in timeless Platinum White Pearl finish (Car No: 8173). Driven 98,762 kms. Top-spec VX variant of Honda's dependable family sedan powered by the refined 1.2L 4-cylinder i-VTEC petrol engine paired with a smooth 5-speed manual transmission. Equipped with bold solid chrome wing front grille, headlamps with integrated LED DRLs, front fog lamps, 15-inch alloy wheels, shark-fin antenna, body-colored door handles & ORVMs with turn indicators, C-shaped tail lamps, and reverse parking camera with sensors. Inside, the spacious dual-tone beige & black cabin offers an upgraded touchscreen infotainment display, automatic climate control, push-button start/stop with keyless entry, multi-function steering wheel with cruise control, comfortable beige leatherette seat covers, dual front airbags, and ABS with EBD.",
+    gallery: [
+      amaze19_8173_Main,
+      amaze19_8173_SideRight,
+      amaze19_8173_SideLeft,
+      amaze19_8173_Rear,
+      amaze19_8173_Dash,
+      amaze19_8173_Interior,
+      amaze19_8173_RearSeats,
+    ],
+  },
+  {
+    slug: "maruti-suzuki-baleno-alpha-petrol-manual-2021-6888",
+    serialNumber: "MC169",
+    img: baleno21_6888_Main,
+    name: "Maruti Suzuki Baleno Alpha",
+    year: 2021,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "72,071 km",
+    price: "₹6.50 L",
+    cat: "Hatchback",
+    brand: "Maruti Suzuki",
+    model: "Baleno",
+    variant: "Alpha 1.2 Petrol MT",
+    color: "Nexa Blue",
+    registration: "6888",
+    bodyType: "Hatchback",
+    description:
+      "Maruti Suzuki Baleno Alpha (2021) petrol manual in iconic Nexa Blue finish (Car No: 6888). Driven 72,071 kms. Top-of-the-line Alpha variant of India's premier Nexa hatchback powered by the refined and responsive 1.2L DualJet/K12M petrol engine paired with a smooth 5-speed manual transmission. Flagship trim featuring LED projector headlamps with signature LED DRLs, front fog lamps, bold chrome-accented honeycomb grille, 16-inch precision-cut two-tone alloy wheels, chrome door handles, black roof rails, side body moldings with chrome inserts, door visors, LED tail lamps, chrome tailgate garnish, rear wiper & defogger, and reverse parking camera with sensors. Inside, the spacious black cabin offers SmartPlay Studio touchscreen infotainment with Apple CarPlay & Android Auto, automatic climate control, multi-information TFT display, leather-wrapped multi-function steering wheel, push-button start/stop, custom diamond-quilted black leatherette seats, dual front airbags, and ABS with EBD.",
+    gallery: [
+      baleno21_6888_Main,
+      baleno21_6888_SideRight,
+      baleno21_6888_SideLeft,
+      baleno21_6888_Rear,
+      baleno21_6888_Dash,
+      baleno21_6888_Interior,
+      baleno21_6888_RearSeats,
+    ],
+  },
   {
     slug: "honda-amaze-vx-cvt-petrol-automatic-2021-4478",
     serialNumber: "MC168",
