@@ -570,6 +570,49 @@ import magnite21_4040_Rear from "@/assets/magnite21-4040-rear.jpg";
 import magnite21_4040_Dash from "@/assets/magnite21-4040-dash.jpg";
 import magnite21_4040_Interior from "@/assets/magnite21-4040-interior.jpg";
 import magnite21_4040_RearSeats from "@/assets/magnite21-4040-rear-seats.jpg";
+import amaze21_0012_Main from "@/assets/amaze21-0012-main.jpg";
+import amaze21_0012_SideRight from "@/assets/amaze21-0012-side-right.jpg";
+import amaze21_0012_SideLeft from "@/assets/amaze21-0012-side-left.jpg";
+import amaze21_0012_Rear from "@/assets/amaze21-0012-rear.jpg";
+import amaze21_0012_Dash from "@/assets/amaze21-0012-dash.jpg";
+import amaze21_0012_Interior from "@/assets/amaze21-0012-interior.jpg";
+import amaze21_0012_RearSeats from "@/assets/amaze21-0012-rear-seats.jpg";
+import swift18_1229_Main from "@/assets/swift18-1229-main.jpg";
+import swift18_1229_SideRight from "@/assets/swift18-1229-side-right.jpg";
+import swift18_1229_SideLeft from "@/assets/swift18-1229-side-left.jpg";
+import swift18_1229_Rear from "@/assets/swift18-1229-rear.jpg";
+import swift18_1229_Dash from "@/assets/swift18-1229-dash.jpg";
+import swift18_1229_Interior from "@/assets/swift18-1229-interior.jpg";
+import swift18_1229_RearSeats from "@/assets/swift18-1229-rear-seats.jpg";
+import grandi10Nios20_5977_Main from "@/assets/grandi10-nios20-5977-main.jpg";
+import grandi10Nios20_5977_SideRight from "@/assets/grandi10-nios20-5977-side-right.jpg";
+import grandi10Nios20_5977_SideLeft from "@/assets/grandi10-nios20-5977-side-left.jpg";
+import grandi10Nios20_5977_Rear from "@/assets/grandi10-nios20-5977-rear.jpg";
+import grandi10Nios20_5977_Dash from "@/assets/grandi10-nios20-5977-dash.jpg";
+import grandi10Nios20_5977_Interior from "@/assets/grandi10-nios20-5977-interior.jpg";
+import grandi10Nios20_5977_RearSeats from "@/assets/grandi10-nios20-5977-rear-seats.jpg";
+import bolero21_9777_Main from "@/assets/bolero21-9777-main.jpg";
+import bolero21_9777_SideRight from "@/assets/bolero21-9777-side-right.jpg";
+import bolero21_9777_SideLeft from "@/assets/bolero21-9777-side-left.jpg";
+import bolero21_9777_Rear from "@/assets/bolero21-9777-rear.jpg";
+import bolero21_9777_Dash from "@/assets/bolero21-9777-dash.jpg";
+import bolero21_9777_Interior from "@/assets/bolero21-9777-interior.jpg";
+import bolero21_9777_RearSeats from "@/assets/bolero21-9777-rear-seats.jpg";
+import bolero21_9777_ThirdRow from "@/assets/bolero21-9777-third-row.jpg";
+import alto20_7910_Main from "@/assets/alto20-7910-main.jpg";
+import alto20_7910_SideRight from "@/assets/alto20-7910-side-right.jpg";
+import alto20_7910_SideLeft from "@/assets/alto20-7910-side-left.jpg";
+import alto20_7910_Rear from "@/assets/alto20-7910-rear.jpg";
+import alto20_7910_Dash from "@/assets/alto20-7910-dash.jpg";
+import alto20_7910_Interior from "@/assets/alto20-7910-interior.jpg";
+import alto20_7910_RearSeats from "@/assets/alto20-7910-rear-seats.jpg";
+import dzire09_1016_Main from "@/assets/dzire09-1016-main.jpg";
+import dzire09_1016_SideRight from "@/assets/dzire09-1016-side-right.jpg";
+import dzire09_1016_SideLeft from "@/assets/dzire09-1016-side-left.jpg";
+import dzire09_1016_Rear from "@/assets/dzire09-1016-rear.jpg";
+import dzire09_1016_Dash from "@/assets/dzire09-1016-dash.jpg";
+import dzire09_1016_Interior from "@/assets/dzire09-1016-interior.jpg";
+import dzire09_1016_RearSeats from "@/assets/dzire09-1016-rear-seats.jpg";
 
 export type Car = {
   slug: string;
@@ -601,6 +644,181 @@ export type Car = {
 };
 
 export const cars: Car[] = [
+  {
+    slug: "maruti-suzuki-dzire-vxi-petrol-manual-2009-1016",
+    serialNumber: "MC178",
+    img: dzire09_1016_Main,
+    name: "Maruti Suzuki Swift Dzire VXi",
+    year: 2009,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "58,206 km",
+    price: "₹2.40 L",
+    cat: "Sedan",
+    brand: "Maruti Suzuki",
+    model: "Dzire",
+    variant: "VXi Petrol MT",
+    color: "Silky Silver",
+    registration: "1016",
+    bodyType: "Sedan",
+    description:
+      "Maruti Suzuki Swift Dzire VXi (2009) petrol manual in Silky Silver finish (Car No: 1016). Low genuine mileage with only 58,206 kms driven. Dependable, spacious compact family sedan powered by Maruti's smooth petrol engine paired with a 5-speed manual transmission. Well-appointed VXi trim equipped with chrome-slat front grille, clear-lens headlamps, front fog lamps, full wheel covers, black body side moldings, body-colored door handles, rear chrome trunk garnish, rear fog lamp, and rear bumper corner protectors. Inside, the grey cabin offers an integrated factory 2-DIN CD/FM/AM audio system, manual air conditioning with heater, power steering, all four power windows, central locking, rear center armrest, and custom grey & tan-accented leatherette seat covers.",
+    gallery: [
+      dzire09_1016_Main,
+      dzire09_1016_SideRight,
+      dzire09_1016_SideLeft,
+      dzire09_1016_Rear,
+      dzire09_1016_Dash,
+      dzire09_1016_Interior,
+      dzire09_1016_RearSeats,
+    ],
+  },
+  {
+    slug: "maruti-suzuki-alto-800-lxi-optional-petrol-manual-2020-7910",
+    serialNumber: "MC177",
+    img: alto20_7910_Main,
+    name: "Maruti Suzuki Alto 800 LXi (O)",
+    year: 2020,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "52,563 km",
+    price: "₹3.20 L",
+    cat: "Hatchback",
+    brand: "Maruti Suzuki",
+    model: "Alto 800",
+    variant: "LXi (O) Petrol MT",
+    color: "Silky Silver",
+    registration: "7910",
+    bodyType: "Hatchback",
+    description:
+      "Maruti Suzuki Alto 800 LXi (O) (2020) petrol manual in Silky Silver finish (Car No: 7910). Driven 52,563 kms. Reliable, economical, and easy-to-drive city hatchback powered by the proven 796cc F8D petrol engine paired with a smooth 5-speed manual transmission. LXi Optional trim equipped with honeycomb lower front grille, clear-lens headlamps, full wheel covers, black body side moldings, door visors, high-mounted stop lamp, and reverse parking sensors. Inside, the dual-tone grey & beige cabin offers air conditioning with heater, front power windows, custom black leatherette seat covers with white contrast stripe, dual front airbags, and ABS with EBD.",
+    gallery: [
+      alto20_7910_Main,
+      alto20_7910_SideRight,
+      alto20_7910_SideLeft,
+      alto20_7910_Rear,
+      alto20_7910_Dash,
+      alto20_7910_Interior,
+      alto20_7910_RearSeats,
+    ],
+  },
+  {
+    slug: "mahindra-bolero-b6-optional-diesel-manual-2021-9777",
+    serialNumber: "MC176",
+    img: bolero21_9777_Main,
+    name: "Mahindra Bolero B6 (O)",
+    year: 2021,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "1,44,522 km",
+    price: "₹6.20 L",
+    cat: "SUV",
+    brand: "Mahindra",
+    model: "Bolero",
+    variant: "B6 (O) 1.5 mHawk75 Diesel MT",
+    color: "Diamond White",
+    registration: "9777",
+    bodyType: "SUV",
+    description:
+      "Mahindra Bolero B6 (O) (2021) diesel manual in Diamond White finish (Car No: 9777). Driven 1,44,522 kms. Rugged, dependable 7-seater utility SUV powered by Mahindra's BS6 1.5L mHawk75 turbo-diesel engine paired with a 5-speed manual transmission. Top-spec B6 Optional trim equipped with signature vertical-slat grille with chrome accents, clear-lens headlamps, front fog lamps, body side graphics & moldings, side footsteps, door visors, black steel wheels, roof-mounted rear spoiler with high-mounted stop lamp, rear wiper & washer, tailgate-mounted spare wheel with Bolero cover, rear footstep, and reverse parking sensors. Inside, the spacious 7-seater cabin offers a digital instrument cluster, 1-DIN audio system, manual air conditioning with roof-mounted rear AC blower, power windows, dual-tone beige & black seat covers, second-row center armrest, driver airbag, and ABS.",
+    gallery: [
+      bolero21_9777_Main,
+      bolero21_9777_SideRight,
+      bolero21_9777_SideLeft,
+      bolero21_9777_Rear,
+      bolero21_9777_Dash,
+      bolero21_9777_Interior,
+      bolero21_9777_RearSeats,
+      bolero21_9777_ThirdRow,
+    ],
+  },
+  {
+    slug: "hyundai-grand-i10-nios-sportz-petrol-automatic-2020-5977",
+    serialNumber: "MC175",
+    img: grandi10Nios20_5977_Main,
+    name: "Hyundai Grand i10 Nios Sportz",
+    year: 2020,
+    fuel: "Petrol",
+    trans: "Automatic",
+    km: "31,442 km",
+    price: "₹5.50 L",
+    cat: "Hatchback",
+    brand: "Hyundai",
+    model: "Grand i10 Nios",
+    variant: "Sportz 1.2 Kappa Petrol AMT",
+    color: "Polar White",
+    registration: "5977",
+    bodyType: "Hatchback",
+    description:
+      "Hyundai Grand i10 Nios Sportz (2020) petrol automatic in Polar White finish (Car No: 5977). Low genuine mileage with only 31,442 kms driven. Modern, refined city hatchback powered by Hyundai's smooth 1.2L Kappa petrol engine paired with an effortless Smart Auto AMT automatic transmission. Well-loaded Sportz trim equipped with signature cascading front grille with integrated boomerang LED DRLs, projector headlamps, projector fog lamps, gunmetal grey alloy wheels, roof rails, shark-fin antenna, door visors, chrome lower door garnish, rear defogger, and reverse parking camera with sensors. Inside, the stylish dual-tone cabin offers a touchscreen infotainment display, automatic climate control with digital display, rear AC vents, multi-function steering wheel with audio & calling controls, custom black & beige leatherette seat covers, dual front airbags, and ABS with EBD.",
+    gallery: [
+      grandi10Nios20_5977_Main,
+      grandi10Nios20_5977_SideRight,
+      grandi10Nios20_5977_SideLeft,
+      grandi10Nios20_5977_Rear,
+      grandi10Nios20_5977_Dash,
+      grandi10Nios20_5977_Interior,
+      grandi10Nios20_5977_RearSeats,
+    ],
+  },
+  {
+    slug: "maruti-suzuki-swift-vdi-diesel-automatic-2018-1229",
+    serialNumber: "MC174",
+    img: swift18_1229_Main,
+    name: "Maruti Suzuki Swift VDi",
+    year: 2018,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "96,131 km",
+    price: "₹5.80 L",
+    cat: "Hatchback",
+    brand: "Maruti Suzuki",
+    model: "Swift",
+    variant: "VDi 1.3 Diesel AMT",
+    color: "Pearl Arctic White",
+    registration: "1229",
+    bodyType: "Hatchback",
+    description:
+      "Maruti Suzuki Swift VDi (2018) diesel automatic in Pearl Arctic White finish (Car No: 1229). Driven 96,131 kms. Sporty and fuel-efficient hatchback powered by the proven 1.3L DDiS turbo-diesel engine paired with a convenient AGS (AMT) automatic transmission. Equipped with black honeycomb front grille with chrome bar, halogen headlamps, front fog lamps, body-colored ORVMs with integrated turn indicators, full wheel covers, door visors, black side body moldings, black rear roof spoiler, shark-fin antenna, LED tail lamps, rear bumper corner protectors, and reverse parking sensors. Inside, the black cabin features an upgraded touchscreen infotainment display, flat-bottom steering wheel with audio & calling controls, custom maroon leatherette seat covers, manual air conditioning, dual front airbags, and ABS with EBD.",
+    gallery: [
+      swift18_1229_Main,
+      swift18_1229_SideRight,
+      swift18_1229_SideLeft,
+      swift18_1229_Rear,
+      swift18_1229_Dash,
+      swift18_1229_Interior,
+      swift18_1229_RearSeats,
+    ],
+  },
+  {
+    slug: "honda-amaze-vx-cvt-petrol-automatic-2021-0012",
+    serialNumber: "MC173",
+    img: amaze21_0012_Main,
+    name: "Honda Amaze VX CVT",
+    year: 2021,
+    fuel: "Petrol",
+    trans: "Automatic",
+    km: "53,210 km",
+    price: "₹6.50 L",
+    cat: "Sedan",
+    brand: "Honda",
+    model: "Amaze",
+    variant: "VX 1.2 i-VTEC CVT",
+    color: "Lunar Silver Metallic",
+    registration: "0012",
+    bodyType: "Sedan",
+    description:
+      "Honda Amaze VX CVT 1.2 i-VTEC (2021) petrol automatic in Lunar Silver Metallic finish (Car No: 0012). Driven 53,210 kms. Top-spec VX automatic variant of Honda's dependable family sedan powered by the refined 1.2L 4-cylinder i-VTEC petrol engine paired with a smooth CVT automatic transmission featuring steering-mounted paddle shifters. Equipped with bold solid chrome wing front grille, headlamps with integrated LED DRLs, front fog lamps, 15-inch silver alloy wheels, shark-fin antenna, body-colored door handles & ORVMs with turn indicators, C-shaped tail lamps, and rear parking sensors. Inside, the spacious dual-tone black & beige cabin offers a touchscreen infotainment display, automatic climate control, push-button start/stop, multi-function steering wheel, custom black & beige leatherette seat covers, rear center armrest with cup holders, dual front airbags, and ABS with EBD.",
+    gallery: [
+      amaze21_0012_Main,
+      amaze21_0012_SideRight,
+      amaze21_0012_SideLeft,
+      amaze21_0012_Rear,
+      amaze21_0012_Dash,
+      amaze21_0012_Interior,
+      amaze21_0012_RearSeats,
+    ],
+  },
   {
     slug: "nissan-magnite-xv-executive-petrol-manual-2021-4040",
     serialNumber: "MC172",
