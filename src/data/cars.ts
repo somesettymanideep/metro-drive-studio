@@ -613,6 +613,35 @@ import dzire09_1016_Rear from "@/assets/dzire09-1016-rear.jpg";
 import dzire09_1016_Dash from "@/assets/dzire09-1016-dash.jpg";
 import dzire09_1016_Interior from "@/assets/dzire09-1016-interior.jpg";
 import dzire09_1016_RearSeats from "@/assets/dzire09-1016-rear-seats.jpg";
+import bmwX1_17_5050_Main from "@/assets/bmwx1-17-5050-main.jpg";
+import bmwX1_17_5050_SideRight from "@/assets/bmwx1-17-5050-side-right.jpg";
+import bmwX1_17_5050_SideLeft from "@/assets/bmwx1-17-5050-side-left.jpg";
+import bmwX1_17_5050_Rear from "@/assets/bmwx1-17-5050-rear.jpg";
+import bmwX1_17_5050_Dash from "@/assets/bmwx1-17-5050-dash.jpg";
+import bmwX1_17_5050_Interior from "@/assets/bmwx1-17-5050-interior.jpg";
+import bmwX1_17_5050_RearSeats from "@/assets/bmwx1-17-5050-rear-seats.jpg";
+import crysta21_2799_Main from "@/assets/crysta21-2799-main.jpg";
+import crysta21_2799_SideRight from "@/assets/crysta21-2799-side-right.jpg";
+import crysta21_2799_SideLeft from "@/assets/crysta21-2799-side-left.jpg";
+import crysta21_2799_Rear from "@/assets/crysta21-2799-rear.jpg";
+import crysta21_2799_Dash from "@/assets/crysta21-2799-dash.jpg";
+import crysta21_2799_Interior from "@/assets/crysta21-2799-interior.jpg";
+import crysta21_2799_RearSeats from "@/assets/crysta21-2799-rear-seats.jpg";
+import crysta21_2799_ThirdRow from "@/assets/crysta21-2799-third-row.jpg";
+import baleno24_2000_Main from "@/assets/baleno24-2000-main.jpg";
+import baleno24_2000_SideRight from "@/assets/baleno24-2000-side-right.jpg";
+import baleno24_2000_SideLeft from "@/assets/baleno24-2000-side-left.jpg";
+import baleno24_2000_Rear from "@/assets/baleno24-2000-rear.jpg";
+import baleno24_2000_Dash from "@/assets/baleno24-2000-dash.jpg";
+import baleno24_2000_Interior from "@/assets/baleno24-2000-interior.jpg";
+import baleno24_2000_RearSeats from "@/assets/baleno24-2000-rear-seats.jpg";
+import amaze16_1407_Main from "@/assets/amaze16-1407-main.jpg";
+import amaze16_1407_SideRight from "@/assets/amaze16-1407-side-right.jpg";
+import amaze16_1407_SideLeft from "@/assets/amaze16-1407-side-left.jpg";
+import amaze16_1407_Rear from "@/assets/amaze16-1407-rear.jpg";
+import amaze16_1407_Dash from "@/assets/amaze16-1407-dash.jpg";
+import amaze16_1407_Interior from "@/assets/amaze16-1407-interior.jpg";
+import amaze16_1407_RearSeats from "@/assets/amaze16-1407-rear-seats.jpg";
 
 export type Car = {
   slug: string;
@@ -644,6 +673,124 @@ export type Car = {
 };
 
 export const cars: Car[] = [
+  {
+    slug: "honda-amaze-sx-petrol-manual-2016-1407",
+    serialNumber: "MC182",
+    img: amaze16_1407_Main,
+    name: "Honda Amaze SX",
+    year: 2016,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "65,248 km",
+    price: "₹4.20 L",
+    cat: "Sedan",
+    brand: "Honda",
+    model: "Amaze",
+    variant: "SX 1.2 i-VTEC MT",
+    color: "Carnelian Red Pearl",
+    registration: "1407",
+    stateRegistration: "TS (Telangana)",
+    bodyType: "Sedan",
+    description:
+      "Honda Amaze SX 1.2 i-VTEC (2016) petrol manual in Carnelian Red Pearl finish with Telangana (TS) registration (Car No: 1407). Driven 65,248 kms. Facelifted, reliable family compact sedan powered by Honda's refined 1.2L 4-cylinder i-VTEC petrol engine paired with a smooth 5-speed manual transmission. Well-equipped SX trim featuring bold chrome front grille, clear-lens headlamps, body-colored door handles & ORVMs, full wheel covers, rear chrome trunk garnish, and spacious boot. Inside, the dual-tone black & beige cabin offers an integrated 2-DIN audio system, automatic climate control with digital display, steering-mounted audio controls, all four power windows, custom beige diamond-quilted leatherette seat covers, rear center armrest with cup holders, dual front airbags, and ABS with EBD.",
+    gallery: [
+      amaze16_1407_Main,
+      amaze16_1407_SideRight,
+      amaze16_1407_SideLeft,
+      amaze16_1407_Rear,
+      amaze16_1407_Dash,
+      amaze16_1407_Interior,
+      amaze16_1407_RearSeats,
+    ],
+  },
+  {
+    slug: "maruti-suzuki-baleno-alpha-ags-petrol-automatic-2024-2000",
+    serialNumber: "MC181",
+    img: baleno24_2000_Main,
+    name: "Maruti Suzuki Baleno Alpha AGS",
+    year: 2024,
+    fuel: "Petrol",
+    trans: "Automatic",
+    km: "57,447 km",
+    price: "₹8.30 L",
+    cat: "Hatchback",
+    brand: "Maruti Suzuki",
+    model: "Baleno",
+    variant: "Alpha 1.2 DualJet Petrol AGS",
+    color: "Nexa Blue",
+    registration: "2000",
+    bodyType: "Hatchback",
+    description:
+      "Maruti Suzuki Baleno Alpha AGS (2024) petrol automatic in iconic Nexa Blue finish (Car No: 2000). Driven 57,447 kms. Flagship Alpha automatic variant of the new-age Nexa hatchback powered by the refined 1.2L DualJet Dual VVT K-Series petrol engine paired with a smooth 5-speed AGS (AMT) automatic transmission. Loaded with top-spec features including LED projector headlamps with NEXTre' LED DRLs, LED fog lamps with chrome garnish, 16-inch precision-cut dual-tone alloy wheels, chrome door handles, window beltline & lower door garnish, door visors, LED tail lamps, rear wiper & defogger, rear bumper guard, 360-degree view camera, and reverse parking sensors. Inside, the modern dual-tone cabin offers a 9-inch SmartPlay Pro+ touchscreen infotainment system, Heads-Up Display (HUD), automatic climate control with rear AC vents, push-button start/stop, flat-bottom steering wheel with cruise & audio controls, front center armrest, perforated black leatherette seat covers, multiple airbags, ESP, and ABS with EBD.",
+    gallery: [
+      baleno24_2000_Main,
+      baleno24_2000_SideRight,
+      baleno24_2000_SideLeft,
+      baleno24_2000_Rear,
+      baleno24_2000_Dash,
+      baleno24_2000_Interior,
+      baleno24_2000_RearSeats,
+    ],
+  },
+  {
+    slug: "toyota-innova-crysta-2-4-v-diesel-manual-2021-2799",
+    serialNumber: "MC180",
+    img: crysta21_2799_Main,
+    name: "Toyota Innova Crysta 2.4 V",
+    year: 2021,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "1,58,527 km",
+    price: "₹21.00 L",
+    cat: "SUV",
+    brand: "Toyota",
+    model: "Innova Crysta",
+    variant: "2.4 V Diesel MT",
+    color: "Silver Metallic",
+    registration: "2799",
+    bodyType: "MPV",
+    description:
+      "Toyota Innova Crysta 2.4 V (2021) diesel manual in Silver Metallic finish (Car No: 2799). Driven 1,58,527 kms. Facelifted 8-seater family MPV powered by Toyota's proven 2.4L GD-series turbo-diesel engine paired with a 5-speed manual transmission. Well-appointed 2.4 V trim equipped with bold black & chrome trapezoidal front grille, LED projector headlamps, front fog lamps, dual-tone diamond-cut alloy wheels, chrome door handles & ORVMs with turn indicators, door visors, shark-fin antenna, rear spoiler, rear wiper & washer, rear bumper guard, and reverse parking sensors. Inside, the refined black 8-seater cabin features woodgrain dashboard & steering wheel accents, touchscreen infotainment display, automatic climate control with roof-mounted rear AC vents and ambient LED lighting, push-button start/stop, multi-function steering wheel with cruise control, black leatherette seat covers with contrast stitching, second-row center armrest, folding seatback tray tables, front center armrest, multiple airbags, and ABS with EBD.",
+    gallery: [
+      crysta21_2799_Main,
+      crysta21_2799_SideRight,
+      crysta21_2799_SideLeft,
+      crysta21_2799_Rear,
+      crysta21_2799_Dash,
+      crysta21_2799_Interior,
+      crysta21_2799_RearSeats,
+      crysta21_2799_ThirdRow,
+    ],
+  },
+  {
+    slug: "bmw-x1-sdrive20d-diesel-automatic-2017-5050",
+    serialNumber: "MC179",
+    img: bmwX1_17_5050_Main,
+    name: "BMW X1 sDrive20d",
+    year: 2017,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "1,06,444 km",
+    price: "₹13.00 L",
+    cat: "Luxury",
+    brand: "BMW",
+    model: "X1",
+    variant: "sDrive20d 2.0L Diesel AT",
+    color: "Mediterranean Blue",
+    registration: "5050",
+    bodyType: "Luxury SUV",
+    description:
+      "BMW X1 sDrive20d (2017) diesel automatic in Mediterranean Blue finish (Car No: 5050). Driven 1,06,444 kms. Dynamic German compact luxury SUV powered by BMW's refined 2.0L TwinPower Turbo 4-cylinder diesel engine paired with an 8-speed Steptronic automatic transmission. Equipped with signature chrome-surround kidney grille, LED headlamps with daytime running lights, front fog lamps, 17-inch 5-twin-spoke alloy wheels, black roof rails, lower body cladding with front & rear silver skid plates, LED tail lamps, rear wiper & washer, twin exhausts, and rear parking sensors. Inside, the premium dual-tone black & Canberra Beige cabin offers an iDrive infotainment display with rotary controller, dual-zone automatic climate control with rear AC vents, push-button start/stop, electrically adjustable driver seat with memory presets, 3-spoke multi-function steering wheel, electronic parking brake, front & rear center armrests, beige leather upholstery, multiple airbags, and ABS with DSC.",
+    gallery: [
+      bmwX1_17_5050_Main,
+      bmwX1_17_5050_SideRight,
+      bmwX1_17_5050_SideLeft,
+      bmwX1_17_5050_Rear,
+      bmwX1_17_5050_Dash,
+      bmwX1_17_5050_Interior,
+      bmwX1_17_5050_RearSeats,
+    ],
+  },
   {
     slug: "maruti-suzuki-dzire-vxi-petrol-manual-2009-1016",
     serialNumber: "MC178",
