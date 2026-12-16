@@ -395,6 +395,50 @@ import amaze16_1407_Rear from "@/assets/amaze16-1407-rear.jpg";
 import amaze16_1407_Dash from "@/assets/amaze16-1407-dash.jpg";
 import amaze16_1407_Interior from "@/assets/amaze16-1407-interior.jpg";
 import amaze16_1407_RearSeats from "@/assets/amaze16-1407-rear-seats.jpg";
+import safari25_1626_Main from "@/assets/safari25-1626-main.jpg";
+import safari25_1626_SideRight from "@/assets/safari25-1626-side-right.jpg";
+import safari25_1626_SideLeft from "@/assets/safari25-1626-side-left.jpg";
+import safari25_1626_Rear from "@/assets/safari25-1626-rear.jpg";
+import safari25_1626_Dash from "@/assets/safari25-1626-dash.jpg";
+import safari25_1626_Interior from "@/assets/safari25-1626-interior.jpg";
+import safari25_1626_RearSeats from "@/assets/safari25-1626-rear-seats.jpg";
+import safari25_1626_ThirdRow from "@/assets/safari25-1626-third-row.jpg";
+import audia4_15_1369_Main from "@/assets/audia4-15-1369-main.jpg";
+import audia4_15_1369_SideRight from "@/assets/audia4-15-1369-side-right.jpg";
+import audia4_15_1369_SideLeft from "@/assets/audia4-15-1369-side-left.jpg";
+import audia4_15_1369_Rear from "@/assets/audia4-15-1369-rear.jpg";
+import audia4_15_1369_Dash from "@/assets/audia4-15-1369-dash.jpg";
+import audia4_15_1369_Interior from "@/assets/audia4-15-1369-interior.jpg";
+import audia4_15_1369_RearSeats from "@/assets/audia4-15-1369-rear-seats.jpg";
+import volvoV40_16_1421_Main from "@/assets/volvo-v40-16-1421-main.jpg";
+import volvoV40_16_1421_SideRight from "@/assets/volvo-v40-16-1421-side-right.jpg";
+import volvoV40_16_1421_SideLeft from "@/assets/volvo-v40-16-1421-side-left.jpg";
+import volvoV40_16_1421_Rear from "@/assets/volvo-v40-16-1421-rear.jpg";
+import volvoV40_16_1421_Dash from "@/assets/volvo-v40-16-1421-dash.jpg";
+import volvoV40_16_1421_Interior from "@/assets/volvo-v40-16-1421-interior.jpg";
+import volvoV40_16_1421_RearSeats from "@/assets/volvo-v40-16-1421-rear-seats.jpg";
+import volvoV40_16_1421_Sunroof from "@/assets/volvo-v40-16-1421-sunroof.jpg";
+import dzire12_8501_Main from "@/assets/dzire12-8501-main.jpg";
+import dzire12_8501_SideRight from "@/assets/dzire12-8501-side-right.jpg";
+import dzire12_8501_SideLeft from "@/assets/dzire12-8501-side-left.jpg";
+import dzire12_8501_Rear from "@/assets/dzire12-8501-rear.jpg";
+import dzire12_8501_Dash from "@/assets/dzire12-8501-dash.jpg";
+import dzire12_8501_Interior from "@/assets/dzire12-8501-interior.jpg";
+import dzire12_8501_RearSeats from "@/assets/dzire12-8501-rear-seats.jpg";
+import brezza24_9111_Main from "@/assets/brezza24-9111-main.jpg";
+import brezza24_9111_SideRight from "@/assets/brezza24-9111-side-right.jpg";
+import brezza24_9111_SideLeft from "@/assets/brezza24-9111-side-left.jpg";
+import brezza24_9111_Rear from "@/assets/brezza24-9111-rear.jpg";
+import brezza24_9111_Dash from "@/assets/brezza24-9111-dash.jpg";
+import brezza24_9111_Interior from "@/assets/brezza24-9111-interior.jpg";
+import brezza24_9111_RearSeats from "@/assets/brezza24-9111-rear-seats.jpg";
+import rapid16_1214_Main from "@/assets/rapid16-1214-main.jpg";
+import rapid16_1214_SideRight from "@/assets/rapid16-1214-side-right.jpg";
+import rapid16_1214_SideLeft from "@/assets/rapid16-1214-side-left.jpg";
+import rapid16_1214_Rear from "@/assets/rapid16-1214-rear.jpg";
+import rapid16_1214_Dash from "@/assets/rapid16-1214-dash.jpg";
+import rapid16_1214_Interior from "@/assets/rapid16-1214-interior.jpg";
+import rapid16_1214_RearSeats from "@/assets/rapid16-1214-rear-seats.jpg";
 
 export type Car = {
   slug: string;
@@ -426,6 +470,182 @@ export type Car = {
 };
 
 export const cars: Car[] = [
+  {
+    slug: "skoda-rapid-style-plus-diesel-automatic-2016-1214",
+    serialNumber: "MC159",
+    img: rapid16_1214_Main,
+    name: "Skoda Rapid Style Plus",
+    year: 2016,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "1,35,670 km",
+    price: "₹5.20 L",
+    cat: "Sedan",
+    brand: "Skoda",
+    model: "Rapid",
+    variant: "Style Plus 1.5 TDI DSG AT",
+    color: "Cappuccino Beige",
+    registration: "1214",
+    bodyType: "Sedan",
+    description:
+      "Skoda Rapid Style Plus (2016) diesel automatic sedan in Cappuccino Beige finish (Car No: 1214) with 1,35,670 kms driven. Powered by Skoda's torquey 1.5L TDI diesel engine paired with a smooth 7-speed DSG automatic transmission. Style Plus trim equipped with signature vertical-slat grille with chrome surround, projector headlamps, front fog lamps, 5-spoke silver alloy wheels, body-colored ORVMs & door handles, blacked-out B-pillars, rear windshield defogger, and reverse parking sensors. Inside, the dual-tone black & beige cabin features a 3-spoke multi-function steering wheel, factory 2-DIN audio system, Climatronic automatic climate control with rear AC vents, DSG automatic gear selector, chrome inner door handles, front & rear center armrests, perforated beige leatherette seat upholstery, dual front airbags, and ABS.",
+    gallery: [
+      rapid16_1214_Main,
+      rapid16_1214_SideRight,
+      rapid16_1214_SideLeft,
+      rapid16_1214_Rear,
+      rapid16_1214_Dash,
+      rapid16_1214_Interior,
+      rapid16_1214_RearSeats,
+    ],
+  },
+  {
+    slug: "maruti-suzuki-brezza-zxi-plus-petrol-manual-2024-9111",
+    serialNumber: "MC158",
+    img: brezza24_9111_Main,
+    name: "Maruti Suzuki Brezza ZXi+",
+    year: 2024,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "36,432 km",
+    price: "₹11.50 L",
+    cat: "SUV",
+    brand: "Maruti Suzuki",
+    model: "Brezza",
+    variant: "ZXi+ 1.5 Smart Hybrid Petrol MT",
+    color: "Pearl Arctic White",
+    registration: "9111",
+    bodyType: "Compact SUV",
+    description:
+      "Maruti Suzuki Brezza ZXi+ Smart Hybrid (2024) petrol manual in Pearl Arctic White finish (Car No: 9111). Low genuine mileage with only 36,432 kms driven. Top-of-the-line compact SUV powered by Maruti's refined 1.5L K15C Smart Hybrid petrol engine paired with a smooth 5-speed manual transmission. Flagship ZXi+ trim equipped with dual LED projector headlamps with twin L-shaped LED DRLs, LED fog lamps, 16-inch precision-cut dual-tone alloy wheels, silver roof rails, chrome window beltline, door visors, shark-fin antenna, rear spoiler, rear wiper & defogger, stainless steel rear bumper guard, 360-degree view camera, and reverse parking sensors. Inside, the dual-tone black & brown cabin offers a 9-inch SmartPlay Pro+ touchscreen infotainment system, Heads-Up Display (HUD), automatic climate control with rear AC vents, push-button start/stop, flat-bottom steering wheel with cruise & audio controls, front & rear center armrests with cup holders, custom black & brown leatherette seat covers, multiple airbags, ESP, and ABS with EBD.",
+    gallery: [
+      brezza24_9111_Main,
+      brezza24_9111_SideRight,
+      brezza24_9111_SideLeft,
+      brezza24_9111_Rear,
+      brezza24_9111_Dash,
+      brezza24_9111_Interior,
+      brezza24_9111_RearSeats,
+    ],
+  },
+  {
+    slug: "maruti-suzuki-dzire-vxi-petrol-automatic-2012-8501",
+    serialNumber: "MC157",
+    img: dzire12_8501_Main,
+    name: "Maruti Suzuki Swift Dzire VXi AT",
+    year: 2012,
+    fuel: "Petrol",
+    trans: "Automatic",
+    km: "88,219 km",
+    price: "₹3.20 L",
+    cat: "Sedan",
+    brand: "Maruti Suzuki",
+    model: "Dzire",
+    variant: "VXi 1.2 K-Series Petrol AT",
+    color: "Pearl Arctic White",
+    registration: "8501",
+    bodyType: "Sedan",
+    description:
+      "Maruti Suzuki Swift Dzire VXi AT (2012) petrol automatic in Pearl Arctic White finish (Car No: 8501). Driven 88,219 kms. Reliable and comfortable automatic compact family sedan powered by Maruti's smooth 1.2L K-Series VVT petrol engine paired with a torque-converter automatic transmission. Well-appointed VXi Automatic trim equipped with clear-lens headlamps, front fog lamps, full wheel covers, body-colored door handles & ORVMs with integrated turn indicators, rear chrome trunk garnish, and rear fog lamp. Inside, the dual-tone black & beige cabin offers faux woodgrain dashboard trim, an integrated factory 2-DIN audio system, manual air conditioning with heater, power steering, all four power windows, central locking, rear center armrest, and beige leatherette seat covers.",
+    gallery: [
+      dzire12_8501_Main,
+      dzire12_8501_SideRight,
+      dzire12_8501_SideLeft,
+      dzire12_8501_Rear,
+      dzire12_8501_Dash,
+      dzire12_8501_Interior,
+      dzire12_8501_RearSeats,
+    ],
+  },
+  {
+    slug: "volvo-v40-d3-r-design-diesel-automatic-2016-1421",
+    serialNumber: "MC156",
+    img: volvoV40_16_1421_Main,
+    name: "Volvo V40 D3 R-Design",
+    year: 2016,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "1,16,260 km",
+    price: "₹9.50 L",
+    cat: "Luxury",
+    brand: "Volvo",
+    model: "V40",
+    variant: "D3 R-Design 2.0L Diesel AT",
+    color: "Passion Red",
+    registration: "1421",
+    bodyType: "Luxury Hatchback",
+    description:
+      "Volvo V40 D3 R-Design (2016) diesel automatic in striking Passion Red with contrast black roof finish (Car No: 1421). Driven 1,16,260 kms. Sporty Scandinavian luxury hatchback powered by Volvo's refined 2.0L D3 turbo-diesel engine paired with a smooth 6-speed Geartronic automatic transmission featuring paddle shifters. R-Design trim equipped with gloss black mesh front grille, bi-xenon headlamps with headlight washers, 5-spoke diamond-cut R-Design alloy wheels, gloss black ORVMs, panoramic glass roof, chrome window surrounds, rear diffuser with dual exhausts, rear wiper & spoiler, and front & rear parking sensors. Inside, the sporty all-black cabin features R-Design perforated leather multi-function steering wheel, floating center stack with dual-zone automatic climate control, push-button start/stop, digital TFT instrument cluster, electrically adjustable driver sport seat with memory presets, black leather upholstery with contrast stitching, metallic sport pedals, front & rear center armrests, City Safety autonomous braking, multiple airbags, and Volvo's benchmark 5-star safety suite.",
+    gallery: [
+      volvoV40_16_1421_Main,
+      volvoV40_16_1421_SideRight,
+      volvoV40_16_1421_SideLeft,
+      volvoV40_16_1421_Rear,
+      volvoV40_16_1421_Dash,
+      volvoV40_16_1421_Interior,
+      volvoV40_16_1421_RearSeats,
+      volvoV40_16_1421_Sunroof,
+    ],
+  },
+  {
+    slug: "audi-a4-35-tdi-diesel-automatic-2015-1369",
+    serialNumber: "MC155",
+    img: audia4_15_1369_Main,
+    name: "Audi A4 35 TDI",
+    year: 2015,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "82,569 km",
+    price: "₹12.50 L",
+    cat: "Luxury",
+    brand: "Audi",
+    model: "A4",
+    variant: "35 TDI Multitronic",
+    color: "Ibis White",
+    registration: "1369",
+    bodyType: "Luxury Sedan",
+    description:
+      "Audi A4 35 TDI (2015) diesel automatic in elegant Ibis White finish (Car No: 1369). Driven 82,569 kms. Executive German luxury sedan powered by Audi's refined 2.0L TDI turbocharged 4-cylinder diesel engine paired with a smooth Multitronic automatic transmission. Features include signature Singleframe chrome-slat front grille, bi-xenon headlamps with LED daytime running lights, LED tail lamps, 10-spoke silver alloy wheels, chrome window surrounds, electric sunroof, twin exhausts, and rear parking sensors. Inside, the rich brown & beige cabin offers walnut woodgrain inlays, plush beige leather upholstery, electrically adjustable front seats with lumbar support, Audi Concert audio & multimedia interface, dual-zone automatic climate control with rear AC vents, multi-function steering wheel, electronic parking brake, front & rear center armrests, multiple airbags, ESP, and ABS with EBD.",
+    gallery: [
+      audia4_15_1369_Main,
+      audia4_15_1369_SideRight,
+      audia4_15_1369_SideLeft,
+      audia4_15_1369_Rear,
+      audia4_15_1369_Dash,
+      audia4_15_1369_Interior,
+      audia4_15_1369_RearSeats,
+    ],
+  },
+  {
+    slug: "tata-safari-pure-x-diesel-automatic-2025-1626",
+    serialNumber: "MC154",
+    img: safari25_1626_Main,
+    name: "Tata Safari Pure X",
+    year: 2025,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "18,030 km",
+    price: "₹20.00 L",
+    cat: "SUV",
+    brand: "Tata",
+    model: "Safari",
+    variant: "Pure X 2.0 Kryotec Diesel AT",
+    color: "Stellar Frost White",
+    registration: "1626",
+    bodyType: "SUV",
+    description:
+      "Tata Safari Pure X (2025) diesel automatic in Stellar Frost White finish (Car No: 1626). Low genuine mileage with only 18,030 kms driven. New-generation flagship 7-seater SUV built on the Land Rover-derived OMEGARC architecture and powered by Tata's potent 2.0L Kryotec turbo-diesel engine paired with a smooth 6-speed automatic transmission featuring paddle shifters. Equipped with connected full-width LED DRLs, Bi-LED projector headlamps, parametric front grille with 360-degree camera, 17-inch alloy wheels, side footsteps, black roof rails, panoramic sunroof, connected LED tail lamps, rear wiper & washer, silver front & rear skid plates, and reverse parking sensors. Inside, the modern dual-tone 7-seater cabin offers a floating 10.25-inch touchscreen infotainment display, digital instrument cluster, illuminated 4-spoke steering wheel, push-button start/stop, touch-based automatic climate control with rear AC vents, electronic gear shifter, electronic parking brake with auto hold, dual-tone leatherette seat covers, multiple airbags, ESP, and ABS with EBD.",
+    gallery: [
+      safari25_1626_Main,
+      safari25_1626_SideRight,
+      safari25_1626_SideLeft,
+      safari25_1626_Rear,
+      safari25_1626_Dash,
+      safari25_1626_Interior,
+      safari25_1626_RearSeats,
+      safari25_1626_ThirdRow,
+    ],
+  },
   {
     slug: "honda-amaze-sx-petrol-manual-2016-1407",
     serialNumber: "MC153",
