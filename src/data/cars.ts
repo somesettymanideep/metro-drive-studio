@@ -12,11 +12,6 @@ import tigorRearSeats from "@/assets/tigor-rear-seats.webp";
 ;
 ;
 ;
-import xuvSideRight from "@/assets/car-xuv500-side-right.webp";
-import xuvSideLeft from "@/assets/car-xuv500-side-left.webp";
-import xuvRear from "@/assets/car-xuv500-rear.webp";
-import xuvDashboard from "@/assets/car-xuv500-dashboard.webp";
-import xuvInterior from "@/assets/car-xuv500-interior.webp";
 import amazeFront from "@/assets/honda-amaze-main.webp";
 import amazeSide from "@/assets/amaze2-side.webp";
 import amazeDash from "@/assets/amaze3-dash.webp";
@@ -30,8 +25,6 @@ import amaze19Interior from "@/assets/amaze2019-interior.webp";
 import amaze19RearSeats from "@/assets/amaze2019-rear-seats.webp";
 import amaze19Dash2 from "@/assets/amaze2019-dashboard-2.webp";
 import amaze19Main from "@/assets/amaze19-main.webp";
-import xuvMain from "@/assets/xuv500-main.webp";
-
 
 import ertiga24Zxi2793Main from "@/assets/ertiga24-2793-main.jpg";
 import ertiga24Zxi2793SideRight from "@/assets/ertiga24-2793-side-right.jpg";
@@ -51,7 +44,6 @@ import innova12Interior from "@/assets/innova12-6566-interior.jpg";
 import innova12RearSeats from "@/assets/innova12-6566-rear-seats.jpg";
 import innova12ThirdRow from "@/assets/innova12-6566-third-row.jpg";
 
-
 import ignis18Main from "@/assets/ignis18-7079-main.jpg";
 import ignis18SideRight from "@/assets/ignis18-7079-side-right.jpg";
 import ignis18SideLeft from "@/assets/ignis18-7079-side-left.jpg";
@@ -65,19 +57,6 @@ import innova05SideRight from "@/assets/innova05-side-right.jpg";
 import innova05Rear from "@/assets/innova05-rear.jpg";
 import innova05Interior from "@/assets/innova05-interior.jpg";
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 import storme18_0016_Main from "@/assets/storme18-0016-main.jpg";
 import storme18_0016_Rear from "@/assets/storme18-0016-rear.jpg";
 import storme18_0016_SideRight from "@/assets/storme18-0016-side-right.jpg";
@@ -86,7 +65,6 @@ import storme18_0016_Interior from "@/assets/storme18-0016-interior.jpg";
 import storme18_0016_Dash from "@/assets/storme18-0016-dash.jpg";
 import storme18_0016_RearSeats from "@/assets/storme18-0016-rear-seats.jpg";
 import storme18_0016_ThirdRow from "@/assets/storme18-0016-third-row.jpg";
-
 
 import volvoS60_16_Main from "@/assets/volvo-s60-16-main.jpg";
 import volvoS60_16_Rear from "@/assets/volvo-s60-16-rear.jpg";
@@ -105,36 +83,12 @@ import crysta21AtInterior from "@/assets/crysta21-at-interior.jpg";
 import crysta21AtRearSeats from "@/assets/crysta21-at-rear-seats.jpg";
 import crysta21AtThirdRow from "@/assets/crysta21-at-third-row.jpg";
 
-import xuv500_18_1009_Main from "@/assets/xuv500-18-1009-main.jpg";
-import xuv500_18_1009_SideRight from "@/assets/xuv500-18-1009-side-right.jpg";
-import xuv500_18_1009_SideLeft from "@/assets/xuv500-18-1009-side-left.jpg";
-import xuv500_18_1009_Rear from "@/assets/xuv500-18-1009-rear.jpg";
-import xuv500_18_1009_Dash from "@/assets/xuv500-18-1009-dash.jpg";
-import xuv500_18_1009_Interior from "@/assets/xuv500-18-1009-interior.jpg";
-import xuv500_18_1009_RearSeats from "@/assets/xuv500-18-1009-rear-seats.jpg";
-import xuv500_18_1009_ThirdRow from "@/assets/xuv500-18-1009-third-row.jpg";
-
-
 import swift19_7528_Main from "@/assets/swift19-7528-main.jpg";
 import swift19_7528_SideRight from "@/assets/swift19-7528-side-right.jpg";
 import swift19_7528_SideLeft from "@/assets/swift19-7528-side-left.jpg";
 import swift19_7528_Rear from "@/assets/swift19-7528-rear.jpg";
 import swift19_7528_Dash from "@/assets/swift19-7528-dash.jpg";
 import swift19_7528_Interior from "@/assets/swift19-7528-interior.jpg";
-
-
-import tiago18_9549_Main from "@/assets/tiago18-9549-main.jpg";
-import tiago18_9549_SideRight from "@/assets/tiago18-9549-side-right.jpg";
-import tiago18_9549_SideLeft from "@/assets/tiago18-9549-side-left.jpg";
-import tiago18_9549_Rear from "@/assets/tiago18-9549-rear.jpg";
-import tiago18_9549_Dash from "@/assets/tiago18-9549-dash.jpg";
-import tiago18_9549_Interior from "@/assets/tiago18-9549-interior.jpg";
-import tiago18_9549_RearSeats from "@/assets/tiago18-9549-rear-seats.jpg";
-
-
-
-
-
 
 import storme18_1116_Main from "@/assets/storme18-1116-main.jpg";
 import storme18_1116_SideLeft from "@/assets/storme18-1116-side-left.jpg";
@@ -144,26 +98,6 @@ import storme18_1116_Dash from "@/assets/storme18-1116-dash.jpg";
 import storme18_1116_RearSeats from "@/assets/storme18-1116-rear-seats.jpg";
 import storme18_1116_ThirdRow from "@/assets/storme18-1116-third-row.jpg";
 
-
-
-
-
-
-
-
-import baleno20_1197_Main from "@/assets/baleno20-1197-main.jpg";
-import baleno20_1197_SideRight from "@/assets/baleno20-1197-side-right.jpg";
-import baleno20_1197_SideLeft from "@/assets/baleno20-1197-side-left.jpg";
-import baleno20_1197_Rear from "@/assets/baleno20-1197-rear.jpg";
-import baleno20_1197_Dash from "@/assets/baleno20-1197-dash.jpg";
-import baleno20_1197_Interior from "@/assets/baleno20-1197-interior.jpg";
-import baleno20_1197_RearSeats from "@/assets/baleno20-1197-rear-seats.jpg";
-
-
-
-
-
-
 import storme16_2345_Main from "@/assets/storme16-2345-main.jpg";
 import storme16_2345_SideRight from "@/assets/storme16-2345-side-right.jpg";
 import storme16_2345_SideLeft from "@/assets/storme16-2345-side-left.jpg";
@@ -171,27 +105,6 @@ import storme16_2345_Rear from "@/assets/storme16-2345-rear.jpg";
 import storme16_2345_Dash from "@/assets/storme16-2345-dash.jpg";
 import storme16_2345_FrontSeats from "@/assets/storme16-2345-front-seats.jpg";
 import storme16_2345_RearSeats from "@/assets/storme16-2345-rear-seats.jpg";
-
-import compass19_6999_Main from "@/assets/compass19-6999-main.jpg";
-import compass19_6999_SideRight from "@/assets/compass19-6999-side-right.jpg";
-import compass19_6999_SideLeft from "@/assets/compass19-6999-side-left.jpg";
-import compass19_6999_Rear from "@/assets/compass19-6999-rear.jpg";
-import compass19_6999_Dash from "@/assets/compass19-6999-dash.jpg";
-import compass19_6999_FrontSeats from "@/assets/compass19-6999-front-seats.jpg";
-import compass19_6999_RearSeats from "@/assets/compass19-6999-rear-seats.jpg";
-import compass19_6999_Sunroof from "@/assets/compass19-6999-sunroof.jpg";
-
-
-
-import pulse16_4876_Main from "@/assets/pulse16-4876-main.jpg";
-import pulse16_4876_SideRight from "@/assets/pulse16-4876-side-right.jpg";
-import pulse16_4876_SideLeft from "@/assets/pulse16-4876-side-left.jpg";
-import pulse16_4876_Rear from "@/assets/pulse16-4876-rear.jpg";
-import pulse16_4876_Dash from "@/assets/pulse16-4876-dash.jpg";
-import pulse16_4876_FrontSeats from "@/assets/pulse16-4876-front-seats.jpg";
-import pulse16_4876_RearSeats from "@/assets/pulse16-4876-rear-seats.jpg";
-
-
 
 import brezza17_7333_Main from "@/assets/brezza17-7333-main.jpg";
 import brezza17_7333_SideRight from "@/assets/brezza17-7333-side-right.jpg";
@@ -208,9 +121,6 @@ import storme17_1212_Dash from "@/assets/storme17-1212-dash.jpg";
 import storme17_1212_FrontSeats from "@/assets/storme17-1212-front-seats.jpg";
 import storme17_1212_RearSeats from "@/assets/storme17-1212-rear-seats.jpg";
 
-
-
-
 import alto19_6230_Main from "@/assets/alto19-6230-main.jpg";
 import alto19_6230_SideRight from "@/assets/alto19-6230-side-right.jpg";
 import alto19_6230_SideLeft from "@/assets/alto19-6230-side-left.jpg";
@@ -219,20 +129,6 @@ import alto19_6230_Dash from "@/assets/alto19-6230-dash.jpg";
 import alto19_6230_FrontSeats from "@/assets/alto19-6230-front-seats.jpg";
 import alto19_6230_RearSeats from "@/assets/alto19-6230-rear-seats.jpg";
 
-import xl6_22_7130_Main from "@/assets/xl6-22-7130-main.jpg";
-import xl6_22_7130_SideRight from "@/assets/xl6-22-7130-side-right.jpg";
-import xl6_22_7130_SideLeft from "@/assets/xl6-22-7130-side-left.jpg";
-import xl6_22_7130_Rear from "@/assets/xl6-22-7130-rear.jpg";
-import xl6_22_7130_Dash from "@/assets/xl6-22-7130-dash.jpg";
-import xl6_22_7130_FrontSeats from "@/assets/xl6-22-7130-front-seats.jpg";
-import xl6_22_7130_RearSeats from "@/assets/xl6-22-7130-rear-seats.jpg";
-import compass18_7511_Main from "@/assets/compass18-7511-main.jpg";
-import compass18_7511_SideRight from "@/assets/compass18-7511-side-right.jpg";
-import compass18_7511_SideLeft from "@/assets/compass18-7511-side-left.jpg";
-import compass18_7511_Rear from "@/assets/compass18-7511-rear.jpg";
-import compass18_7511_Dash from "@/assets/compass18-7511-dash.jpg";
-import compass18_7511_FrontSeats from "@/assets/compass18-7511-front-seats.jpg";
-import compass18_7511_RearSeats from "@/assets/compass18-7511-rear-seats.jpg";
 import altoK10_18_8483_Main from "@/assets/altok10-18-8483-main.jpg";
 import altoK10_18_8483_SideRight from "@/assets/altok10-18-8483-side-right.jpg";
 import altoK10_18_8483_SideLeft from "@/assets/altok10-18-8483-side-left.jpg";
@@ -254,33 +150,6 @@ import brio13_3473_Rear from "@/assets/brio13-3473-rear.jpg";
 import brio13_3473_Dash from "@/assets/brio13-3473-dash.jpg";
 import brio13_3473_FrontSeats from "@/assets/brio13-3473-front-seats.jpg";
 import brio13_3473_RearSeats from "@/assets/brio13-3473-rear-seats.jpg";
-import xuv500_19_4858_Main from "@/assets/xuv500-19-4858-main.jpg";
-import xuv500_19_4858_SideRight from "@/assets/xuv500-19-4858-side-right.jpg";
-import xuv500_19_4858_SideLeft from "@/assets/xuv500-19-4858-side-left.jpg";
-import xuv500_19_4858_Rear from "@/assets/xuv500-19-4858-rear.jpg";
-import xuv500_19_4858_Dash from "@/assets/xuv500-19-4858-dash.jpg";
-import xuv500_19_4858_FrontSeats from "@/assets/xuv500-19-4858-front-seats.jpg";
-import xuv500_19_4858_RearSeats from "@/assets/xuv500-19-4858-rear-seats.jpg";
-import lodgy15_8818_Main from "@/assets/lodgy15-8818-main.jpg";
-import lodgy15_8818_SideRight from "@/assets/lodgy15-8818-side-right.jpg";
-import lodgy15_8818_SideLeft from "@/assets/lodgy15-8818-side-left.jpg";
-import lodgy15_8818_Rear from "@/assets/lodgy15-8818-rear.jpg";
-import lodgy15_8818_Dash from "@/assets/lodgy15-8818-dash.jpg";
-import lodgy15_8818_RearSeats from "@/assets/lodgy15-8818-rear-seats.jpg";
-import lodgy15_8818_ThirdRow from "@/assets/lodgy15-8818-third-row.jpg";
-import audia4_13_2345_Main from "@/assets/audia4-13-2345-main.jpg";
-import audia4_13_2345_SideRight from "@/assets/audia4-13-2345-side-right.jpg";
-import audia4_13_2345_SideLeft from "@/assets/audia4-13-2345-side-left.jpg";
-import audia4_13_2345_Rear from "@/assets/audia4-13-2345-rear.jpg";
-import audia4_13_2345_RearSeats from "@/assets/audia4-13-2345-rear-seats.jpg";
-import audia4_13_2345_FrontSeats from "@/assets/audia4-13-2345-front-seats.jpg";
-import audia4_13_2345_Sunroof from "@/assets/audia4-13-2345-sunroof.jpg";
-import ignis19_1773_Main from "@/assets/ignis19-1773-main.jpg";
-import ignis19_1773_SideRight from "@/assets/ignis19-1773-side-right.jpg";
-import ignis19_1773_SideLeft from "@/assets/ignis19-1773-side-left.jpg";
-import ignis19_1773_Rear from "@/assets/ignis19-1773-rear.jpg";
-import ignis19_1773_Dash from "@/assets/ignis19-1773-dash.jpg";
-import ignis19_1773_FrontSeats from "@/assets/ignis19-1773-front-seats.jpg";
 import ignis23_4356_Main from "@/assets/ignis23-4356-main.jpg";
 import ignis23_4356_SideRight from "@/assets/ignis23-4356-side-right.jpg";
 import ignis23_4356_SideLeft from "@/assets/ignis23-4356-side-left.jpg";
@@ -301,68 +170,12 @@ import kwid21_1610_Rear from "@/assets/kwid21-1610-rear.jpg";
 import kwid21_1610_Dash from "@/assets/kwid21-1610-dash.jpg";
 import kwid21_1610_FrontSeats from "@/assets/kwid21-1610-front-seats.jpg";
 import kwid21_1610_RearSeats from "@/assets/kwid21-1610-rear-seats.jpg";
-import harrier22_0231_Main from "@/assets/harrier22-0231-main.jpg";
-import harrier22_0231_SideRight from "@/assets/harrier22-0231-side-right.jpg";
-import harrier22_0231_SideLeft from "@/assets/harrier22-0231-side-left.jpg";
-import harrier22_0231_Rear from "@/assets/harrier22-0231-rear.jpg";
-import harrier22_0231_Dash from "@/assets/harrier22-0231-dash.jpg";
-import harrier22_0231_FrontSeats from "@/assets/harrier22-0231-front-seats.jpg";
-import harrier22_0231_RearSeats from "@/assets/harrier22-0231-rear-seats.jpg";
-import elantra17_3600_Main from "@/assets/elantra17-3600-main.jpg";
-import elantra17_3600_SideRight from "@/assets/elantra17-3600-side-right.jpg";
-import elantra17_3600_SideLeft from "@/assets/elantra17-3600-side-left.jpg";
-import elantra17_3600_Rear from "@/assets/elantra17-3600-rear.jpg";
-import elantra17_3600_Dash from "@/assets/elantra17-3600-dash.jpg";
-import elantra17_3600_FrontSeats from "@/assets/elantra17-3600-front-seats.jpg";
-import elantra17_3600_RearSeats from "@/assets/elantra17-3600-rear-seats.jpg";
-import polo18_7922_Main from "@/assets/polo18-7922-main.jpg";
-import polo18_7922_SideRight from "@/assets/polo18-7922-side-right.jpg";
-import polo18_7922_SideLeft from "@/assets/polo18-7922-side-left.jpg";
-import polo18_7922_Rear from "@/assets/polo18-7922-rear.jpg";
-import polo18_7922_Dash from "@/assets/polo18-7922-dash.jpg";
-import polo18_7922_FrontSeats from "@/assets/polo18-7922-front-seats.jpg";
-import polo18_7922_RearSeats from "@/assets/polo18-7922-rear-seats.jpg";
 import volvoV40_17_0666_Main from "@/assets/volvo-v40-17-0666-main.jpg";
 import volvoV40_17_0666_SideRight from "@/assets/volvo-v40-17-0666-side-right.jpg";
 import volvoV40_17_0666_SideLeft from "@/assets/volvo-v40-17-0666-side-left.jpg";
 import volvoV40_17_0666_Rear from "@/assets/volvo-v40-17-0666-rear.jpg";
 import volvoV40_17_0666_Dash from "@/assets/volvo-v40-17-0666-dash.jpg";
 import volvoV40_17_0666_RearSeats from "@/assets/volvo-v40-17-0666-rear-seats.jpg";
-import xuv500_20_9599_Main from "@/assets/xuv500-20-9599-main.jpg";
-import xuv500_20_9599_SideRight from "@/assets/xuv500-20-9599-side-right.jpg";
-import xuv500_20_9599_SideLeft from "@/assets/xuv500-20-9599-side-left.jpg";
-import xuv500_20_9599_Rear from "@/assets/xuv500-20-9599-rear.jpg";
-import xuv500_20_9599_Dash from "@/assets/xuv500-20-9599-dash.jpg";
-import xuv500_20_9599_RearSeats from "@/assets/xuv500-20-9599-rear-seats.jpg";
-import xuv500_20_9599_ThirdRow from "@/assets/xuv500-20-9599-third-row.jpg";
-import celerio19_8181_Main from "@/assets/celerio19-8181-main.jpg";
-import celerio19_8181_SideRight from "@/assets/celerio19-8181-side-right.jpg";
-import celerio19_8181_SideLeft from "@/assets/celerio19-8181-side-left.jpg";
-import celerio19_8181_Rear from "@/assets/celerio19-8181-rear.jpg";
-import celerio19_8181_Dash from "@/assets/celerio19-8181-dash.jpg";
-import celerio19_8181_FrontSeats from "@/assets/celerio19-8181-front-seats.jpg";
-import celerio19_8181_RearSeats from "@/assets/celerio19-8181-rear-seats.jpg";
-import dzire22_5557_Main from "@/assets/dzire22-5557-main.jpg";
-import dzire22_5557_SideRight from "@/assets/dzire22-5557-side-right.jpg";
-import dzire22_5557_SideLeft from "@/assets/dzire22-5557-side-left.jpg";
-import dzire22_5557_Rear from "@/assets/dzire22-5557-rear.jpg";
-import dzire22_5557_Dash from "@/assets/dzire22-5557-dash.jpg";
-import dzire22_5557_FrontSeats from "@/assets/dzire22-5557-front-seats.jpg";
-import ecosport18_7910_Main from "@/assets/ecosport18-7910-main.jpg";
-import ecosport18_7910_SideRight from "@/assets/ecosport18-7910-side-right.jpg";
-import ecosport18_7910_SideLeft from "@/assets/ecosport18-7910-side-left.jpg";
-import ecosport18_7910_Rear from "@/assets/ecosport18-7910-rear.jpg";
-import ecosport18_7910_Dash from "@/assets/ecosport18-7910-dash.jpg";
-import ecosport18_7910_FrontSeats from "@/assets/ecosport18-7910-front-seats.jpg";
-import ecosport18_7910_RearSeats from "@/assets/ecosport18-7910-rear-seats.jpg";
-import kylaq25_9972_Main from "@/assets/kylaq25-9972-main.jpg";
-import kylaq25_9972_SideRight from "@/assets/kylaq25-9972-side-right.jpg";
-import kylaq25_9972_SideLeft from "@/assets/kylaq25-9972-side-left.jpg";
-import kylaq25_9972_Rear from "@/assets/kylaq25-9972-rear.jpg";
-import kylaq25_9972_Dash from "@/assets/kylaq25-9972-dash.jpg";
-import kylaq25_9972_FrontSeats from "@/assets/kylaq25-9972-front-seats.jpg";
-import kylaq25_9972_RearSeats from "@/assets/kylaq25-9972-rear-seats.jpg";
-import kylaq25_9972_Sunroof from "@/assets/kylaq25-9972-sunroof.jpg";
 import amaze22_9799_Main from "@/assets/amaze22-9799-main.jpg";
 import amaze22_9799_SideRight from "@/assets/amaze22-9799-side-right.jpg";
 import amaze22_9799_SideLeft from "@/assets/amaze22-9799-side-left.jpg";
@@ -383,14 +196,6 @@ import thar19_1818_SideLeft from "@/assets/thar19-1818-side-left.jpg";
 import thar19_1818_Rear from "@/assets/thar19-1818-rear.jpg";
 import thar19_1818_Dash from "@/assets/thar19-1818-dash.jpg";
 import thar19_1818_RearSeats from "@/assets/thar19-1818-rear-seats.jpg";
-import xuv500_15_9321_Main from "@/assets/xuv500-15-9321-main.jpg";
-import xuv500_15_9321_SideRight from "@/assets/xuv500-15-9321-side-right.jpg";
-import xuv500_15_9321_SideLeft from "@/assets/xuv500-15-9321-side-left.jpg";
-import xuv500_15_9321_Rear from "@/assets/xuv500-15-9321-rear.jpg";
-import xuv500_15_9321_Dash from "@/assets/xuv500-15-9321-dash.jpg";
-import xuv500_15_9321_FrontSeats from "@/assets/xuv500-15-9321-front-seats.jpg";
-import xuv500_15_9321_ThirdRow from "@/assets/xuv500-15-9321-third-row.jpg";
-import xuv500_15_9321_Sunroof from "@/assets/xuv500-15-9321-sunroof.jpg";
 import ameo16_1099_Main from "@/assets/ameo16-1099-main.jpg";
 import ameo16_1099_SideRight from "@/assets/ameo16-1099-side-right.jpg";
 import ameo16_1099_SideLeft from "@/assets/ameo16-1099-side-left.jpg";
@@ -398,37 +203,6 @@ import ameo16_1099_Rear from "@/assets/ameo16-1099-rear.jpg";
 import ameo16_1099_Dash from "@/assets/ameo16-1099-dash.jpg";
 import ameo16_1099_FrontSeats from "@/assets/ameo16-1099-front-seats.jpg";
 import ameo16_1099_RearSeats from "@/assets/ameo16-1099-rear-seats.jpg";
-import mgZsEv21_8181_Main from "@/assets/mgzsev21-8181-main.jpg";
-import mgZsEv21_8181_SideRight from "@/assets/mgzsev21-8181-side-right.jpg";
-import mgZsEv21_8181_SideLeft from "@/assets/mgzsev21-8181-side-left.jpg";
-import mgZsEv21_8181_Rear from "@/assets/mgzsev21-8181-rear.jpg";
-import mgZsEv21_8181_Dash from "@/assets/mgzsev21-8181-dash.jpg";
-import mgZsEv21_8181_FrontSeats from "@/assets/mgzsev21-8181-front-seats.jpg";
-import mgZsEv21_8181_RearSeats from "@/assets/mgzsev21-8181-rear-seats.jpg";
-import nexonEv21_2203_Main from "@/assets/nexonev21-2203-main.jpg";
-import nexonEv21_2203_SideRight from "@/assets/nexonev21-2203-side-right.jpg";
-import nexonEv21_2203_SideLeft from "@/assets/nexonev21-2203-side-left.jpg";
-import nexonEv21_2203_Rear from "@/assets/nexonev21-2203-rear.jpg";
-import nexonEv21_2203_Interior from "@/assets/nexonev21-2203-interior.jpg";
-import magnite23_6476_Main from "@/assets/magnite23-6476-main.jpg";
-import magnite23_6476_SideRight from "@/assets/magnite23-6476-side-right.jpg";
-import magnite23_6476_SideLeft from "@/assets/magnite23-6476-side-left.jpg";
-import magnite23_6476_Rear from "@/assets/magnite23-6476-rear.jpg";
-import magnite23_6476_Dash from "@/assets/magnite23-6476-dash.jpg";
-import city16_5959_Main from "@/assets/city16-5959-main.jpg";
-import city16_5959_SideRight from "@/assets/city16-5959-side-right.jpg";
-import city16_5959_SideLeft from "@/assets/city16-5959-side-left.jpg";
-import city16_5959_Rear from "@/assets/city16-5959-rear.jpg";
-import city16_5959_Dash from "@/assets/city16-5959-dash.jpg";
-import city16_5959_FrontSeats from "@/assets/city16-5959-front-seats.jpg";
-import city16_5959_RearSeats from "@/assets/city16-5959-rear-seats.jpg";
-import i20_19_1855_Main from "@/assets/i20-19-1855-main.jpg";
-import i20_19_1855_SideRight from "@/assets/i20-19-1855-side-right.jpg";
-import i20_19_1855_SideLeft from "@/assets/i20-19-1855-side-left.jpg";
-import i20_19_1855_Rear from "@/assets/i20-19-1855-rear.jpg";
-import i20_19_1855_Dash from "@/assets/i20-19-1855-dash.jpg";
-import i20_19_1855_FrontSeats from "@/assets/i20-19-1855-front-seats.jpg";
-import i20_19_1855_RearSeats from "@/assets/i20-19-1855-rear-seats.jpg";
 import venue22_5035_Main from "@/assets/venue22-5035-main.jpg";
 import venue22_5035_SideRight from "@/assets/venue22-5035-side-right.jpg";
 import venue22_5035_SideLeft from "@/assets/venue22-5035-side-left.jpg";
@@ -458,13 +232,6 @@ import swift17_3153_Rear from "@/assets/swift17-3153-rear.jpg";
 import swift17_3153_Dash from "@/assets/swift17-3153-dash.jpg";
 import swift17_3153_FrontSeats from "@/assets/swift17-3153-front-seats.jpg";
 import swift17_3153_RearSeats from "@/assets/swift17-3153-rear-seats.jpg";
-import venue20_4454_Main from "@/assets/venue20-4454-main.jpg";
-import venue20_4454_SideRight from "@/assets/venue20-4454-side-right.jpg";
-import venue20_4454_SideLeft from "@/assets/venue20-4454-side-left.jpg";
-import venue20_4454_Rear from "@/assets/venue20-4454-rear.jpg";
-import venue20_4454_Dash from "@/assets/venue20-4454-dash.jpg";
-import venue20_4454_FrontSeats from "@/assets/venue20-4454-front-seats.jpg";
-import venue20_4454_RearSeats from "@/assets/venue20-4454-rear-seats.jpg";
 import i20_19_8423_Main from "@/assets/i20-19-8423-main.jpg";
 import i20_19_8423_SideRight from "@/assets/i20-19-8423-side-right.jpg";
 import i20_19_8423_SideLeft from "@/assets/i20-19-8423-side-left.jpg";
@@ -472,20 +239,6 @@ import i20_19_8423_Rear from "@/assets/i20-19-8423-rear.jpg";
 import i20_19_8423_Dash from "@/assets/i20-19-8423-dash.jpg";
 import i20_19_8423_Interior from "@/assets/i20-19-8423-interior.jpg";
 import i20_19_8423_RearSeats from "@/assets/i20-19-8423-rear-seats.jpg";
-import nano15_8155_Main from "@/assets/nano15-8155-main.jpg";
-import nano15_8155_SideRight from "@/assets/nano15-8155-side-right.jpg";
-import nano15_8155_SideLeft from "@/assets/nano15-8155-side-left.jpg";
-import nano15_8155_Rear from "@/assets/nano15-8155-rear.jpg";
-import nano15_8155_Dash from "@/assets/nano15-8155-dash.jpg";
-import nano15_8155_FrontSeats from "@/assets/nano15-8155-front-seats.jpg";
-import nano15_8155_RearSeats from "@/assets/nano15-8155-rear-seats.jpg";
-import city19_2223_Main from "@/assets/city19-2223-main.jpg";
-import city19_2223_SideRight from "@/assets/city19-2223-side-right.jpg";
-import city19_2223_SideLeft from "@/assets/city19-2223-side-left.jpg";
-import city19_2223_Rear from "@/assets/city19-2223-rear.jpg";
-import city19_2223_Dash from "@/assets/city19-2223-dash.jpg";
-import city19_2223_Interior from "@/assets/city19-2223-interior.jpg";
-import city19_2223_RearSeats from "@/assets/city19-2223-rear-seats.jpg";
 import brio15_7248_Main from "@/assets/brio15-7248-main.jpg";
 import brio15_7248_SideRight from "@/assets/brio15-7248-side-right.jpg";
 import brio15_7248_SideLeft from "@/assets/brio15-7248-side-left.jpg";
@@ -675,7 +428,7 @@ export type Car = {
 export const cars: Car[] = [
   {
     slug: "honda-amaze-sx-petrol-manual-2016-1407",
-    serialNumber: "MC182",
+    serialNumber: "MC153",
     img: amaze16_1407_Main,
     name: "Honda Amaze SX",
     year: 2016,
@@ -705,7 +458,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-baleno-alpha-ags-petrol-automatic-2024-2000",
-    serialNumber: "MC181",
+    serialNumber: "MC152",
     img: baleno24_2000_Main,
     name: "Maruti Suzuki Baleno Alpha AGS",
     year: 2024,
@@ -734,7 +487,7 @@ export const cars: Car[] = [
   },
   {
     slug: "toyota-innova-crysta-2-4-v-diesel-manual-2021-2799",
-    serialNumber: "MC180",
+    serialNumber: "MC151",
     img: crysta21_2799_Main,
     name: "Toyota Innova Crysta 2.4 V",
     year: 2021,
@@ -764,7 +517,7 @@ export const cars: Car[] = [
   },
   {
     slug: "bmw-x1-sdrive20d-diesel-automatic-2017-5050",
-    serialNumber: "MC179",
+    serialNumber: "MC150",
     img: bmwX1_17_5050_Main,
     name: "BMW X1 sDrive20d",
     year: 2017,
@@ -793,7 +546,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-dzire-vxi-petrol-manual-2009-1016",
-    serialNumber: "MC178",
+    serialNumber: "MC149",
     img: dzire09_1016_Main,
     name: "Maruti Suzuki Swift Dzire VXi",
     year: 2009,
@@ -822,7 +575,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-alto-800-lxi-optional-petrol-manual-2020-7910",
-    serialNumber: "MC177",
+    serialNumber: "MC148",
     img: alto20_7910_Main,
     name: "Maruti Suzuki Alto 800 LXi (O)",
     year: 2020,
@@ -851,7 +604,7 @@ export const cars: Car[] = [
   },
   {
     slug: "mahindra-bolero-b6-optional-diesel-manual-2021-9777",
-    serialNumber: "MC176",
+    serialNumber: "MC147",
     img: bolero21_9777_Main,
     name: "Mahindra Bolero B6 (O)",
     year: 2021,
@@ -881,7 +634,7 @@ export const cars: Car[] = [
   },
   {
     slug: "hyundai-grand-i10-nios-sportz-petrol-automatic-2020-5977",
-    serialNumber: "MC175",
+    serialNumber: "MC146",
     img: grandi10Nios20_5977_Main,
     name: "Hyundai Grand i10 Nios Sportz",
     year: 2020,
@@ -910,7 +663,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-swift-vdi-diesel-automatic-2018-1229",
-    serialNumber: "MC174",
+    serialNumber: "MC145",
     img: swift18_1229_Main,
     name: "Maruti Suzuki Swift VDi",
     year: 2018,
@@ -939,7 +692,7 @@ export const cars: Car[] = [
   },
   {
     slug: "honda-amaze-vx-cvt-petrol-automatic-2021-0012",
-    serialNumber: "MC173",
+    serialNumber: "MC144",
     img: amaze21_0012_Main,
     name: "Honda Amaze VX CVT",
     year: 2021,
@@ -968,7 +721,7 @@ export const cars: Car[] = [
   },
   {
     slug: "nissan-magnite-xv-executive-petrol-manual-2021-4040",
-    serialNumber: "MC172",
+    serialNumber: "MC143",
     img: magnite21_4040_Main,
     name: "Nissan Magnite XV Executive",
     year: 2021,
@@ -997,7 +750,7 @@ export const cars: Car[] = [
   },
   {
     slug: "mahindra-xuv500-w6-diesel-manual-2014-6262",
-    serialNumber: "MC171",
+    serialNumber: "MC142",
     img: xuv500_14_6262_Main,
     name: "Mahindra XUV500 W6",
     year: 2014,
@@ -1026,7 +779,7 @@ export const cars: Car[] = [
   },
   {
     slug: "honda-amaze-vx-petrol-manual-2019-8173",
-    serialNumber: "MC170",
+    serialNumber: "MC141",
     img: amaze19_8173_Main,
     name: "Honda Amaze VX",
     year: 2019,
@@ -1055,7 +808,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-baleno-alpha-petrol-manual-2021-6888",
-    serialNumber: "MC169",
+    serialNumber: "MC140",
     img: baleno21_6888_Main,
     name: "Maruti Suzuki Baleno Alpha",
     year: 2021,
@@ -1084,7 +837,7 @@ export const cars: Car[] = [
   },
   {
     slug: "honda-amaze-vx-cvt-petrol-automatic-2021-4478",
-    serialNumber: "MC168",
+    serialNumber: "MC139",
     img: amaze21_4478_Main,
     name: "Honda Amaze VX CVT",
     year: 2021,
@@ -1113,7 +866,7 @@ export const cars: Car[] = [
   },
   {
     slug: "renault-duster-rxl-diesel-manual-2012-0123",
-    serialNumber: "MC167",
+    serialNumber: "MC138",
     img: duster12_0123_Main,
     name: "Renault Duster RxL",
     year: 2012,
@@ -1142,7 +895,7 @@ export const cars: Car[] = [
   },
   {
     slug: "mg-hector-plus-sharp-diesel-manual-2023-7722",
-    serialNumber: "MC166",
+    serialNumber: "MC137",
     img: hectorPlus23_7722_Main,
     name: "MG Hector Plus Sharp",
     year: 2023,
@@ -1171,7 +924,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-celerio-vxi-cng-manual-2022-1956",
-    serialNumber: "MC165",
+    serialNumber: "MC136",
     img: celerio22_1956_Main,
     name: "Maruti Suzuki Celerio VXi",
     year: 2022,
@@ -1200,7 +953,7 @@ export const cars: Car[] = [
   },
   {
     slug: "mahindra-xuv700-ax5-diesel-automatic-2024-4568",
-    serialNumber: "MC164",
+    serialNumber: "MC135",
     img: xuv700_24_4568_Main,
     name: "Mahindra XUV700 AX5",
     year: 2024,
@@ -1229,7 +982,7 @@ export const cars: Car[] = [
   },
   {
     slug: "audi-q3-30-tdi-diesel-automatic-2018-0369",
-    serialNumber: "MC163",
+    serialNumber: "MC134",
     img: audiq3_18_0369_Main,
     name: "Audi Q3",
     year: 2018,
@@ -1258,7 +1011,7 @@ export const cars: Car[] = [
   },
   {
     slug: "volkswagen-vento-highline-plus-diesel-automatic-2018-4977",
-    serialNumber: "MC162",
+    serialNumber: "MC133",
     img: vento18_4977_Main,
     name: "Volkswagen Vento Highline Plus",
     year: 2018,
@@ -1287,7 +1040,7 @@ export const cars: Car[] = [
   },
   {
     slug: "honda-brio-vx-petrol-manual-2015-7248",
-    serialNumber: "MC161",
+    serialNumber: "MC132",
     img: brio15_7248_Main,
     name: "Honda Brio VX",
     year: 2015,
@@ -1315,66 +1068,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "honda-city-zx-petrol-manual-2019-2223",
-    serialNumber: "MC160",
-    img: city19_2223_Main,
-    name: "Honda City ZX",
-    year: 2019,
-    fuel: "Petrol",
-    trans: "Manual",
-    km: "1,24,341 km",
-    price: "₹7.50 L",
-    cat: "Sedan",
-    brand: "Honda",
-    model: "City",
-    variant: "ZX 1.5 i-VTEC MT",
-    color: "Golden Brown Metallic",
-    registration: "2223",
-    bodyType: "Sedan",
-    description:
-      "Honda City ZX 1.5 i-VTEC (2019) petrol manual in sophisticated Golden Brown Metallic finish (Car No: 2223). Driven 1,24,341 kms. Flagship ZX top-end variant equipped with full inline LED headlamps, LED DRLs, LED front fog lamps, 16-inch diamond-cut multi-spoke alloy wheels, one-touch electric sunroof, integrated trunk lid spoiler with LED stop lamp, chrome door handles, and power-folding ORVMs with turn indicators. The premium cabin features beige perforated leather upholstery, leather-wrapped steering wheel with cruise control, automatic touch-panel climate control, 7-inch touchscreen infotainment display, push-button start with smart keyless entry, rear air conditioning vents, 6 airbags, ABS with EBD, and multi-angle rear parking camera with guidelines.",
-    gallery: [
-      city19_2223_Main,
-      city19_2223_SideRight,
-      city19_2223_SideLeft,
-      city19_2223_Rear,
-      city19_2223_Dash,
-      city19_2223_Interior,
-      city19_2223_RearSeats,
-    ],
-  },
-  {
-    slug: "tata-nano-twist-xt-petrol-manual-2015-8155",
-    serialNumber: "MC159",
-    img: nano15_8155_Main,
-    name: "Tata Nano Twist XT",
-    year: 2015,
-    fuel: "Petrol",
-    trans: "Manual",
-    km: "50,652 km",
-    price: "₹1.10 L",
-    cat: "Hatchback",
-    brand: "Tata",
-    model: "Nano",
-    variant: "Twist XT 0.6 Petrol MT",
-    color: "Damson Red",
-    registration: "8155",
-    bodyType: "Hatchback",
-    description:
-      "Tata Nano Twist XT (2015) petrol manual in vibrant Damson Red finish (Car No: 8155). Driven only 50,652 kms. Incredibly compact, economical, and agile city hatchback featuring Electric Power Assisted Steering (EPAS) with active return function for effortless maneuvering in tight spaces and traffic. Powered by a responsive rear-mounted 624cc 2-cylinder MPFI petrol engine paired with a 4-speed manual gearbox. The top-of-the-line Twist XT variant comes equipped with body-colored bumpers, front fog lamps, full wheel covers, side door beadings, and rear roof spoiler styling. Inside, it offers comfortable maroon/berry red leatherette seat covers, an AmphiStream 4-speaker audio system with Bluetooth, USB, and AUX connectivity, front power windows, powerful air conditioning with heater, central locking with remote keyless entry, rear parcel tray, and an ultra-tight 4-meter turning radius delivering unmatched parking convenience.",
-    gallery: [
-      nano15_8155_Main,
-      nano15_8155_SideRight,
-      nano15_8155_SideLeft,
-      nano15_8155_Rear,
-      nano15_8155_Dash,
-      nano15_8155_FrontSeats,
-      nano15_8155_RearSeats,
-    ],
-  },
-  {
     slug: "hyundai-i20-sportz-petrol-automatic-2019-8423",
-    serialNumber: "MC158",
+    serialNumber: "MC131",
     img: i20_19_8423_Main,
     name: "Hyundai i20 Sportz",
     year: 2019,
@@ -1403,37 +1098,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "hyundai-venue-s-petrol-manual-2020-4454",
-    serialNumber: "MC157",
-    img: venue20_4454_Main,
-    name: "Hyundai Venue S",
-    year: 2020,
-    fuel: "Petrol",
-    trans: "Manual",
-    km: "75,152 km",
-    price: "₹6.30 L",
-    cat: "SUV",
-    brand: "Hyundai",
-    model: "Venue",
-    variant: "S 1.2 Petrol MT",
-    color: "Denim Blue",
-    registration: "4454",
-    bodyType: "SUV",
-    description:
-      "Hyundai Venue S 1.2 (2020) petrol manual in striking Denim Blue finish (Car No: 4454). Driven 75,152 kms. Highly sought-after compact SUV powered by Hyundai's smooth and refined 1.2L Kappa 4-cylinder petrol engine paired with an easy-shifting 5-speed manual transmission. The well-equipped S variant stands out with an imposing dark chrome front grille, split headlamp setup, sporty roof rails, custom black & machined dual-tone alloy wheels with sporty red brake calipers, chrome door handles, window visors, and chrome tailgate garnish. Inside, the modern cabin offers dual-tone premium seat upholstery, an integrated touchscreen infotainment system with steering-mounted audio & phone controls, rear AC vents, all four power windows, electrically adjustable ORVMs, central locking, rear parking sensors, dual front airbags, and ABS with EBD.",
-    gallery: [
-      venue20_4454_Main,
-      venue20_4454_SideRight,
-      venue20_4454_SideLeft,
-      venue20_4454_Rear,
-      venue20_4454_Dash,
-      venue20_4454_FrontSeats,
-      venue20_4454_RearSeats,
-    ],
-  },
-  {
     slug: "maruti-suzuki-swift-vdi-diesel-manual-2017-3153",
-    serialNumber: "MC156",
+    serialNumber: "MC130",
     img: swift17_3153_Main,
     name: "Maruti Suzuki Swift VDi",
     year: 2017,
@@ -1462,7 +1128,7 @@ export const cars: Car[] = [
   },
   {
     slug: "honda-amaze-s-petrol-manual-2024-3912",
-    serialNumber: "MC155",
+    serialNumber: "MC129",
     img: amaze24_3912_Main,
     name: "Honda Amaze S",
     year: 2024,
@@ -1491,7 +1157,7 @@ export const cars: Car[] = [
   },
   {
     slug: "hyundai-i10-sportz-1-1-petrol-manual-2016-3584",
-    serialNumber: "MC154",
+    serialNumber: "MC128",
     img: i10_16_3584_Main,
     name: "Hyundai i10 Sportz",
     year: 2016,
@@ -1520,7 +1186,7 @@ export const cars: Car[] = [
   },
   {
     slug: "hyundai-venue-sx-turbo-imt-petrol-2022-5035",
-    serialNumber: "MC153",
+    serialNumber: "MC127",
     img: venue22_5035_Main,
     name: "Hyundai Venue SX iMT",
     year: 2022,
@@ -1550,149 +1216,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "hyundai-i20-asta-optional-petrol-manual-2019-1855",
-    serialNumber: "MC152",
-    img: i20_19_1855_Main,
-    name: "Hyundai i20 Asta (O)",
-    year: 2019,
-    fuel: "Petrol",
-    trans: "Manual",
-    km: "41,335 km",
-    price: "₹6.50 L",
-    cat: "Hatchback",
-    brand: "Hyundai",
-    model: "i20",
-    variant: "Asta (Optional) 1.2 Petrol MT",
-    color: "Fiery Red",
-    registration: "1855",
-    bodyType: "Hatchback",
-    description:
-      "Hyundai Elite i20 Asta (Optional) petrol manual in striking Fiery Red finish (Car No: 1855). Driven only 41,335 kms. Top-of-the-line premium hatchback powered by Hyundai's refined 1.2L Kappa Dual VTVT 4-cylinder petrol engine paired with a crisp 5-speed manual gearbox. As the flagship Asta (O) variant, it is loaded with top-tier convenience and safety features, including projector headlamps with cornering lamps and LED DRLs, cascading front grille, 16-inch diamond-cut alloy wheels, chrome door handles, and rear wiper with washer. The dual-tone black and beige interior features custom diamond-quilted leatherette seat covers, a 7-inch touchscreen infotainment system with Apple CarPlay & Android Auto, automatic climate control with rear AC vents, push-button start/stop with smart keyless entry, leather-wrapped multifunction steering wheel, rear parking camera with dynamic guidelines, 6 airbags standard for ultimate safety, ABS with EBD, and ISOFIX child seat mounts.",
-    gallery: [
-      i20_19_1855_Main,
-      i20_19_1855_SideRight,
-      i20_19_1855_SideLeft,
-      i20_19_1855_Rear,
-      i20_19_1855_Dash,
-      i20_19_1855_FrontSeats,
-      i20_19_1855_RearSeats,
-    ],
-  },
-  {
-    slug: "honda-city-v-diesel-manual-2016-5959",
-    serialNumber: "MC151",
-    img: city16_5959_Main,
-    name: "Honda City V",
-    year: 2016,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "71,937 km",
-    price: "₹6.00 L",
-    cat: "Sedan",
-    brand: "Honda",
-    model: "City",
-    variant: "V i-DTEC MT",
-    color: "Taffeta White",
-    registration: "5959",
-    bodyType: "Sedan",
-    description:
-      "Honda City V i-DTEC (2016) executive sedan in pristine Taffeta White finish (Car No: 5959). Driven 71,937 kms. Powered by Honda's ultra-reliable and exceptionally fuel-efficient 1.5L Earth Dreams i-DTEC diesel engine paired with an engaging 6-speed manual transmission, delivering an impressive blend of highway punch and outstanding fuel economy of up to 25.6 kmpl. As the desirable V grade, this car features a signature chrome front grille, front fog lamps, dual-barrel headlamps, aftermarket black multi-spoke alloy wheels, shark-fin antenna, and chrome door handles. Inside, the spacious cabin offers premium beige leatherette seating, a touchscreen infotainment system, leather-wrapped multifunction steering wheel with audio and cruise controls, automatic climate control with a sleek touch panel, rear AC vents, push-button start/stop with Honda smart keyless entry, electrically foldable ORVMs with turn indicators, dual front airbags, ABS with EBD, and rear parking camera with sensors.",
-    gallery: [
-      city16_5959_Main,
-      city16_5959_SideRight,
-      city16_5959_SideLeft,
-      city16_5959_Rear,
-      city16_5959_Dash,
-      city16_5959_FrontSeats,
-      city16_5959_RearSeats,
-    ],
-  },
-  {
-    slug: "nissan-magnite-xv-premium-petrol-manual-2023-6476",
-    serialNumber: "MC150",
-    img: magnite23_6476_Main,
-    name: "Nissan Magnite XV Premium",
-    year: 2023,
-    fuel: "Petrol",
-    trans: "Manual",
-    km: "14,428 km",
-    price: "₹7.30 L",
-    cat: "SUV",
-    brand: "Nissan",
-    model: "Magnite",
-    variant: "XV Premium 1.0L Petrol MT",
-    color: "Sandstone Brown",
-    registration: "6476",
-    bodyType: "SUV",
-    description:
-      "Nissan Magnite XV Premium (2023) compact SUV in sophisticated Sandstone Brown metallic finish (Car No: 6476). Driven 14,428 kms. Powered by a responsive 1.0L Dual VVT petrol engine paired with a 5-speed manual transmission delivering smooth drivability and exceptional fuel economy. As the top-tier XV Premium trim, it boasts sleek Bi-Projector LED headlamps with L-shaped LED DRLs, a signature chrome-surround front grille, 16-inch dual-tone diamond-cut alloy wheels, functional silver roof rails, and high 205 mm ground clearance. Inside, the modern cabin features custom diamond-quilted two-tone leatherette seats, an 8-inch full-touchscreen infotainment system with wireless Apple CarPlay & Android Auto, a 7-inch TFT advanced drive-assist digital instrument cluster, push-button start/stop with Nissan Smart i-Key, automatic climate control, cruise control, rear parking camera with sensors, rear wiper and defogger, dual front airbags, and ABS with EBD.",
-    gallery: [
-      magnite23_6476_Main,
-      magnite23_6476_SideRight,
-      magnite23_6476_SideLeft,
-      magnite23_6476_Rear,
-      magnite23_6476_Dash,
-    ],
-  },
-  {
-    slug: "tata-nexon-ev-electric-automatic-2021-2203",
-    serialNumber: "MC149",
-    img: nexonEv21_2203_Main,
-    name: "Tata Nexon EV",
-    year: 2021,
-    fuel: "Electric",
-    trans: "Automatic",
-    km: "66,766 km",
-    price: "₹8.00 L",
-    cat: "SUV",
-    brand: "Tata",
-    model: "Nexon EV",
-    variant: "XZ+ Electric AT",
-    color: "Glacier White Dual-Tone",
-    registration: "2203",
-    bodyType: "SUV",
-    description:
-      "Tata Nexon EV (2021) pure electric automatic compact SUV in Glacier White with signature electric teal blue accents and dual-tone roof (Car No: 2203). Driven 66,766 kms. Powered by Tata's state-of-the-art Ziptron high-voltage architecture with a 30.2 kWh liquid-cooled lithium-ion battery pack and permanent magnet AC synchronous motor delivering 127 bhp and 245 Nm of instant peak torque, paired with a seamless single-speed automatic transmission with Drive and Sport modes. Features projector headlamps with signature tri-arrow LED DRLs, 16-inch diamond-cut alloy wheels, electric sunroof with tilt function, premium off-white perforated leatherette upholstery with tri-arrow patterns, 7-inch Harman floating touchscreen infotainment system with smartphone connectivity, automatic climate control, rotary gear selector dial with illuminated indicators, multi-function leather-wrapped flat-bottom steering wheel, push-button start/stop with smart key, reverse parking camera with dynamic guidelines, green EV registration, dual front airbags, ABS with EBD, and multi-level regenerative braking.",
-    gallery: [
-      nexonEv21_2203_Main,
-      nexonEv21_2203_SideRight,
-      nexonEv21_2203_SideLeft,
-      nexonEv21_2203_Rear,
-      nexonEv21_2203_Interior,
-    ],
-  },
-  {
-    slug: "mg-zs-ev-electric-automatic-2021-8181",
-    serialNumber: "MC148",
-    img: mgZsEv21_8181_Main,
-    name: "MG ZS EV",
-    year: 2021,
-    fuel: "Electric",
-    trans: "Automatic",
-    km: "71,948 km",
-    price: "₹8.80 L",
-    cat: "SUV",
-    brand: "MG",
-    model: "ZS EV",
-    variant: "Excite Electric AT",
-    color: "Ferris White",
-    registration: "8181",
-    bodyType: "SUV",
-    description:
-      "MG ZS EV (2021) pure electric automatic SUV in pristine Ferris White finish (Car No: 8181). Driven 71,948 kms. High-tech and ultra-refined zero-emission electric compact SUV powered by a permanent magnet synchronous electric motor producing 141 bhp and 353 Nm of instant torque, paired with a 44.5 kWh liquid-cooled lithium-ion battery pack and a single-speed automatic transmission with drive modes (Eco, Normal, Sport) and KERS (Kinetic Energy Recovery System). Features iconic London Eye projector headlamps with LED DRLs, concave front grille with integrated illuminated breathable charging port, 17-inch dual-tone diamond-cut aero alloy wheels, roof rails, premium black leather upholstery with contrast white stitching, 6-way power-adjustable driver seat, 8-inch touchscreen infotainment display with connected car tech, rotary gear shifter dial, push-button start/stop with keyless entry, electronic parking brake with auto-hold, green EV registration, 6 airbags standard, and rear parking camera with sensors.",
-    gallery: [
-      mgZsEv21_8181_Main,
-      mgZsEv21_8181_SideRight,
-      mgZsEv21_8181_SideLeft,
-      mgZsEv21_8181_Rear,
-      mgZsEv21_8181_Dash,
-      mgZsEv21_8181_FrontSeats,
-      mgZsEv21_8181_RearSeats,
-    ],
-  },
-  {
     slug: "volkswagen-ameo-comfortline-petrol-manual-2016-1099",
-    serialNumber: "MC147",
+    serialNumber: "MC126",
     img: ameo16_1099_Main,
     name: "Volkswagen Ameo Comfortline",
     year: 2016,
@@ -1720,38 +1245,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "mahindra-xuv500-w10-diesel-manual-2015-9321",
-    serialNumber: "MC146",
-    img: xuv500_15_9321_Main,
-    name: "Mahindra XUV500 W10",
-    year: 2015,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "1,96,256 km",
-    price: "₹6.50 L",
-    cat: "SUV",
-    brand: "Mahindra",
-    model: "XUV 500",
-    variant: "W10 2.2 mHawk MT",
-    color: "Opulent Purple",
-    registration: "9321",
-    bodyType: "SUV",
-    description:
-      "Mahindra XUV500 W10 (2015) diesel manual in rich Opulent Purple metallic finish (Car No: 9321). Driven 1,96,256 kms. Imposing and spacious 7-seater flagship SUV powered by the proven 2.2L mHawk turbo diesel engine producing 140 bhp, paired with a 6-speed manual gearbox. Range-topping W10 variant featuring static bending projector headlamps with LED light guides, heavy-duty stainless steel front bull bar / bumper guard, dual-tone cabin with beige leather seats and 6-way power-adjustable driver seat, 7-inch touchscreen infotainment display with GPS navigation, electric sunroof, automatic climate control, cruise control, push-button start/stop with keyless entry, side foot steps, rear spoiler, dual exhaust pipes, multiple airbags, and ABS with EBD.",
-    gallery: [
-      xuv500_15_9321_Main,
-      xuv500_15_9321_SideRight,
-      xuv500_15_9321_SideLeft,
-      xuv500_15_9321_Rear,
-      xuv500_15_9321_Dash,
-      xuv500_15_9321_FrontSeats,
-      xuv500_15_9321_ThirdRow,
-      xuv500_15_9321_Sunroof,
-    ],
-  },
-  {
     slug: "mahindra-thar-crde-4wd-diesel-manual-2019-1818",
-    serialNumber: "MC145",
+    serialNumber: "MC125",
     img: thar19_1818_Main,
     name: "Mahindra Thar 4WD",
     year: 2019,
@@ -1779,7 +1274,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-dzire-tour-s-cng-2024-3414",
-    serialNumber: "MC144",
+    serialNumber: "MC124",
     img: dzireTour24_3414_Main,
     name: "Maruti Suzuki Dzire Tour S Taxi",
     year: 2024,
@@ -1808,7 +1303,7 @@ export const cars: Car[] = [
   },
   {
     slug: "honda-amaze-vx-cvt-petrol-automatic-2022-9799",
-    serialNumber: "MC143",
+    serialNumber: "MC123",
     img: amaze22_9799_Main,
     name: "Honda Amaze VX CVT",
     year: 2022,
@@ -1836,153 +1331,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "skoda-kylaq-prestige-petrol-automatic-2025-9972",
-    serialNumber: "MC142",
-    img: kylaq25_9972_Main,
-    name: "Skoda Kylaq Prestige",
-    year: 2025,
-    fuel: "Petrol",
-    trans: "Automatic",
-    km: "33,528 km",
-    price: "₹12.50 L",
-    cat: "SUV",
-    brand: "Skoda",
-    model: "Kylaq",
-    variant: "Prestige 1.0 TSI AT",
-    color: "Candy White",
-    registration: "9972",
-    bodyType: "SUV",
-    description:
-      "Skoda Kylaq Prestige (2025) petrol automatic in pristine Candy White finish (Car No: 9972). Driven 33,528 kms. Premium European compact SUV engineered on the high-strength MQB-A0-IN platform. Powered by the energetic 1.0L TSI turbo petrol engine paired with a refined 6-speed torque converter automatic transmission. Range-topping Prestige trim packed with top-shelf features: split LED projector headlights with crystal DRLs, 17-inch dual-tone alloy wheels, electric sunroof, 10-inch touchscreen infotainment with wireless Apple CarPlay & Android Auto, 8-inch digital virtual cockpit cluster, ventilated front leatherette seats, automatic climate control, cruise control, paddle shifters, 6 airbags standard, and rear parking camera with sensors.",
-    gallery: [
-      kylaq25_9972_Main,
-      kylaq25_9972_SideRight,
-      kylaq25_9972_SideLeft,
-      kylaq25_9972_Rear,
-      kylaq25_9972_Dash,
-      kylaq25_9972_FrontSeats,
-      kylaq25_9972_RearSeats,
-      kylaq25_9972_Sunroof,
-    ],
-  },
-  {
-    slug: "ford-ecosport-titanium-plus-diesel-manual-2018-7910",
-    serialNumber: "MC141",
-    img: ecosport18_7910_Main,
-    name: "Ford EcoSport Titanium+",
-    year: 2018,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "85,240 km",
-    price: "₹6.50 L",
-    cat: "SUV",
-    brand: "Ford",
-    model: "EcoSport",
-    variant: "Titanium+ 1.5 TDCi MT",
-    color: "Diamond White",
-    registration: "7910",
-    bodyType: "SUV",
-    description:
-      "Ford EcoSport Titanium+ (2018) diesel manual in pristine Diamond White finish (Car No: 7910). Driven 85,240 kms. Robust, agile, and solidly built compact SUV powered by Ford's responsive and proven 1.5L TDCi turbo diesel engine paired with a 5-speed manual transmission. Premium Titanium+ variant featuring signature projector headlamps with LED DRLs, 17-inch alloy wheels, tailgate-mounted full-size spare wheel, roof rails, electric sunroof, automatic climate control, touchscreen infotainment system with smartphone connectivity, premium black leatherette seats with rear center armrest & cup holders, push-button start/stop with keyless entry, rear parking sensors with camera, multiple airbags, and ABS with EBD.",
-    gallery: [
-      ecosport18_7910_Main,
-      ecosport18_7910_SideRight,
-      ecosport18_7910_SideLeft,
-      ecosport18_7910_Rear,
-      ecosport18_7910_Dash,
-      ecosport18_7910_FrontSeats,
-      ecosport18_7910_RearSeats,
-    ],
-  },
-  {
-    slug: "maruti-suzuki-dzire-zxi-plus-petrol-automatic-2022-5557",
-    serialNumber: "MC140",
-    img: dzire22_5557_Main,
-    name: "Maruti Suzuki Dzire ZXi+",
-    year: 2022,
-    fuel: "Petrol",
-    trans: "Automatic",
-    km: "40,458 km",
-    price: "₹7.50 L",
-    cat: "Sedan",
-    brand: "Maruti Suzuki",
-    model: "Dzire",
-    variant: "ZXi+ AGS Petrol",
-    color: "Magma Grey",
-    registration: "5557",
-    bodyType: "Sedan",
-    description:
-      "Maruti Suzuki Dzire ZXi+ AGS (2022) petrol automatic in sophisticated Magma Grey finish (Car No: 5557). Low mileage with only 40,458 kms driven. India's top-selling compact sedan powered by the highly refined and efficient 1.2L DualJet Dual VVT K-Series petrol engine with Idle Start-Stop technology, paired with Maruti's effortless Auto Gear Shift (AGS/AMT) automatic transmission. Top-of-the-line ZXi+ variant packed with premium features including LED projector headlamps with LED DRLs, precision-cut dual-tone alloy wheels, front fog lamps with chrome bezels, chrome window lining, SmartPlay Studio touchscreen infotainment system with Android Auto & Apple CarPlay, leather-wrapped flat-bottom steering wheel with mounted audio and cruise controls, push-button start/stop with keyless entry, automatic climate control with rear AC vents, custom beige leatherette upholstery with contrast piping, rear bumper crash guard, reverse parking camera with sensors, dual front airbags, and ABS with EBD.",
-    gallery: [
-      dzire22_5557_Main,
-      dzire22_5557_SideRight,
-      dzire22_5557_SideLeft,
-      dzire22_5557_Rear,
-      dzire22_5557_Dash,
-      dzire22_5557_FrontSeats,
-    ],
-  },
-  {
-    slug: "maruti-suzuki-celerio-zxi-o-petrol-automatic-2019-8181",
-    serialNumber: "MC139",
-    img: celerio19_8181_Main,
-    name: "Maruti Suzuki Celerio ZXi (O)",
-    year: 2019,
-    fuel: "Petrol",
-    trans: "Automatic",
-    km: "66,495 km",
-    price: "₹4.50 L",
-    cat: "Hatchback",
-    brand: "Maruti Suzuki",
-    model: "Celerio",
-    variant: "ZXi (O) AMT Petrol",
-    color: "Blazing Red",
-    registration: "8181",
-    bodyType: "Hatchback",
-    description:
-      "Maruti Suzuki Celerio ZXi (O) AMT (2019) petrol automatic in vibrant Blazing Red finish (Car No: 8181). Driven 66,495 kms. Agile, highly reliable and exceptionally fuel-efficient urban hatchback powered by the peppy 1.0L K10B petrol engine paired with Maruti's effortless Auto Gear Shift (AGS/AMT) automatic transmission. Top-tier (O) safety trim loaded with dual front airbags, ABS with EBD, and reverse parking sensors. Key features include steering-mounted audio controls, factory integrated 2-DIN audio system with Bluetooth and AUX/USB connectivity, custom sporty black leatherette seat covers with red piping, all four power windows, electrically adjustable ORVMs with integrated turn indicators, rear wiper and washer, rear defogger, door visors, side body moldings, and full wheel covers.",
-    gallery: [
-      celerio19_8181_Main,
-      celerio19_8181_SideRight,
-      celerio19_8181_SideLeft,
-      celerio19_8181_Rear,
-      celerio19_8181_Dash,
-      celerio19_8181_FrontSeats,
-      celerio19_8181_RearSeats,
-    ],
-  },
-  {
-    slug: "mahindra-xuv500-w7-diesel-2020-9599",
-    serialNumber: "MC138",
-    img: xuv500_20_9599_Main,
-    name: "Mahindra XUV500 W7",
-    year: 2020,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "1,08,486 km",
-    price: "₹9.80 L",
-    cat: "SUV",
-    brand: "Mahindra",
-    model: "XUV500",
-    variant: "W7 2.2 mHawk Diesel MT",
-    color: "Pearl White",
-    registration: "9599",
-    bodyType: "SUV",
-    description:
-      "Mahindra XUV500 W7 (2020) diesel manual in pristine Pearl White finish (Car No: 9599). Driven 1,08,486 kms. Dominant 7-seater cheetah-inspired SUV powered by the proven 2.2L mHawk155 turbo diesel engine delivering 155 PS and 360 Nm of torque paired with a 6-speed manual transmission. W7 trim equipped with 7-inch touchscreen infotainment system with GPS navigation, smartwatch connectivity, automatic climate control, cruise control, push-button start/stop, projector headlamps with LED DRLs, black sporty wheel covers, dual-tone tan & black seat covers, roof rails, rear wiper and washer, reverse parking sensors, dual airbags, and ABS with EBD.",
-    gallery: [
-      xuv500_20_9599_Main,
-      xuv500_20_9599_SideRight,
-      xuv500_20_9599_SideLeft,
-      xuv500_20_9599_Rear,
-      xuv500_20_9599_Dash,
-      xuv500_20_9599_RearSeats,
-      xuv500_20_9599_ThirdRow,
-    ],
-  },
-  {
     slug: "volvo-v40-cross-country-d3-diesel-automatic-2017-0666",
-    serialNumber: "MC137",
+    serialNumber: "MC122",
     img: volvoV40_17_0666_Main,
     name: "Volvo V40 Cross Country D3",
     year: 2017,
@@ -2009,95 +1359,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "volkswagen-polo-mpi-petrol-2018-7922",
-    serialNumber: "MC136",
-    img: polo18_7922_Main,
-    name: "Volkswagen Polo MPI",
-    year: 2018,
-    fuel: "Petrol",
-    trans: "Manual",
-    km: "1,12,997 km",
-    price: "₹4.50 L",
-    cat: "Hatchback",
-    brand: "Volkswagen",
-    model: "Polo",
-    variant: "MPI 1.0 Petrol MT",
-    color: "Flash Red",
-    registration: "7922",
-    bodyType: "Hatchback",
-    description:
-      "Volkswagen Polo MPI (2018) petrol manual in iconic Flash Red finish (Car No: 7922). Driven 1,12,997 kms. Built with legendary German engineering, high-strength steel build quality, and timeless European hatchback design. Powered by the reliable 1.0L MPI petrol engine paired with a slick-shifting 5-speed manual transmission. Key highlights include sporty red and black dual-tone leatherette seat upholstery, integrated audio system with Bluetooth and USB connectivity, flat-bottom steering wheel, front power windows, rear spoiler with integrated brake lamp, rear wiper and washer, dual front airbags, and ABS with EBD.",
-    gallery: [
-      polo18_7922_Main,
-      polo18_7922_SideRight,
-      polo18_7922_SideLeft,
-      polo18_7922_Rear,
-      polo18_7922_Dash,
-      polo18_7922_FrontSeats,
-      polo18_7922_RearSeats,
-    ],
-  },
-  {
-    slug: "hyundai-elantra-sx-o-diesel-automatic-2017-3600",
-    serialNumber: "MC135",
-    img: elantra17_3600_Main,
-    name: "Hyundai Elantra SX (O)",
-    year: 2017,
-    fuel: "Diesel",
-    trans: "Automatic",
-    km: "1,05,000 km",
-    price: "₹8.80 L",
-    cat: "Sedan",
-    brand: "Hyundai",
-    model: "Elantra",
-    variant: "SX (O) 1.6 CRDi AT",
-    color: "Polar White",
-    registration: "3600",
-    bodyType: "Sedan",
-    description:
-      "Hyundai Elantra SX (O) (2017) diesel automatic in pristine Polar White finish (Car No: 3600). Driven 1,05,000 kms. Executive premium sedan powered by the refined and punchy 1.6L U2 CRDi turbo diesel engine paired with a smooth 6-speed automatic transmission. Top-of-the-line SX (O) trim equipped with electric sunroof, ventilated front seats, premium leatherette upholstery, touchscreen infotainment system with smartphone connectivity, dual-zone automatic climate control, push-button start/stop, diamond-cut alloy wheels, projector headlamps with LED DRLs, rear parking camera with sensors, multi-function steering wheel, 6 airbags, and ABS with EBD.",
-    gallery: [
-      elantra17_3600_Main,
-      elantra17_3600_SideRight,
-      elantra17_3600_SideLeft,
-      elantra17_3600_Rear,
-      elantra17_3600_Dash,
-      elantra17_3600_FrontSeats,
-      elantra17_3600_RearSeats,
-    ],
-  },
-  {
-    slug: "tata-harrier-xza-plus-diesel-automatic-2022-0231",
-    serialNumber: "MC134",
-    img: harrier22_0231_Main,
-    name: "Tata Harrier XZA+",
-    year: 2022,
-    fuel: "Diesel",
-    trans: "Automatic",
-    km: "1,22,490 km",
-    price: "₹15.50 L",
-    cat: "SUV",
-    brand: "Tata",
-    model: "Harrier",
-    variant: "XZA+ 2.0 Kryotec AT",
-    color: "Oberon Black",
-    registration: "0231",
-    bodyType: "Mid-Size SUV",
-    description:
-      "Tata Harrier XZA+ (2022) diesel automatic in commanding Oberon Black finish (Car No: 0231). Driven 1,22,490 kms. Flagship premium SUV built on the Land Rover-derived OMEGArc platform, powered by the potent 2.0L Kryotec turbo diesel engine producing 170 PS and 350 Nm of torque paired with a seamless 6-speed torque converter automatic gearbox. Top-of-the-line XZA+ trim equipped with floating touchscreen infotainment system with Apple CarPlay & Android Auto, 9-speaker JBL premium acoustics, digital-analogue instrument cluster, black perforated leatherette upholstery, electronic parking brake with auto hold, multi-drive modes with Terrain Response modes, 18-inch diamond-cut alloy wheels, rear parking camera with sensors, 6 airbags, ESP, and ABS with EBD.",
-    gallery: [
-      harrier22_0231_Main,
-      harrier22_0231_SideRight,
-      harrier22_0231_SideLeft,
-      harrier22_0231_Rear,
-      harrier22_0231_Dash,
-      harrier22_0231_FrontSeats,
-      harrier22_0231_RearSeats,
-    ],
-  },
-  {
     slug: "renault-kwid-neotech-easy-r-petrol-automatic-2021-1610",
-    serialNumber: "MC133",
+    serialNumber: "MC121",
     img: kwid21_1610_Main,
     name: "Renault Kwid Neotech Easy-R",
     year: 2021,
@@ -2126,7 +1389,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-vitara-brezza-zdi-plus-diesel-2016-9333",
-    serialNumber: "MC132",
+    serialNumber: "MC120",
     img: brezza16_9333_Main,
     name: "Maruti Suzuki Vitara Brezza ZDi+",
     year: 2016,
@@ -2155,7 +1418,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-ignis-zeta-petrol-2023-4356",
-    serialNumber: "MC131",
+    serialNumber: "MC119",
     img: ignis23_4356_Main,
     name: "Maruti Suzuki Ignis Zeta",
     year: 2023,
@@ -2183,123 +1446,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "maruti-suzuki-ignis-alpha-petrol-2019-1773",
-    serialNumber: "MC130",
-    img: ignis19_1773_Main,
-    name: "Maruti Suzuki Ignis Alpha",
-    year: 2019,
-    fuel: "Petrol",
-    trans: "Manual",
-    km: "60,971 km",
-    price: "₹5.20 L",
-    cat: "Hatchback",
-    brand: "Maruti Suzuki",
-    model: "Ignis",
-    variant: "Alpha 1.2 VVT MT",
-    color: "Nexa Blue",
-    registration: "1773",
-    bodyType: "Hatchback",
-    description:
-      "Maruti Suzuki Ignis Alpha (2019) petrol manual in stunning Nexa Blue finish (Car No: 1773). Driven 60,971 kms. Top-of-the-line urban compact crossover powered by the responsive 1.2L 4-cylinder K12M VVT petrol engine paired with a 5-speed manual transmission. Top-spec Alpha variant featuring LED projector headlamps with signature U-shaped DRLs, touchscreen infotainment system with Apple CarPlay & Android Auto, automatic climate control with aircraft-style toggle switches, push-button start/stop with keyless entry, multifunction steering wheel, 15-inch gloss black alloy wheels, roof rails, rear wiper and washer, reverse parking sensors with camera, all 4 power windows, dual front airbags, and ABS with EBD.",
-    gallery: [
-      ignis19_1773_Main,
-      ignis19_1773_SideRight,
-      ignis19_1773_SideLeft,
-      ignis19_1773_Rear,
-      ignis19_1773_Dash,
-      ignis19_1773_FrontSeats,
-    ],
-  },
-  {
-    slug: "audi-a4-2-0-tdi-diesel-automatic-2013-2345",
-    serialNumber: "MC129",
-    img: audia4_13_2345_Main,
-    name: "Audi A4 2.0 TDI",
-    year: 2013,
-    fuel: "Diesel",
-    trans: "Automatic",
-    km: "1,25,340 km",
-    price: "₹9.00 L",
-    cat: "Luxury",
-    brand: "Audi",
-    model: "A4",
-    variant: "2.0 TDI Multitronic",
-    color: "Ibis White",
-    registration: "2345",
-    bodyType: "Luxury Sedan",
-    description:
-      "Audi A4 2.0 TDI (2013) diesel automatic in elegant Ibis White finish with sporty gloss black alloy wheels and red brake calipers (Car No: 2345). Driven 1,25,340 kms. Executive luxury sedan powered by Audi's refined 2.0L TDI turbocharged 4-cylinder diesel engine paired with a smooth Multitronic automatic transmission. Features include bi-xenon headlamps with signature LED daytime running lights, electric sunroof, plush beige leather upholstery, rear AC vents, Audi Concert audio system with multimedia interface, dual-zone automatic climate control, electronic parking brake, all power windows, rear window sunblinds, front and rear parking sensors, dual front and side airbags, ESP, and ABS with EBD.",
-    gallery: [
-      audia4_13_2345_Main,
-      audia4_13_2345_SideRight,
-      audia4_13_2345_SideLeft,
-      audia4_13_2345_Rear,
-      audia4_13_2345_Sunroof,
-      audia4_13_2345_FrontSeats,
-      audia4_13_2345_RearSeats,
-    ],
-  },
-  {
-    slug: "renault-lodgy-stepway-rxz-diesel-2015-8818",
-    serialNumber: "MC128",
-    img: lodgy15_8818_Main,
-    name: "Renault Lodgy Stepway",
-    year: 2015,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "2,28,717 km",
-    price: "₹4.00 L",
-    cat: "SUV",
-    brand: "Renault",
-    model: "Lodgy",
-    variant: "Stepway RxZ 1.5 dCi MT",
-    color: "Pearl White",
-    registration: "8818",
-    bodyType: "MPV",
-    description:
-      "Renault Lodgy Stepway RxZ (2015) diesel manual in pearl white finish (Registration: 8818). Driven 2,28,717 kms. Rugged, versatile and spacious 7-seater MPV powered by Renault's ultra-reliable and efficient 1.5L dCi turbo diesel engine paired with a 5-speed manual gearbox. Stepway cross-over styling pack with rugged protective body cladding, front and rear silver skid plates, gunmetal-finish alloy wheels, chrome grille inserts, touchscreen MediaNAV infotainment system with navigation and Bluetooth connectivity, rear parking sensors with camera, all power windows, roof rails, dual front airbags, and ABS with EBD.",
-    gallery: [
-      lodgy15_8818_Main,
-      lodgy15_8818_SideRight,
-      lodgy15_8818_SideLeft,
-      lodgy15_8818_Rear,
-      lodgy15_8818_Dash,
-      lodgy15_8818_RearSeats,
-      lodgy15_8818_ThirdRow,
-    ],
-  },
-  {
-    slug: "mahindra-xuv500-w7-diesel-2019-4858",
-    serialNumber: "MC127",
-    img: xuv500_19_4858_Main,
-    name: "Mahindra XUV500 W7",
-    year: 2019,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "1,43,693 km",
-    price: "₹9.50 L",
-    cat: "SUV",
-    brand: "Mahindra",
-    model: "XUV500",
-    variant: "W7 2.2 mHawk Diesel MT",
-    color: "Pearl White",
-    registration: "4858",
-    bodyType: "SUV",
-    description:
-      "Mahindra XUV500 W7 (2019) diesel manual in elegant Pearl White finish (Registration: 4858). Driven 1,43,693 kms. Imposing 7-seater premium SUV powered by the robust 2.2L mHawk turbo diesel engine generating 155 bhp and 360 Nm of torque paired with a 6-speed manual transmission. Key features include front heavy-duty stainless steel bull bar / bumper guard, rear stainless steel bumper protector guard with Mahindra branding, touchscreen infotainment system with GPS navigation, push-button start/stop, multifunction steering wheel, dual-tone tan and black quilted leatherette upholstery, projector headlamps with LED DRLs, roof rails, integrated side footsteps, automatic climate control, cruise control, dual front airbags, and ABS with EBD.",
-    gallery: [
-      xuv500_19_4858_Main,
-      xuv500_19_4858_SideRight,
-      xuv500_19_4858_SideLeft,
-      xuv500_19_4858_Rear,
-      xuv500_19_4858_Dash,
-      xuv500_19_4858_FrontSeats,
-      xuv500_19_4858_RearSeats,
-    ],
-  },
-  {
     slug: "honda-brio-s-petrol-2013-3473",
-    serialNumber: "MC126",
+    serialNumber: "MC118",
     img: brio13_3473_Main,
     name: "Honda Brio S",
     year: 2013,
@@ -2328,7 +1476,7 @@ export const cars: Car[] = [
   },
   {
     slug: "datsun-redi-go-t-o-petrol-2020-7869",
-    serialNumber: "MC125",
+    serialNumber: "MC117",
     img: redigo20_7869_Main,
     name: "Datsun redi-GO T (O)",
     year: 2020,
@@ -2357,7 +1505,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-alto-k10-vxi-ags-petrol-2018-8483",
-    serialNumber: "MC124",
+    serialNumber: "MC116",
     img: altoK10_18_8483_Main,
     name: "Maruti Suzuki Alto K10 VXi AT",
     year: 2018,
@@ -2385,66 +1533,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "jeep-compass-limited-diesel-2018-7511",
-    serialNumber: "MC123",
-    img: compass18_7511_Main,
-    name: "Jeep Compass Limited",
-    year: 2018,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "93,000 km",
-    price: "₹9.50 L",
-    cat: "SUV",
-    brand: "Jeep",
-    model: "Compass",
-    variant: "Limited 2.0 Multijet II MT",
-    color: "Billet Silver with Black Roof",
-    registration: "7511",
-    bodyType: "SUV",
-    description:
-      "Jeep Compass Limited 2.0 Multijet II (2018) diesel manual in striking dual-tone Billet Silver with contrasting black roof (Registration: 7511). Driven 93,000 kms. Premium American SUV built like a tank, powered by the formidable 2.0L turbo diesel engine producing 173 PS and 350 Nm torque paired with a slick 6-speed manual transmission. Key features include signature 7-slot chrome grille, dual-tone 17-inch alloy wheels, projector headlamps with LED DRLs, touchscreen Uconnect infotainment system, dual-zone automatic climate control, electronic parking brake with auto hold, multi-function leather-wrapped steering wheel, ski-grey and black dual-tone leatherette upholstery, push-button start, and legendary Jeep driving dynamics.",
-    gallery: [
-      compass18_7511_Main,
-      compass18_7511_SideRight,
-      compass18_7511_SideLeft,
-      compass18_7511_Rear,
-      compass18_7511_Dash,
-      compass18_7511_FrontSeats,
-      compass18_7511_RearSeats,
-    ],
-  },
-  {
-    slug: "maruti-suzuki-xl6-alpha-plus-smart-hybrid-2022-7130",
-    serialNumber: "MC122",
-    img: xl6_22_7130_Main,
-    name: "Maruti Suzuki XL6 Alpha+ Smart Hybrid",
-    year: 2022,
-    fuel: "Petrol",
-    trans: "Manual",
-    km: "39,038 km",
-    price: "₹10.50 L",
-    cat: "SUV",
-    brand: "Maruti Suzuki",
-    model: "XL6",
-    variant: "Alpha+ Smart Hybrid MT",
-    color: "Magma Grey",
-    registration: "7130",
-    bodyType: "MPV",
-    description:
-      "Maruti Suzuki XL6 Alpha+ Smart Hybrid (2022) petrol manual in sophisticated Magma Grey finish (Registration: 7130). Driven 39,038 kms. Top-of-the-line 6-seater premium MPV powered by the refined 1.5L K15C DualJet petrol engine with advanced Smart Hybrid idle start-stop technology and a 5-speed manual transmission. Premium features include 7-inch SmartPlay Pro touchscreen with Apple CarPlay and Android Auto, cruise control, ventilated front leatherette seats, second-row captain chairs, automatic climate control, engine push-start button, quad-chamber LED headlamps, 16-inch dual-tone machined alloy wheels, shark fin antenna, roof rails, and rear parking sensors.",
-    gallery: [
-      xl6_22_7130_Main,
-      xl6_22_7130_SideRight,
-      xl6_22_7130_SideLeft,
-      xl6_22_7130_Rear,
-      xl6_22_7130_Dash,
-      xl6_22_7130_FrontSeats,
-      xl6_22_7130_RearSeats,
-    ],
-  },
-  {
     slug: "maruti-suzuki-alto-800-lxi-petrol-2019-6230",
-    serialNumber: "MC121",
+    serialNumber: "MC115",
     img: alto19_6230_Main,
     name: "Maruti Suzuki Alto 800 LXi",
     year: 2019,
@@ -2473,7 +1563,7 @@ export const cars: Car[] = [
   },
   {
     slug: "tata-safari-storme-vx-diesel-2017-1212",
-    serialNumber: "MC120",
+    serialNumber: "MC114",
     img: storme17_1212_Main,
     name: "Tata Safari Storme VX",
     year: 2017,
@@ -2502,7 +1592,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-brezza-zdi-plus-diesel-2017-7333",
-    serialNumber: "MC119",
+    serialNumber: "MC113",
     img: brezza17_7333_Main,
     name: "Maruti Suzuki Brezza ZDi+",
     year: 2017,
@@ -2529,67 +1619,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "renault-pulse-rxl-diesel-2016-4876",
-    serialNumber: "MC118",
-    img: pulse16_4876_Main,
-    name: "Renault Pulse RxL",
-    year: 2016,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "88,541 km",
-    price: "₹3.20 L",
-    cat: "Hatchback",
-    brand: "Renault",
-    model: "Pulse",
-    variant: "RxL dCi Diesel MT",
-    color: "Metallic Red",
-    registration: "4876",
-    bodyType: "Hatchback",
-    description:
-      "Renault Pulse RxL (2016) diesel manual in vibrant Metallic Red finish (Registration: 4876). Driven 88,541 kms. Powered by Renault's reliable and ultra fuel-efficient 1.5L dCi K9K turbo-diesel engine paired with a 5-speed manual transmission. Key features include touchscreen infotainment display, automatic climate control, dual-tone cabin with black and contrast-trimmed leatherette seat covers, power steering, all four power windows, electrically adjustable ORVMs, rear wiper and defogger, remote central locking, and sporty hatchback styling.",
-    gallery: [
-      pulse16_4876_Main,
-      pulse16_4876_SideRight,
-      pulse16_4876_SideLeft,
-      pulse16_4876_Rear,
-      pulse16_4876_Dash,
-      pulse16_4876_FrontSeats,
-      pulse16_4876_RearSeats,
-    ],
-  },
-  {
-    slug: "jeep-compass-limited-plus-diesel-2019-6999",
-    serialNumber: "MC117",
-    img: compass19_6999_Main,
-    name: "Jeep Compass Limited Plus",
-    year: 2019,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "1,09,103 km",
-    price: "₹12.50 L",
-    cat: "SUV",
-    brand: "Jeep",
-    model: "Compass",
-    variant: "Limited Plus 2.0 Diesel MT",
-    color: "Brilliant Black",
-    registration: "6999",
-    bodyType: "SUV",
-    description:
-      "Jeep Compass Limited Plus (2019) diesel manual in striking Brilliant Black finish (Registration: 6999). Driven 1,09,103 kms. Top-of-the-line premium SUV powered by the potent 2.0L MultiJet II turbo diesel engine generating 173 PS and 350 Nm torque paired with a 6-speed manual gearbox. Range-topping Limited Plus specification equipped with dual-pane panoramic sunroof, 8.4-inch Uconnect touchscreen infotainment system, stylish 18-inch dual-tone diamond-cut alloy wheels, Bi-Xenon projector headlamps with LED DRLs, dual-zone automatic climate control, electronic parking brake with auto hold, signature 7-slot chrome grille, ski-grey leather upholstery, and comprehensive safety suite including 6 airbags, ESC, and ABS with EBD.",
-    gallery: [
-      compass19_6999_Main,
-      compass19_6999_SideRight,
-      compass19_6999_SideLeft,
-      compass19_6999_Rear,
-      compass19_6999_Dash,
-      compass19_6999_FrontSeats,
-      compass19_6999_RearSeats,
-      compass19_6999_Sunroof,
-    ],
-  },
-  {
     slug: "tata-safari-storme-vx-2016-2345",
-    serialNumber: "MC116",
+    serialNumber: "MC112",
     img: storme16_2345_Main,
     name: "Tata Safari Storme VX",
     year: 2016,
@@ -2617,37 +1648,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "maruti-suzuki-baleno-zeta-petrol-2020-1197",
-    serialNumber: "MC115",
-    img: baleno20_1197_Main,
-    name: "Maruti Suzuki Baleno Zeta",
-    year: 2020,
-    fuel: "Petrol",
-    trans: "Manual",
-    km: "45,683 km",
-    price: "₹6.80 L",
-    cat: "Hatchback",
-    brand: "Maruti Suzuki",
-    model: "Baleno",
-    variant: "Zeta 1.2 Petrol MT",
-    color: "Magma Grey",
-    registration: "1197",
-    bodyType: "Hatchback",
-    description:
-      "Maruti Suzuki Baleno Zeta (2020) petrol manual in sophisticated Magma Grey finish (Registration: 1197). Driven only 45,683 kms. Premium hatchback powered by the peppy and reliable 1.2L K12M petrol engine with a 5-speed manual transmission. Key features include SmartPlay Studio touchscreen infotainment with smartphone connectivity, precision-cut two-tone alloy wheels, push button start/stop with keyless entry, premium beige leatherette seating, auto-dimming IRVM, rear defogger and wiper, multi-function steering wheel, rear parking sensors, and spacious cabin with impressive mileage.",
-    gallery: [
-      baleno20_1197_Main,
-      baleno20_1197_SideRight,
-      baleno20_1197_SideLeft,
-      baleno20_1197_Rear,
-      baleno20_1197_Dash,
-      baleno20_1197_Interior,
-      baleno20_1197_RearSeats,
-    ],
-  },
-  {
     slug: "tata-safari-storme-vx-2018-1116",
-    serialNumber: "MC114",
+    serialNumber: "MC111",
     img: storme18_1116_Main,
     name: "Tata Safari Storme VX",
     year: 2018,
@@ -2675,37 +1677,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "tata-tiago-xza-2018-9549",
-    serialNumber: "MC113",
-    img: tiago18_9549_Main,
-    name: "Tata Tiago XZA",
-    year: 2018,
-    fuel: "Petrol",
-    trans: "Automatic",
-    km: "81,796 km",
-    price: "₹4.00 L",
-    cat: "Hatchback",
-    brand: "Tata",
-    model: "Tiago",
-    variant: "XZA 1.2 Revotron Petrol AMT",
-    color: "Titanium Grey",
-    registration: "9549",
-    bodyType: "Hatchback",
-    description:
-      "Tata Tiago XZA (2018) petrol automatic in Titanium Grey finish with registration number 9549. Driven 81,796 kms. Top-spec automatic hatchback powered by the peppy 1.2L Revotron petrol engine paired with an Easy-Shift AMT transmission. Features include Harman 2DIN audio head unit with Bluetooth connectivity, steering-mounted audio controls, all 4 power windows, alloy wheels, rear wiper & washer, fog lamps, dual airbags, ABS with EBD & CSC, and custom grey quilted leatherette seat covers.",
-    gallery: [
-      tiago18_9549_Main,
-      tiago18_9549_SideRight,
-      tiago18_9549_SideLeft,
-      tiago18_9549_Rear,
-      tiago18_9549_Dash,
-      tiago18_9549_Interior,
-      tiago18_9549_RearSeats,
-    ],
-  },
-  {
     slug: "maruti-suzuki-swift-vdi-2019-7528",
-    serialNumber: "MC112",
+    serialNumber: "MC110",
     img: swift19_7528_Main,
     name: "Maruti Suzuki Swift VDi",
     year: 2019,
@@ -2732,38 +1705,8 @@ export const cars: Car[] = [
     ],
   },
   {
-    slug: "mahindra-xuv500-w11-2018-1009",
-    serialNumber: "MC111",
-    img: xuv500_18_1009_Main,
-    name: "Mahindra XUV500 W11",
-    year: 2018,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "1,50,430 km",
-    price: "₹10.00 L",
-    cat: "SUV",
-    brand: "Mahindra",
-    model: "XUV500",
-    variant: "W11 Diesel MT",
-    color: "Pearl White",
-    registration: "1009",
-    bodyType: "SUV",
-    description:
-      "Mahindra XUV500 W11 (2018) diesel manual in Pearl White finish with registration number 1009. Driven 1,50,430 kms. Top-end 7-seater SUV powered by the powerful 2.2L mHawk turbo diesel engine paired with a 6-speed manual gearbox. Top-spec W11 variant equipped with electric sunroof, plush tan leather upholstery with diamond quilting, touchscreen infotainment system with Android Auto & Navigation, alloy wheels, projector headlamps with DRLs, automatic climate control, cruise control, push-button start, and dual-tone premium cabin finish.",
-    gallery: [
-      xuv500_18_1009_Main,
-      xuv500_18_1009_SideRight,
-      xuv500_18_1009_SideLeft,
-      xuv500_18_1009_Rear,
-      xuv500_18_1009_Dash,
-      xuv500_18_1009_Interior,
-      xuv500_18_1009_RearSeats,
-      xuv500_18_1009_ThirdRow,
-    ],
-  },
-  {
     slug: "toyota-innova-crysta-2-4-g-at-2021",
-    serialNumber: "MC110",
+    serialNumber: "MC109",
     img: crysta21AtMain,
     name: "Toyota Innova Crysta 2.4 G AT",
     year: 2021,
@@ -2792,7 +1735,7 @@ export const cars: Car[] = [
   },
   {
     slug: "volvo-s60-d5-2016",
-    serialNumber: "MC109",
+    serialNumber: "MC108",
     img: volvoS60_16_Main,
     name: "Volvo S60 D5",
     year: 2016,
@@ -2820,7 +1763,7 @@ export const cars: Car[] = [
   },
   {
     slug: "tata-safari-storme-vx-2018-0016",
-    serialNumber: "MC108",
+    serialNumber: "MC107",
     img: storme18_0016_Main,
     name: "Tata Safari Storme VX",
     year: 2018,
@@ -2850,7 +1793,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-ignis-delta-2018-7079",
-    serialNumber: "MC107",
+    serialNumber: "MC106",
     img: ignis18Main,
     name: "Maruti Suzuki Ignis Delta",
     year: 2018,
@@ -2879,7 +1822,7 @@ export const cars: Car[] = [
   },
   {
     slug: "toyota-innova-2-5-g-2012-6566",
-    serialNumber: "MC106",
+    serialNumber: "MC105",
     img: innova12Main,
     name: "Toyota Innova 2.5 G",
     year: 2012,
@@ -2909,7 +1852,7 @@ export const cars: Car[] = [
   },
   {
     slug: "maruti-suzuki-ertiga-zxi-plus-2024-2793",
-    serialNumber: "MC105",
+    serialNumber: "MC104",
     img: ertiga24Zxi2793Main,
     name: "Maruti Suzuki Ertiga ZXI+",
     year: 2024,
@@ -2939,7 +1882,7 @@ export const cars: Car[] = [
   },
   {
     slug: "tata-tigor-xz-2017",
-    serialNumber: "MC104",
+    serialNumber: "MC103",
     img: tigorMain,
     name: "Tata Tigor XZ",
     year: 2017,
@@ -2956,25 +1899,6 @@ export const cars: Car[] = [
     description:
       "Tata Tigor XZ petrol manual in vibrant red — compact sedan with touchscreen infotainment, automatic climate control, alloy wheels, rear armrest and a well-kept black & red cabin.",
     gallery: [tigorMain, tigorSideRight, tigorSideLeft, tigorRear, tigorDash, tigorInterior, tigorRearSeats],
-  },
-  {
-    slug: "mahindra-xuv-500-2019",
-    serialNumber: "MC103",
-    img: xuvMain,
-    name: "Mahindra XUV 500",
-    year: 2019,
-    fuel: "Diesel",
-    trans: "Manual",
-    km: "1,23,000 km",
-    price: "₹9.20 L",
-    cat: "SUV",
-    brand: "Mahindra",
-    model: "XUV 500",
-    variant: "Diesel MT",
-    bodyType: "SUV",
-    description:
-      "Powerful Mahindra XUV 500 diesel with manual transmission. Spacious 7-seater SUV ideal for family and highway trips.",
-    gallery: [xuvMain, xuvSideRight, xuvSideLeft, xuvRear, xuvDashboard, xuvInterior],
   },
   {
     slug: "honda-amaze-2024",
