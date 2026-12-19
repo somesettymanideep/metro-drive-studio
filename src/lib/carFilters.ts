@@ -51,7 +51,10 @@ export function isCarRemoved(item: {
   ) {
     return true;
   }
-  if (name.includes("hyryder") || model.includes("hyryder") || slug.includes("hyryder")) {
+  if (
+    (name.includes("hyryder") || model.includes("hyryder") || slug.includes("hyryder")) &&
+    !slug.includes("4488")
+  ) {
     return true;
   }
   if (name.includes("tiguan") || model.includes("tiguan") || slug.includes("tiguan")) {

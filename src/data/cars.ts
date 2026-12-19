@@ -439,6 +439,41 @@ import rapid16_1214_Rear from "@/assets/rapid16-1214-rear.jpg";
 import rapid16_1214_Dash from "@/assets/rapid16-1214-dash.jpg";
 import rapid16_1214_Interior from "@/assets/rapid16-1214-interior.jpg";
 import rapid16_1214_RearSeats from "@/assets/rapid16-1214-rear-seats.jpg";
+import ecosport17_3366_Main from "@/assets/ecosport17-3366-main.jpg";
+import ecosport17_3366_SideRight from "@/assets/ecosport17-3366-side-right.jpg";
+import ecosport17_3366_SideLeft from "@/assets/ecosport17-3366-side-left.jpg";
+import ecosport17_3366_Rear from "@/assets/ecosport17-3366-rear.jpg";
+import ecosport17_3366_Dash from "@/assets/ecosport17-3366-dash.jpg";
+import ecosport17_3366_Interior from "@/assets/ecosport17-3366-interior.jpg";
+import ecosport17_3366_RearSeats from "@/assets/ecosport17-3366-rear-seats.jpg";
+import amaze22_0786_Main from "@/assets/amaze22-0786-main.jpg";
+import amaze22_0786_SideRight from "@/assets/amaze22-0786-side-right.jpg";
+import amaze22_0786_SideLeft from "@/assets/amaze22-0786-side-left.jpg";
+import amaze22_0786_Rear from "@/assets/amaze22-0786-rear.jpg";
+import amaze22_0786_Dash from "@/assets/amaze22-0786-dash.jpg";
+import amaze22_0786_Interior from "@/assets/amaze22-0786-interior.jpg";
+import amaze22_0786_RearSeats from "@/assets/amaze22-0786-rear-seats.jpg";
+import magnite22_7929_Main from "@/assets/magnite22-7929-main.jpg";
+import magnite22_7929_SideRight from "@/assets/magnite22-7929-side-right.jpg";
+import magnite22_7929_SideLeft from "@/assets/magnite22-7929-side-left.jpg";
+import magnite22_7929_Rear from "@/assets/magnite22-7929-rear.jpg";
+import magnite22_7929_Dash from "@/assets/magnite22-7929-dash.jpg";
+import magnite22_7929_Interior from "@/assets/magnite22-7929-interior.jpg";
+import magnite22_7929_RearSeats from "@/assets/magnite22-7929-rear-seats.jpg";
+import hyryder_4488_Main from "@/assets/hyryder-4488-main.jpg";
+import hyryder_4488_SideRight from "@/assets/hyryder-4488-side-right.jpg";
+import hyryder_4488_SideLeft from "@/assets/hyryder-4488-side-left.jpg";
+import hyryder_4488_Rear from "@/assets/hyryder-4488-rear.jpg";
+import hyryder_4488_Dash from "@/assets/hyryder-4488-dash.jpg";
+import hyryder_4488_Interior from "@/assets/hyryder-4488-interior.jpg";
+import hyryder_4488_RearSeats from "@/assets/hyryder-4488-rear-seats.jpg";
+import dzire23_2413_Main from "@/assets/dzire23-2413-main.jpg";
+import dzire23_2413_SideRight from "@/assets/dzire23-2413-side-right.jpg";
+import dzire23_2413_SideLeft from "@/assets/dzire23-2413-side-left.jpg";
+import dzire23_2413_Rear from "@/assets/dzire23-2413-rear.jpg";
+import dzire23_2413_Dash from "@/assets/dzire23-2413-dash.jpg";
+import dzire23_2413_Interior from "@/assets/dzire23-2413-interior.jpg";
+import dzire23_2413_RearSeats from "@/assets/dzire23-2413-rear-seats.jpg";
 
 export type Car = {
   slug: string;
@@ -470,6 +505,151 @@ export type Car = {
 };
 
 export const cars: Car[] = [
+  {
+    slug: "maruti-suzuki-dzire-vxi-taxi-petrol-manual-2023-2413",
+    serialNumber: "MC164",
+    img: dzire23_2413_Main,
+    name: "Maruti Suzuki Dzire VXi (Taxi)",
+    year: 2023,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "1,16,599 km",
+    price: "₹6.70 L",
+    cat: "Sedan",
+    brand: "Maruti Suzuki",
+    model: "Dzire",
+    variant: "VXi 1.2 Petrol MT (Taxi)",
+    color: "Pearl Arctic White",
+    registration: "2413",
+    bodyType: "Compact Sedan",
+    description:
+      "Maruti Suzuki Dzire VXi (Taxi / yellow board commercial registration) 2023 petrol manual sedan in Pearl Arctic White finish (Car No: 2413) with 1,16,599 kms driven. Powered by Maruti's reliable 1.2L K-Series petrol engine paired with a 5-speed manual transmission. Equipped with chrome-surround front grille, chrome fog lamp garnishes, front & rear corner bumper protectors, dual-tone wheel covers, window rain visors, body-colored ORVMs with turn indicators, body-colored door handles, chrome boot garnish, roof antenna, and reverse parking sensors. Inside, the dual-tone black & beige cabin features faux-wood dashboard trim, integrated factory audio system, flat-bottom multi-function steering wheel with audio controls, 5-speed manual gear lever, rear AC vents with 12V charging socket, rear center armrest with cup holder, and custom tan & black diamond-quilted leatherette seat covers.",
+    gallery: [
+      dzire23_2413_Main,
+      dzire23_2413_SideRight,
+      dzire23_2413_SideLeft,
+      dzire23_2413_Rear,
+      dzire23_2413_Dash,
+      dzire23_2413_Interior,
+      dzire23_2413_RearSeats,
+    ],
+  },
+  {
+    slug: "toyota-urban-cruiser-hyryder-e-petrol-hybrid-manual-2024-4488",
+    serialNumber: "MC163",
+    img: hyryder_4488_Main,
+    name: "Toyota Urban Cruiser Hyryder E",
+    year: 2024,
+    fuel: "Petrol / Hybrid",
+    trans: "Manual",
+    km: "89,448 km",
+    price: "₹10.00 L",
+    cat: "SUV",
+    brand: "Toyota",
+    model: "Urban Cruiser Hyryder",
+    variant: "E 1.5 NeoDrive Petrol Hybrid MT",
+    color: "Cafe White",
+    registration: "4488",
+    bodyType: "Compact SUV",
+    description:
+      "Toyota Urban Cruiser Hyryder E NeoDrive petrol hybrid manual SUV in Cafe White finish (Car No: 4488) with 89,448 kms driven. Powered by Toyota's 1.5L K-Series NeoDrive mild-hybrid petrol engine paired with a 5-speed manual transmission. Equipped with HYRYDER hood lettering, Crystal Acrylic upper grille with chrome bar, twin LED DRLs, projector headlamps, black honeycomb lower grille, front & rear dark grey skid plates, black wheel arch & lower body cladding, silver wheel covers, body-colored ORVMs with turn indicators, body-colored door handles, shark-fin antenna, rear spoiler, sleek C-shaped LED tail lamps with chrome tailgate strip, and reverse parking sensors. Inside, the black cabin features a touchscreen infotainment system, automatic climate control with rear AC vents, push-button start/stop, 3-spoke multi-function steering wheel with audio controls, 5-speed manual gear lever, front & rear center armrests (rear with cup holders), and black fabric seat upholstery.",
+    gallery: [
+      hyryder_4488_Main,
+      hyryder_4488_SideRight,
+      hyryder_4488_SideLeft,
+      hyryder_4488_Rear,
+      hyryder_4488_Dash,
+      hyryder_4488_Interior,
+      hyryder_4488_RearSeats,
+    ],
+  },
+  {
+    slug: "nissan-magnite-xl-petrol-manual-2022-7929",
+    serialNumber: "MC162",
+    img: magnite22_7929_Main,
+    name: "Nissan Magnite XL",
+    year: 2022,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "22,847 km",
+    price: "₹6.50 L",
+    cat: "SUV",
+    brand: "Nissan",
+    model: "Magnite",
+    variant: "XL 1.0 Petrol MT",
+    color: "Blade Silver",
+    registration: "7929",
+    bodyType: "Compact SUV",
+    description:
+      "Nissan Magnite XL (2022) petrol manual compact SUV in Blade Silver finish (Car No: 7929). Very low genuine mileage with only 22,847 kms driven. Powered by Nissan's 1.0L petrol engine paired with a 5-speed manual transmission. Equipped with a bold chrome-accented hexagonal front grille, front & rear silver skid plates, gloss-black ORVMs, silver roof rails, black wheel arch & lower body cladding, dual-tone styled wheels, body-colored door handles with edge guards, chrome tailgate garnish, rear spoiler, rear wiper & defogger, and reverse parking sensors. Inside, the dual-tone cabin features a digital instrument cluster, integrated 2-DIN Bluetooth audio system, 3-spoke multi-function steering wheel with audio & phone controls, 5-speed manual gear lever, front center armrest, and custom black quilted leatherette seat covers.",
+    gallery: [
+      magnite22_7929_Main,
+      magnite22_7929_SideRight,
+      magnite22_7929_SideLeft,
+      magnite22_7929_Rear,
+      magnite22_7929_Dash,
+      magnite22_7929_Interior,
+      magnite22_7929_RearSeats,
+    ],
+  },
+  {
+    slug: "honda-amaze-vx-petrol-manual-2022-0786",
+    serialNumber: "MC161",
+    img: amaze22_0786_Main,
+    name: "Honda Amaze VX",
+    year: 2022,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "45,901 km",
+    price: "₹6.80 L",
+    cat: "Sedan",
+    brand: "Honda",
+    model: "Amaze",
+    variant: "VX 1.2 i-VTEC Petrol MT",
+    color: "Platinum White Pearl",
+    registration: "0786",
+    bodyType: "Compact Sedan",
+    description:
+      "Honda Amaze VX (2022) petrol manual compact sedan in Platinum White Pearl finish (Car No: 0786) with 45,901 kms driven. Powered by Honda's refined 1.2L i-VTEC petrol engine paired with a smooth 5-speed manual transmission. Top-end VX trim equipped with chrome front grille, LED projector headlamps, front fog lamps with chrome surrounds, dual-tone diamond-cut alloy wheels, chrome door handles, black door side moldings, window rain visors, door edge guards, front & rear corner bumper protectors, body-colored ORVMs with turn indicators, shark-fin antenna, rear windshield defogger, rear bumper chrome trim with reflectors, and reverse parking sensors. Inside, the dual-tone black & beige cabin features a Digipad touchscreen infotainment system, automatic climate control, push-button start/stop, 3-spoke multi-function steering wheel with cruise & audio controls, black leatherette seat covers, front & rear center armrests (rear with cup holders), and dual front airbags.",
+    gallery: [
+      amaze22_0786_Main,
+      amaze22_0786_SideRight,
+      amaze22_0786_SideLeft,
+      amaze22_0786_Rear,
+      amaze22_0786_Dash,
+      amaze22_0786_Interior,
+      amaze22_0786_RearSeats,
+    ],
+  },
+  {
+    slug: "ford-ecosport-titanium-diesel-manual-2017-3366",
+    serialNumber: "MC160",
+    img: ecosport17_3366_Main,
+    name: "Ford EcoSport Titanium",
+    year: 2017,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "1,40,947 km",
+    price: "₹5.80 L",
+    cat: "SUV",
+    brand: "Ford",
+    model: "EcoSport",
+    variant: "Titanium 1.5 TDCi Diesel MT",
+    color: "Diamond White",
+    registration: "3366",
+    bodyType: "Compact SUV",
+    description:
+      "Ford EcoSport Titanium (2017) diesel manual compact SUV in Diamond White finish (Car No: 3366) with 1,40,947 kms driven. Powered by Ford's reliable 1.5L TDCi diesel engine paired with a 5-speed manual transmission. Titanium trim equipped with a wide chrome-slat front grille, front fog lamps, multi-spoke silver alloy wheels, black lower body cladding, silver roof rails, door visors, body-colored ORVMs with integrated turn indicators, body-colored door handles, tailgate-mounted spare wheel with body-colored cover, rear wiper & defogger, and reverse parking sensors. Inside, the dual-tone cabin features a 3-spoke multi-function steering wheel with audio controls, integrated factory audio system with center display, automatic climate control, 5-speed manual gear lever, and black leatherette seat upholstery.",
+    gallery: [
+      ecosport17_3366_Main,
+      ecosport17_3366_SideRight,
+      ecosport17_3366_SideLeft,
+      ecosport17_3366_Rear,
+      ecosport17_3366_Dash,
+      ecosport17_3366_Interior,
+      ecosport17_3366_RearSeats,
+    ],
+  },
   {
     slug: "skoda-rapid-style-plus-diesel-automatic-2016-1214",
     serialNumber: "MC159",
