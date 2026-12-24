@@ -474,6 +474,75 @@ import dzire23_2413_Rear from "@/assets/dzire23-2413-rear.jpg";
 import dzire23_2413_Dash from "@/assets/dzire23-2413-dash.jpg";
 import dzire23_2413_Interior from "@/assets/dzire23-2413-interior.jpg";
 import dzire23_2413_RearSeats from "@/assets/dzire23-2413-rear-seats.jpg";
+import dzire17_8341_Main from "@/assets/dzire17-8341-main.jpg";
+import dzire17_8341_SideRight from "@/assets/dzire17-8341-side-right.jpg";
+import dzire17_8341_SideLeft from "@/assets/dzire17-8341-side-left.jpg";
+import dzire17_8341_Rear from "@/assets/dzire17-8341-rear.jpg";
+import dzire17_8341_Dash from "@/assets/dzire17-8341-dash.jpg";
+import dzire17_8341_Interior from "@/assets/dzire17-8341-interior.jpg";
+import dzire17_8341_RearSeats from "@/assets/dzire17-8341-rear-seats.jpg";
+import city14_9393_Main from "@/assets/city14-9393-main.jpg";
+import city14_9393_SideRight from "@/assets/city14-9393-side-right.jpg";
+import city14_9393_SideLeft from "@/assets/city14-9393-side-left.jpg";
+import city14_9393_Rear from "@/assets/city14-9393-rear.jpg";
+import city14_9393_Dash from "@/assets/city14-9393-dash.jpg";
+import city14_9393_Interior from "@/assets/city14-9393-interior.jpg";
+import city14_9393_RearSeats from "@/assets/city14-9393-rear-seats.jpg";
+import seltos22_2379_Main from "@/assets/seltos22-2379-main.jpg";
+import seltos22_2379_SideLeft from "@/assets/seltos22-2379-side-left.jpg";
+import seltos22_2379_Rear from "@/assets/seltos22-2379-rear.jpg";
+import seltos22_2379_Dash from "@/assets/seltos22-2379-dash.jpg";
+import seltos22_2379_Interior from "@/assets/seltos22-2379-interior.jpg";
+import seltos22_2379_RearSeats from "@/assets/seltos22-2379-rear-seats.jpg";
+import grandi10_18_1110_Main from "@/assets/grandi10-18-1110-main.jpg";
+import grandi10_18_1110_SideRight from "@/assets/grandi10-18-1110-side-right.jpg";
+import grandi10_18_1110_SideLeft from "@/assets/grandi10-18-1110-side-left.jpg";
+import grandi10_18_1110_Rear from "@/assets/grandi10-18-1110-rear.jpg";
+import grandi10_18_1110_Dash from "@/assets/grandi10-18-1110-dash.jpg";
+import grandi10_18_1110_Interior from "@/assets/grandi10-18-1110-interior.jpg";
+import grandi10_18_1110_RearSeats from "@/assets/grandi10-18-1110-rear-seats.jpg";
+import innova11_4419_Main from "@/assets/innova11-4419-main.jpg";
+import innova11_4419_SideRight from "@/assets/innova11-4419-side-right.jpg";
+import innova11_4419_SideLeft from "@/assets/innova11-4419-side-left.jpg";
+import innova11_4419_Rear from "@/assets/innova11-4419-rear.jpg";
+import innova11_4419_Dash from "@/assets/innova11-4419-dash.jpg";
+import innova11_4419_Interior from "@/assets/innova11-4419-interior.jpg";
+import innova11_4419_RearSeats from "@/assets/innova11-4419-rear-seats.jpg";
+import innova11_4419_ThirdRow from "@/assets/innova11-4419-third-row.jpg";
+import eeco23_4730_Main from "@/assets/eeco23-4730-main.jpg";
+import eeco23_4730_SideRight from "@/assets/eeco23-4730-side-right.jpg";
+import eeco23_4730_SideLeft from "@/assets/eeco23-4730-side-left.jpg";
+import eeco23_4730_Rear from "@/assets/eeco23-4730-rear.jpg";
+import eeco23_4730_Interior from "@/assets/eeco23-4730-interior.jpg";
+import eeco23_4730_MiddleSeats from "@/assets/eeco23-4730-middle-seats.jpg";
+import eeco23_4730_RearSeats from "@/assets/eeco23-4730-rear-seats.jpg";
+import i20_13_7689_Main from "@/assets/i20-13-7689-main.jpg";
+import i20_13_7689_SideRight from "@/assets/i20-13-7689-side-right.jpg";
+import i20_13_7689_SideLeft from "@/assets/i20-13-7689-side-left.jpg";
+import i20_13_7689_Rear from "@/assets/i20-13-7689-rear.jpg";
+import i20_13_7689_Dash from "@/assets/i20-13-7689-dash.jpg";
+import i20_13_7689_Interior from "@/assets/i20-13-7689-interior.jpg";
+import i20_13_7689_RearSeats from "@/assets/i20-13-7689-rear-seats.jpg";
+import duster14_0199_Main from "@/assets/duster14-0199-main.jpg";
+import duster14_0199_SideRight from "@/assets/duster14-0199-side-right.jpg";
+import duster14_0199_SideLeft from "@/assets/duster14-0199-side-left.jpg";
+import duster14_0199_Rear from "@/assets/duster14-0199-rear.jpg";
+import duster14_0199_Dash from "@/assets/duster14-0199-dash.jpg";
+import duster14_0199_Interior from "@/assets/duster14-0199-interior.jpg";
+import duster14_0199_RearSeats from "@/assets/duster14-0199-rear-seats.jpg";
+import brio16_3223_Main from "@/assets/brio16-3223-main.jpg";
+import brio16_3223_SideRight from "@/assets/brio16-3223-side-right.jpg";
+import brio16_3223_SideLeft from "@/assets/brio16-3223-side-left.jpg";
+import brio16_3223_Rear from "@/assets/brio16-3223-rear.jpg";
+import brio16_3223_Dash from "@/assets/brio16-3223-dash.jpg";
+import brio16_3223_RearSeats from "@/assets/brio16-3223-rear-seats.jpg";
+import bmw220i_24_4604_Main from "@/assets/bmw220i-24-4604-main.jpg";
+import bmw220i_24_4604_SideRight from "@/assets/bmw220i-24-4604-side-right.jpg";
+import bmw220i_24_4604_SideLeft from "@/assets/bmw220i-24-4604-side-left.jpg";
+import bmw220i_24_4604_Rear from "@/assets/bmw220i-24-4604-rear.jpg";
+import bmw220i_24_4604_Dash from "@/assets/bmw220i-24-4604-dash.jpg";
+import bmw220i_24_4604_Interior from "@/assets/bmw220i-24-4604-interior.jpg";
+import bmw220i_24_4604_RearSeats from "@/assets/bmw220i-24-4604-rear-seats.jpg";
 
 export type Car = {
   slug: string;
@@ -505,6 +574,295 @@ export type Car = {
 };
 
 export const cars: Car[] = [
+  {
+    slug: "bmw-220i-gran-coupe-m-sport-petrol-automatic-2024-4604",
+    serialNumber: "MC174",
+    img: bmw220i_24_4604_Main,
+    name: "BMW 220i Gran Coupe M Sport",
+    year: 2024,
+    fuel: "Petrol",
+    trans: "Automatic",
+    km: "3,307 km",
+    price: "₹36.00 L",
+    cat: "Sedan",
+    brand: "BMW",
+    model: "2 Series Gran Coupe",
+    variant: "220i M Sport 2.0L Turbo Petrol AT",
+    color: "Alpine White",
+    registration: "4604",
+    bodyType: "Luxury Sedan",
+    description:
+      "BMW 220i Gran Coupe M Sport (2024) petrol automatic in Alpine White finish (Car No: 4604). Virtually brand new with only 3,307 kms driven. Powered by BMW's responsive 2.0L TwinPower Turbo petrol engine paired with a smooth 7-speed Steptronic Sport automatic transmission. M Sport trim equipped with signature chrome kidney grille, LED headlamps with DRLs, M Sport front & rear bumpers with gloss-black intakes, front & rear parking sensors, double-spoke M Sport alloy wheels, M fender badges, chrome window beltline, body-colored ORVMs with turn indicators, shark-fin antenna, sleek LED tail lamps with gloss-black connecting strip, dual round chrome exhaust tips, and reverse camera. Inside, the dual-tone black & beige cabin features BMW Live Cockpit with wide iDrive touchscreen infotainment & fully digital instrument cluster, M Sport leather-wrapped multi-function steering wheel with paddle shifters & cruise controls, automatic climate control with rear AC vents, electronic gear selector, iDrive rotary controller, electronic parking brake, push-button start/stop, power-adjustable front sport seats with memory function & thigh support, front & rear center armrests (rear with cup holders), 3D quilted floor mats, and beige leatherette upholstery.",
+    gallery: [
+      bmw220i_24_4604_Main,
+      bmw220i_24_4604_SideRight,
+      bmw220i_24_4604_SideLeft,
+      bmw220i_24_4604_Rear,
+      bmw220i_24_4604_Dash,
+      bmw220i_24_4604_Interior,
+      bmw220i_24_4604_RearSeats,
+    ],
+  },
+  {
+    slug: "honda-brio-vx-petrol-automatic-2016-3223",
+    serialNumber: "MC173",
+    img: brio16_3223_Main,
+    name: "Honda Brio VX",
+    year: 2016,
+    fuel: "Petrol",
+    trans: "Automatic",
+    km: "68,473 km",
+    price: "₹4.30 L",
+    cat: "Hatchback",
+    brand: "Honda",
+    model: "Brio",
+    variant: "VX 1.2 i-VTEC Petrol AT",
+    color: "Rallye Red",
+    registration: "3223",
+    bodyType: "Hatchback",
+    description:
+      "Honda Brio VX (2016 facelift) petrol automatic hatchback in Rallye Red finish (Car No: 3223) with 68,473 kms driven. Powered by Honda's peppy 1.2L i-VTEC petrol engine paired with a smooth 5-speed automatic transmission. Top-end VX trim equipped with chrome front grille bar, front fog lamps, silver multi-spoke alloy wheels, body-colored ORVMs with turn indicators, body-colored door handles, rear spoiler with high-mounted stop lamp, signature all-glass rear hatch with defogger, and reverse camera. Inside, the updated all-black cabin with carbon-pattern & silver trim accents features a touchscreen infotainment system, digital automatic climate control, 3-spoke multi-function steering wheel with audio controls, 5-speed automatic gear selector, and dark grey fabric seat upholstery.",
+    gallery: [
+      brio16_3223_Main,
+      brio16_3223_SideRight,
+      brio16_3223_SideLeft,
+      brio16_3223_Rear,
+      brio16_3223_Dash,
+      brio16_3223_RearSeats,
+    ],
+  },
+  {
+    slug: "renault-duster-rxl-diesel-manual-2014-0199",
+    serialNumber: "MC172",
+    img: duster14_0199_Main,
+    name: "Renault Duster RxL",
+    year: 2014,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "92,955 km",
+    price: "₹4.30 L",
+    cat: "SUV",
+    brand: "Renault",
+    model: "Duster",
+    variant: "RxL 1.5 dCi Diesel MT",
+    color: "Woodland Brown",
+    registration: "0199",
+    bodyType: "Compact SUV",
+    description:
+      "Renault Duster RxL (2014) diesel manual SUV in Woodland Brown finish (Car No: 0199) with 92,955 kms driven. Powered by Renault's proven 1.5L dCi diesel engine paired with a manual transmission. Equipped with chrome-slat front grille, front fog lamps, gloss-black 5-spoke alloy wheels with red brake calipers, silver & black roof rails, silver side sill trim, chrome door handles, window rain visors, chrome Duster tailgate garnish, rear wiper & defogger, rear camera, and reverse parking sensors. Inside, the dual-tone dark grey & beige cabin features a touchscreen infotainment system, manual AC controls, 3-spoke steering wheel, manual gear lever, rear center armrest with dual cup holders, and custom dual-tone beige & maroon leatherette seat covers.",
+    gallery: [
+      duster14_0199_Main,
+      duster14_0199_SideRight,
+      duster14_0199_SideLeft,
+      duster14_0199_Rear,
+      duster14_0199_Dash,
+      duster14_0199_Interior,
+      duster14_0199_RearSeats,
+    ],
+  },
+  {
+    slug: "hyundai-i20-magna-petrol-manual-2013-7689",
+    serialNumber: "MC171",
+    img: i20_13_7689_Main,
+    name: "Hyundai i20 Magna",
+    year: 2013,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "66,686 km",
+    price: "₹3.40 L",
+    cat: "Hatchback",
+    brand: "Hyundai",
+    model: "i20",
+    variant: "Magna 1.2 Kappa VTVT Petrol MT",
+    color: "Crystal White",
+    registration: "7689",
+    bodyType: "Hatchback",
+    description:
+      "Hyundai i20 Magna (2013) petrol manual hatchback in Crystal White finish (Car No: 7689) with low genuine mileage of 66,686 kms driven. Powered by Hyundai's smooth 1.2L Kappa VTVT petrol engine paired with a 5-speed manual transmission. Equipped with sleek black upper grille bar, hexagonal lower grille, sweptback headlamps, VTVT fender badges, silver wheel covers, body-colored ORVMs & door handles, rear reflectors, high-mounted stop lamp, and reverse parking sensors. Inside, the dual-tone dark grey & beige cabin features silver center console trim, aftermarket Sony audio head unit, manual AC controls, 5-speed manual gear lever, steering wheel cover, and dual-tone beige & grey leatherette seat covers.",
+    gallery: [
+      i20_13_7689_Main,
+      i20_13_7689_SideRight,
+      i20_13_7689_SideLeft,
+      i20_13_7689_Rear,
+      i20_13_7689_Dash,
+      i20_13_7689_Interior,
+      i20_13_7689_RearSeats,
+    ],
+  },
+  {
+    slug: "maruti-suzuki-eeco-5-seater-ac-petrol-manual-2023-4730",
+    serialNumber: "MC170",
+    img: eeco23_4730_Main,
+    name: "Maruti Suzuki Eeco 5-Seater A/C",
+    year: 2023,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "42,801 km",
+    price: "₹4.80 L",
+    cat: "MPV",
+    brand: "Maruti Suzuki",
+    model: "Eeco",
+    variant: "5-Seater A/C 1.2 Petrol MT",
+    color: "Silky Silver",
+    registration: "4730",
+    bodyType: "Van / MPV",
+    description:
+      "Maruti Suzuki Eeco 5-Seater A/C (2023) petrol manual in Silky Silver finish (Car No: 4730) with 42,801 kms driven. Powered by Maruti's reliable 1.2L K-Series petrol engine paired with a 5-speed manual transmission. Well-equipped practical family & utility van featuring a stainless steel front bullbar/bumper guard, fog lamps with chrome surrounds, chrome front grille slats, roof luggage carrier, side footsteps, window rain visors, silver wheel covers, rear spoiler with high-mounted stop lamp, chrome boot garnish, reverse parking sensors, and a stainless steel rear bumper guard. Inside, the spacious cabin includes air conditioning, black & red leatherette seat covers on the front and middle-row bench seats, dual side-facing rear jump seats in black & grey upholstery, rear speakers, and heavy-duty rubber floor mats.",
+    gallery: [
+      eeco23_4730_Main,
+      eeco23_4730_SideRight,
+      eeco23_4730_SideLeft,
+      eeco23_4730_Rear,
+      eeco23_4730_Interior,
+      eeco23_4730_MiddleSeats,
+      eeco23_4730_RearSeats,
+    ],
+  },
+  {
+    slug: "toyota-innova-2-5-v-diesel-manual-2011-4419",
+    serialNumber: "MC169",
+    img: innova11_4419_Main,
+    name: "Toyota Innova 2.5 V",
+    year: 2011,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "2,17,684 km",
+    price: "₹4.50 L",
+    cat: "MPV",
+    brand: "Toyota",
+    model: "Innova",
+    variant: "2.5 V D-4D Diesel MT",
+    color: "Champagne Mica Metallic",
+    registration: "4419",
+    bodyType: "MPV",
+    description:
+      "Toyota Innova 2.5 V (2011) diesel manual 7-seater MPV in Champagne Mica Metallic finish (Car No: 4419) with 2,17,684 kms driven. Powered by Toyota's durable 2.5L D-4D diesel engine paired with a 5-speed manual transmission. Top-end V trim equipped with chrome-slat front grille, front fog lamps, multi-spoke silver alloy wheels, chrome ORVM covers, chrome door handles, chrome side door moldings, window rain visors, rear spoiler, chrome tailgate garnish, rear wiper & defogger, rear bumper chrome strip, reverse parking sensors, and chrome exhaust tip. Inside, the spacious dual-tone beige & grey 7-seater cabin features wooden center console & door trim accents, integrated factory audio system, automatic climate control with roof-mounted rear AC vents, 4-spoke multi-function steering wheel with audio controls, 5-speed manual gear lever, front center armrest, second-row captain seats with armrests, and dual-tone brown & beige diamond-quilted leatherette seat covers.",
+    gallery: [
+      innova11_4419_Main,
+      innova11_4419_SideRight,
+      innova11_4419_SideLeft,
+      innova11_4419_Rear,
+      innova11_4419_Dash,
+      innova11_4419_Interior,
+      innova11_4419_RearSeats,
+      innova11_4419_ThirdRow,
+    ],
+  },
+  {
+    slug: "hyundai-grand-i10-magna-petrol-manual-2018-1110",
+    serialNumber: "MC168",
+    img: grandi10_18_1110_Main,
+    name: "Hyundai Grand i10 Magna",
+    year: 2018,
+    fuel: "Petrol",
+    trans: "Manual",
+    km: "1,39,456 km",
+    price: "₹4.20 L",
+    cat: "Hatchback",
+    brand: "Hyundai",
+    model: "Grand i10",
+    variant: "Magna 1.2 Kappa Petrol MT",
+    color: "Polar White (Dual-Tone Black Roof)",
+    registration: "1110",
+    bodyType: "Hatchback",
+    description:
+      "Hyundai Grand i10 Magna (2018) petrol manual hatchback in Polar White with dual-tone black roof (Car No: 1110) with 1,39,456 kms driven. Powered by Hyundai's reliable 1.2L Kappa petrol engine paired with a 5-speed manual transmission. Equipped with cascading honeycomb front grille, chrome grille strip, front fog lamps, blacked-out roof & pillars, black roof rails, silver wheel covers, black door side moldings, window rain visors, door edge guards, body-colored door handles & ORVMs, rear spoiler, roof antenna, reverse camera, and reverse parking sensors. Inside, the dual-tone black & beige cabin features a touchscreen infotainment system, rear AC vents, 3-spoke multi-function steering wheel with audio & phone controls, 5-speed manual gear lever, and custom dual-tone black & beige leatherette seat covers.",
+    gallery: [
+      grandi10_18_1110_Main,
+      grandi10_18_1110_SideRight,
+      grandi10_18_1110_SideLeft,
+      grandi10_18_1110_Rear,
+      grandi10_18_1110_Dash,
+      grandi10_18_1110_Interior,
+      grandi10_18_1110_RearSeats,
+    ],
+  },
+  {
+    slug: "kia-seltos-gtx-diesel-automatic-2022-2379",
+    serialNumber: "MC167",
+    img: seltos22_2379_Main,
+    name: "Kia Seltos GTX",
+    year: 2022,
+    fuel: "Diesel",
+    trans: "Automatic",
+    km: "90,068 km",
+    price: "₹14.00 L",
+    cat: "SUV",
+    brand: "Kia",
+    model: "Seltos",
+    variant: "GTX 1.5 CRDi Diesel AT",
+    color: "Glacier White Pearl",
+    registration: "2379",
+    bodyType: "Compact SUV",
+    description:
+      "Kia Seltos GTX GT-Line (2022) diesel automatic SUV in Glacier White Pearl finish (Car No: 2379) with 90,068 kms driven. Powered by Kia's refined 1.5L CRDi diesel engine paired with a smooth 6-speed torque converter automatic transmission. Sporty GT-Line trim equipped with crown-jewel LED headlamps, signature tiger-nose grille with GT-Line badge, ice-cube LED fog lamps, front parking sensors, red-accented front & rear skid plates, dual-tone crystal-cut alloy wheels with red center caps & red front brake calipers, red & chrome side door garnish, chrome door handles, chrome window beltline, black roof rails, shark-fin antenna, gloss-black rear spoiler, rear wiper & defogger, dual faux exhaust accents, and reverse parking sensors. Inside, the all-black sporty cabin with red contrast stitching features a 10.25-inch touchscreen infotainment system, Bose audio system, Heads-Up Display (HUD), automatic climate control with rear AC vents, push-button start/stop, flat-bottom GT-Line multi-function steering wheel with cruise & audio controls, aluminum sports pedals, power-adjustable driver seat, front & rear center armrests (rear with dual cup holders), and GT-Line perforated black leatherette seat upholstery.",
+    gallery: [
+      seltos22_2379_Main,
+      seltos22_2379_SideLeft,
+      seltos22_2379_Rear,
+      seltos22_2379_Dash,
+      seltos22_2379_Interior,
+      seltos22_2379_RearSeats,
+    ],
+  },
+  {
+    slug: "honda-city-vx-diesel-manual-2014-9393",
+    serialNumber: "MC166",
+    img: city14_9393_Main,
+    name: "Honda City VX",
+    year: 2014,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "1,47,160 km",
+    price: "₹5.00 L",
+    cat: "Sedan",
+    brand: "Honda",
+    model: "City",
+    variant: "VX 1.5 i-DTEC Diesel MT",
+    color: "Carnelian Red Pearl",
+    registration: "9393",
+    bodyType: "Sedan",
+    description:
+      "Honda City VX (2014) diesel manual sedan in Carnelian Red Pearl finish (Car No: 9393) with 1,47,160 kms driven. Powered by Honda's fuel-efficient 1.5L i-DTEC diesel engine paired with a 6-speed manual transmission. Top-end VX trim equipped with chrome front grille bar, front fog lamps, 5-spoke silver alloy wheels, chrome door handles, window rain visors, body-colored ORVMs with turn indicators, shark-fin antenna, chrome boot garnish, rear windshield defogger, and rear reflectors. Inside, the dual-tone black & beige cabin features a factory audio/infotainment display, touch-panel automatic climate control with rear AC vents, push-button start/stop, 3-spoke multi-function steering wheel with cruise & audio controls, blue-ringed instrument cluster, 6-speed manual gear lever, front & rear center armrests (rear with dual cup holders), and black ribbed leatherette seat upholstery.",
+    gallery: [
+      city14_9393_Main,
+      city14_9393_SideRight,
+      city14_9393_SideLeft,
+      city14_9393_Rear,
+      city14_9393_Dash,
+      city14_9393_Interior,
+      city14_9393_RearSeats,
+    ],
+  },
+  {
+    slug: "maruti-suzuki-dzire-vdi-diesel-manual-2017-8341",
+    serialNumber: "MC165",
+    img: dzire17_8341_Main,
+    name: "Maruti Suzuki Dzire VDi",
+    year: 2017,
+    fuel: "Diesel",
+    trans: "Manual",
+    km: "1,20,245 km",
+    price: "₹5.50 L",
+    cat: "Sedan",
+    brand: "Maruti Suzuki",
+    model: "Dzire",
+    variant: "VDi 1.3 DDiS Diesel MT",
+    color: "Pearl Arctic White",
+    registration: "8341",
+    bodyType: "Compact Sedan",
+    description:
+      "Maruti Suzuki Dzire VDi (2017) diesel manual compact sedan in Pearl Arctic White finish (Car No: 8341) with 1,20,245 kms driven. Powered by Maruti's proven 1.3L DDiS diesel engine paired with a 5-speed manual transmission. Equipped with chrome-surround front grille, front fog lamps, lower bumper chrome accents, silver wheel covers, DDiS fender badges, black door side moldings with Dzire lettering, door edge guards, body-colored ORVMs with turn indicators, body-colored door handles, chrome boot garnish, roof antenna, and a stainless steel rear bumper guard. Inside, the dual-tone black & beige cabin features faux-wood dashboard trim, integrated factory 2-DIN Bluetooth audio system, flat-bottom multi-function steering wheel with audio & phone controls, 5-speed manual gear lever, rear AC vents with 12V charging socket, rear center armrest with cup holder, and beige & black leatherette seat covers.",
+    gallery: [
+      dzire17_8341_Main,
+      dzire17_8341_SideRight,
+      dzire17_8341_SideLeft,
+      dzire17_8341_Rear,
+      dzire17_8341_Dash,
+      dzire17_8341_Interior,
+      dzire17_8341_RearSeats,
+    ],
+  },
   {
     slug: "maruti-suzuki-dzire-vxi-taxi-petrol-manual-2023-2413",
     serialNumber: "MC164",
